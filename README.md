@@ -37,6 +37,7 @@ Four more ciphers have a known key. They are the Morosini despatches of 1587 to 
 | [Antonio Pucci to Lorenzo de' Medici](https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=644&c=) | Valladolid, 31 August 1514 | Papal nuncio Antonio Pucci reports his audience with King Ferdinand the Catholic after the Treaty of London: discontent with `[43]` over the excluded marriage pact of `[99]`, the Crusade bull, spiritual injuries excused by ancient privileges, and a proposed Italian defence league. Read in part. | [Notes](pucci-1514/README.md), [Italian](pucci-1514/reading.md), [English](pucci-1514/translation.md) |
 | [Charles V to Ferrante Gonzaga](https://lodovico.medialibrary.it/media/schedadl.aspx?id=c710a32c-42a7-4159-8abc-472aed58f7c9) | Monzón, 11 August 1542 | The Emperor tells his viceroy of Sicily that no help can come for the infantry, the galleys and La Goleta. Spies report that the main French effort is heading for Perpignan. | [Notes](charles-v-1542/README.md), [Spanish](charles-v-1542/reading.md), [English](charles-v-1542/translation.md) |
 | [Jean Bazin to Henri de Valois](https://gallica.bnf.fr/ark:/12148/btv1b10033937d) | Cracow, September 1573 | A French envoy reports to the king elect of Poland: a diet, money and Danzig, a truce with Muscovy, the Tartars and letters of Mahomet Bascha. 84% of the aligned letters agree with a print of 1867. | [Notes](bazin-1573/README.md), [French](bazin-1573/reading.md), [English](bazin-1573/translation.md), [Check](bazin-1573/check.md) |
+| Willem Lodewijk of Nassau to an unnamed officer (KHA A23-311, scan 027) | Leeuwarden, 5 April 1594 | The stadholder of Friesland writes that wet weather keeps the States' army from taking the field before May, that they can hardly send reinforcements, and that action is postponed until a clearer reply arrives. | [Notes](willem-lodewijk-1594/README.md), [Dutch](willem-lodewijk-1594/reading.md), [English](willem-lodewijk-1594/translation.md) |
 | [Antonio Ferdinando Gonzaga, Duke of Guastalla](https://lodovico.medialibrary.it/media/schedadl.aspx?id=848189d6-1008-497b-bcde-0e3a3ad9757f) | Guastalla, 24 September 1717 | The duke will not sign a "lettera reversale" that gives up old claims in return for imperial land. | [Notes](guastalla-1717/README.md), [Italian](guastalla-1717/reading.md), [English](guastalla-1717/translation.md) |
 | [AGAD 1401](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225114) | 4 February [?1736] | Polish exiles in Prussia learn that France will not keep Stanisław Leszczyński on the Polish throne. They set conditions for his abdication. | [Notes](agad-1401/README.md), [Polish](agad-1401/reading.md), [English](agad-1401/translation.md) |
 | [AGAD 446](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28224155) | Białystok, 22 March 1757 | Hetman Jan Klemens Branicki to Antoni Potocki, palatine of Bełz. Branicki plans a manifesto against an envoy's abuse of his mission. The envoy is probably Stanisław Poniatowski, later King of Poland. | [French](reading_446.md), [English](translation_446.md) |
@@ -54,6 +55,7 @@ The ledger's catalogue numbers:
 - Antonio Pucci (1514): 2392
 - Charles V: 1560
 - Bazin: 1571
+- Willem Lodewijk (1594): `targets/casimir1618` (KHA A23-311, scan 027)
 - Guastalla: part of 1569
 - 446: 1578
 - 1398 to 1401: 1579
@@ -308,6 +310,8 @@ The key family may already be in print. Narváez's 2025 article does not print t
 
 **Hopken and Carlson (1739):** `hopken-1739/` has the notes, the provenance-tagged Code-1 key (`key.tsv`), the transcription of 11 bare pages (`p114R` to `p120R`), the frozen and expanded mechanical decodes, and the Swedish/English reading.
 
+**Willem Lodewijk (1594):** `willem-lodewijk-1594/` has the notes, the key table (`key.tsv`), the corrected transcription of all 9 runs, the mechanical decryption, the Dutch reading and the English translation.
+
 **The French letters:**
 
 - `letters/numbers.md`: the number code, with the evidence for each value
@@ -327,6 +331,7 @@ The key family may already be in print. Narváez's 2025 article does not print t
 - The Medici letter: read in part. 88 of 113 cipher words are read in full, 77.9%, and 663 of 730 letter positions, 90.8%. About 60 code groups and symbols stay unread.
 - Charles V: 240 of 246 cipher words read, 97.6%. Six stay marked, where the writer left out a letter or wrote a wrong sign.
 - Bazin: 84.1% of the decoded letters that line up with the print of 1867 are equal (12,254 of 14,570). The reading gives the firm stretches only.
+- Willem Lodewijk (1594): all 9 cipher runs read from the ciphertext alone (258 signs: 19 letter signs, 6 homophonic word-boundary dividers, 2 nomenclator word signs). One four-sign sequence (`abvr`) on unseen Run 6 sits on an overwritten spot noted in `recheck_027.md` and stays marked.
 - Guastalla: the cipher part reads as sense, apart from about ten code groups and a few doubtful passages.
 - 446, 1399 and 1400 come from reconciled transcriptions. Cipher words read: 446 376 of 389, 1399 744 of 750, 1400 490 of 493.
 - Pages 2 to 4 of 1398 come from a reread made with the key in view, checked against three blind passes and settled on the enlarged scan. Cipher words read: 590 of 613.

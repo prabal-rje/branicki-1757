@@ -1,0 +1,32 @@
+# Willem Lodewijk of Nassau to an unnamed officer, Leeuwarden, 5 April 1594 (KHA A23-311, scan 027; targets/casimir1618).
+# Key recovered from the ciphertext alone ("die olde" cipher, 1594).
+# Sign labels follow targets/casimir1618/signs_027.md. Counts are over the 258 signs in transcription.txt.
+# Two single-use labels in cipher_027_v2.txt are corrected on the public crops: S06 (Run 1 pos 7) -> S23 (s), S25 (Run 2 pos 29) -> S17 (word_divider).
+symbol	kind	value	count	shape	notes
+S21	letter	a	8	small delta with hooked flag	9 in v2 before Run 2 pos 13 fix (S21 -> S01)
+S12	letter	b	6	epsilon (small reversed 3)	
+S18	letter	c	5	curled c / open e with hook	
+S01	letter	d	7	b-like stem with loop (reversed 6)	6 in v2 before Run 2 pos 13 fix (S21 -> S01)
+S02	letter	e	41	xi-like squiggle	
+S19	letter	g	9	small gamma / y-shape	
+S13	letter	h	4	digit 3 shape	
+S09	letter	i	14	lambda with hook	
+S15	letter	k	7	pi shape	
+S05	letter	l	9	eta-like n with descending right leg	includes v1 S24 (merged into S05 in v2)
+S29	letter	m	1	large X with curl	maio (Run 3)
+S03	letter	n	25	psi / trident	
+S16	letter	o	13	curled c with u attached (mu-like)	14 in v2 before Run 3 fix (vooor -> voor)
+S14	letter	p	1	capital H	behelpen (Run 1)
+S22	letter	r	14	omega / rounded w	
+S23	letter	s	16	curly beta with open bowls	15 in v2 before Run 1 pos 7 fix (S06 -> S23)
+S07	letter	t	15	theta (o with crossbar)	
+S10	letter	u/v	14	tall looped curl	u and v merged (iunii, gebruiken, versterckung; v, vochtigen, voor, etc.)
+S20	letter	w	8	varpi (bar with omega under)	
+S04	divider	word_divider	19	small round o	not on sheet 028; doubled (S04 S04) 5 times at phrase breaks
+S11	divider	word_divider	7	small 8	not on sheet 028
+S08	divider	word_divider	3	colon (two stacked circles)	not on sheet 028
+S17	divider	word_divider	3	small heart / looped e	not on sheet 028; always after t (kont, dat, wtgestelt); 2 in v2 before Run 2 pos 29 fix (S25 -> S17)
+S26	divider	word_divider	3	9 shape	not on sheet 028
+S27	divider	word_divider	2	reversed d with curling head	not on sheet 028; always after n (konnen, brengen)
+S28	word	Staten	1	double circle	nomenclator word sign shared with sheet 028 (Run 3)
+S32	word	soldaat	3	circle with vertical bar	nomenclator word sign shared with sheet 028 (Run 4 singular; Run 5 doubled S32 S32 = soldaten)

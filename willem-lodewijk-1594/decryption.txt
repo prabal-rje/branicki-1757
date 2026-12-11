@@ -1,0 +1,48 @@
+# Willem Lodewijk of Nassau to an unnamed officer, Leeuwarden, 5 April 1594 (KHA A23-311, scan 027).
+# Mechanical application of key.tsv to transcription.txt, with no manual edits to the literal decode line.
+# Conventions: S10 (u/v) prints as v; word dividers (S04, S08, S11, S17, S26, S27) print as · (doubled S04 S04 as ··); S28 as [STATEN]; S32 as [SOLDAAT].
+
+Run 1 (32 signs)
+raw:     [dat ghij bis] S01 S02 S03 S04 S05 S02 S23 S07 S02 S03 S08 S09 S10 S03 S09 S09 | S11 S10 S12 S02 S13 S02 S05 S14 S02 S03 S04 S15 S16 S03 S07 S17 [welcken ons]
+literal: [dat ghij bis] den · lesten · ivnii · vbehelpen · kont · [welcken ons]
+reading: [dat ghij biß] den · lesten · iunii · v behelpen · kont · [welcken ons desto beter comt]
+
+Run 2 (73 signs)
+raw:     [diewiel men dat] S10 S16 S18 S13 S07 S09 S19 S02 S03 S04 S20 S02 S01 S02 S22 S23 S08 S13 S21 S05 S10 S02 S03 S04 S04 S01 S21 S07 S17 S10 S02 S05 S07 S04 S04 S03 S09 S07 S11 S23 S16 S04 S23 S02 S02 S22 S11 S10 S22 S16 S02 S26 S23 S21 S05 S08 S15 S16 S03 S03 S02 S03 S27 S19 S02 S12 S22 S10 S09 S15 S02 S03 S26 [ock der heeren]
+literal: [diewiel men dat] vochtigen · weders · halven ·· dat · velt ·· nit · so · seer · vroe · sal · konnen · gebrviken · [ock der heeren]
+reading: [diewiel men dat] vochtigen · weders · halven ·· dat · velt ·· nit · so · seer · vroe · sal · konnen · gebruiken · [ock der heeren]
+
+Run 3 (28 signs)
+raw:     [ock der heeren] S28 S15 S22 S09 S02 S19 S23 S10 S16 S05 S18 S15 S04 S04 | S10 S16 S16 S22 S26 | S29 S21 S09 S16 S11 | S03 S09 S07 S04 [verdich is]
+literal: [ock der heeren] [STATEN] kriegsvolck ·· voor · maio · nit · [verdich is]
+reading: [ock der heeren] [Staten] kriegsvolck ·· voor · maio · nit · [verdich is]
+
+Run 4 (17 signs)
+raw:     [mij dat] S01 S02 S23 S02 S22 S32 | S16 S03 S23 S04 S12 S02 S22 S09 S18 S13 S07 [als soldt]
+literal: [mij dat] deser [SOLDAAT] ons · bericht [als soldt]
+reading: [mij dat] deser [soldaat] ons · bericht [als soldt]
+
+Run 5 (18 signs)
+raw:     [ghij etobaal] S10 S02 S22 S23 S07 S02 S22 S18 S15 S10 S03 S19 S11 S10 S21 S03 | S32 S32 [begeeren daervan]
+literal: [ghij etobaal] versterckvng · van [SOLDAAT] [SOLDAAT] [begeeren daervan]
+reading: [ghij etobaal] versterckung · van [soldaat][soldaat] [begeeren daervan]
+
+Run 6 (36 signs)
+raw:     [welcke wij seer] S23 S20 S21 S02 S22 S05 S09 S18 S15 S04 | S23 S16 S05 S01 S02 S03 | S11 S20 S02 S07 S02 S03 S21 S12 S10 S22 S07 S02 S12 S22 S02 S03 S19 S02 S03 S27 [ende hebben]
+literal: [welcke wij seer] swaerlick · solden · wetenabvrtebrengen · [ende hebben]
+reading: [welcke wij seer] swaerlick · solden · weten [abvr] te brengen · [ende hebben]
+
+Run 7 (15 signs)
+raw:     [ditmael thelue] S03 S09 S07 | S11 S20 S21 S19 S02 S03 S01 S02 S22 S10 S02 S03 [sonder]
+literal: [ditmael thelue] nit · wagenderven [sonder]
+reading: [ditmael thelue] nit · wagen derven [sonder]
+
+Run 8 (20 signs)
+raw:     [sonder] S20 S07 S19 S02 S23 S07 S02 S05 S07 S17 S12 S09 S23 S19 S09 S04 S04 | S16 S03 S23 [beter antwoording]
+literal: [sonder] wtgestelt · bisgi ·· ons [beter antwoording]
+reading: [sonder] wtgestelt · bis gi ·· ons [beter antwoording]
+
+Run 9 (19 signs)
+raw:     [geeft] S20 S16 S02 S04 S02 S03 S01 S02 S04 S04 | S20 S02 S23 S04 | S20 S02 S19 S02 S23 [dat ons andtwoordt]
+literal: [geeft] woe · ende ·· wes · weges [dat ons andtwoordt]
+reading: [geeft] woe · ende ·· wes · weges [dat v andtwoordt gissen wij dat v onse laetste cyffer seer dunckel ...]
