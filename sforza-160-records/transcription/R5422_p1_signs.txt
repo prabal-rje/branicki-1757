@@ -1,0 +1,21 @@
+# R5422, page 1. My own transcription of the DECODE image of this page, using one single-character code per visual sign shape.
+# One line for each cipher row (C01 to C18), signs split by spaces. `|` marks an inline clear Latin or Italian phrase omitted from the cipher stream. See ../key-r5422-page1.tsv for the visual description of each code.
+# Credit: DECODE record R5422, https://de-crypt.org/decrypt-web/RecordsView/5422; Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, no. 122. No DECODE image is published.
+C01 | 7 S C * 4 X r 1 v 2 O 3 K x 4 q a B O J 7 I A G 2 K 4 4 6 1 9 t 1 L 6 d 2 o Q I 4 b a P E I
+C02 s + b 6 v + N m E U q s 2 K a f s X I 2 h s 7 a o W R 4 2 v 4 8 2 | E L o b I 6 9 T b t P 4 f R d I O I o s 1 2
+C03 P 8 1 6 4 t I 4 6 V 1 4 I 1 + 7 a o I T s 6 o 1 + 9 T p 4 S 9 2 s d a f I O t * 4 s o L T 9 P E R R d o O A K 6 4 E r
+C04 o I v 4 + C U 2 K a + H 2 I | w W m 1 I 4 D v a I 2 K 6 T q X 1 6 f K q h t 1 + s 1 2 K 4 f I 6 q K 9 X Q 2 o
+C05 + I h 9 o I T Q 6 + 9 s + b 2 k H 6 S E v 4 6 P C K X w H I 2 6 b h 3 I o 1 4 + 8 o 9 2 I f P 8 + a h T q 2 s b d 1 6 s t R 2 P
+C06 I d K 6 O f e 6 8 9 t q H 4 3 Y 4 o I 2 r 6 s H + I b x 6 6 s 2 + 8 H 2 O o I 6 E U C I 4 8 H 6 8 b o q v d b 9 O 6 a 2 E
+C07 o a 4 d 9 I t * d t 4 H I | o s 2 f d H O | + A 4 3 o Q 2 H + 4 T 3 K 4 + q d L o P
+C08 q o s v + b t 7 v 4 I f H 4 9 a 6 K b 2 S e x t s b 2 s v d 8 2 I 9 4 I f H 4 J a 2 s 4 1 x + s 4 q S 4 6 9 2 v + v 2 b I 6 9 + I K t W
+C09 K 9 6 1 t q O o I f 8 2 I a o I d t H I 1 R 6 v f 9 6 X 4 t S K 2 4 s 1 o H 6 K + 8 9 T O 2 I q o E 4 d 8 6 K 4 1 x b o q 8 4 4 X K t b 2 I
+C10 4 a o Q 2 3 I + s v f 1 E a o v + K T q o R + q | E 8 6 Q t v 6 4 9 o K 2 s b + L 6 4 X s 4 q 1 I 2 v 6 s 2 I o a 2 I 4 b X W E
+C11 1 o a + b t K 6 O 4 6 I 2 8 f K 9 X H 4 o 8 2 R f b 9 6 I K 4 E P b 1 9 A L o J 2 I 4 + 1 o I t 4 d o a t d + 8 b 4 a X 7 9 2 K 6 P C
+C12 K X 9 6 K 4 b + O o I d + 4 6 8 + H 2 R f S K 4 I x 8 H 6 s v 2 I f q v o s v 6 4 2 K 4 r 2 I b + D 1 K 9 v 2 I t V K 6 I t 7 a 2 8 b t
+C13 v 4 1 6 H f I K + v 4 8 b o s 1 4 + q X d v + a 6 4 * Q 4 a o Q 2 H o 4 + 3 K 4 o L + v 4 K + 1 6 1 4 s 7 9 2 1 2 s b u P t
+C14 t 8 2 4 1 f s b 6 H o 3 L 2 q b I 2 s b + k o s 1 2 4 P a + Q E 2 3 I o s v 2 L + b I f 8 d s b t H + 3 L f L Q * E 2 o
+C15 f d U O 6 R + 8 f u b t w O 2 r I a + I X 4 E W U * I Q o s v 2 + f H 8 d 6 t P S Y Q a 9 K 7 w E
+C16 P U W m R
+C17 E P * 8 2 I H 8 d b k b P A 8 2 I U m a 4 W b E
+C18 6 I M E w * 7 q 9 P a 9 K A E W U C

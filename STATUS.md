@@ -12,7 +12,7 @@ The states:
 
 | Collection | Key, and check | Archive | Units | From key | From ciphertext | Not read yet | Too small | No cipher text | No state |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Sforza, 160 more records (R5297 to R5587) | key sheet R5347 (5 pages); the cipher ledger's keys (16 pages, 7 of them on the ledger's own rows only); from ciphertext, with no usable check against a key | Archivio di Stato di Milano, Carteggio Sforzesco, cartelle 1597 and 1598 | 201 pages | 21 | 43 | 57 | 50 | 30 | 0 |
+| Sforza, 160 more records (R5297 to R5587) | key sheet R5347 (5 pages); the cipher ledger's keys (16 pages, 7 of them on the ledger's own rows only); from ciphertext, with no usable check against a key | Archivio di Stato di Milano, Carteggio Sforzesco, cartelle 1597 and 1598 | 201 pages | 21 | 44 | 56 | 50 | 30 | 0 |
 | Sforza, the nine early records (R5425 to R5430, R5463 to R5465) | from ciphertext; not checked against a key | the same | 9 records | 0 | 9 | 0 | 0 | 0 | 0 |
 | Botti (R8468 to R8718) | from ciphertext (14 word codes from the clerk's decipherment on the page); on the 29 letters that carry a clerk's decipherment, 75% of the shown letters agree with it; the rest not checked against a key | British Library, Add MS 20443 | 189 cipher pages | 0 | 147 | 1 | 40 | 0 | 1 |
 | Pallotto (R215 to R285, R318) | the 1628 key (DECODE record R215) | Biblioteca Apostolica Vaticana, Barb. lat. 6956 | 202 pages | 201 | 0 | 0 | 1 | 0 | 0 |
@@ -26,10 +26,11 @@ The states:
 | Cobham (R8490, R8492, R8495, R8496) | key corrections from glossed sibling R8493 (f. 89r); blind check on untouched Dudout TSVs | British Library, Harley MS 287 | 4 records | 4 | 0 | 0 | 0 | 0 | 0 |
 | Salvius to Oxenstierna (R4339) | 1633 key from glossed siblings R4338 and R4340; blind check on unglossed R4339 | Riksarkivet, Oxenstiernska samlingen E 708 | 1 record | 1 | 0 | 0 | 0 | 0 | 0 |
 | Hopken and Carlson (Dec. 1739, p114R to p120R) | frozen gloss key (hopken1739 + Swedish glosses, 94.2%) + 50 bare-inferred Swedish syllables (99.6%) | Riksarkivet, Diplomatica Turcica SE/RA/2119/2119.1/I/9/21 | 11 bare pages | 11 | 0 | 0 | 0 | 0 | 0 |
+| Castelcicala, Cifra Circolare (R9586, R9588) | British Library Add MS 32297, ff. 76-77 (DECODE R3586, "Cifra Circolare. 1814. 1820."); 944 of 969 tokens decoded verbatim | Archivio di Stato di Napoli, Ministero degli affari esteri, busta 2337 | 2 records | 2 | 0 | 0 | 0 | 0 | 0 |
 | Older code ciphers | – | see below | 8 cases | 0 | 0 | 8 | 0 | 0 | 0 |
-| **All** |  | | **791** | **362** | **232** | **67** | **96** | **33** | **1** |
+| **All** |  | | **793** | **364** | **233** | **66** | **96** | **33** | **1** |
 
-**594 of 791 units have a reading:** 362 from key and 232 from ciphertext. The units differ by collection: pages, records, letters or cases. Some of these readings are counted but not shown in this repository; the last list below names them. The single letters of the front page, the Morosini despatches, the Farnese letter and the Biglia letter are not in this table; the front page gives their state. The nine early Sforza records are in both.
+**597 of 793 units have a reading:** 364 from key and 233 from ciphertext. The units differ by collection: pages, records, letters or cases. Some of these readings are counted but not shown in this repository; the last list below names them. The single letters of the front page, the Morosini despatches, the Farnese letter and the Biglia letter are not in this table; the front page gives their state. The nine early Sforza records are in both.
 
 Notes on the table:
 
@@ -41,7 +42,7 @@ Notes on the table:
 
 ## Not read yet
 
-- **Sforza:** 57 pages.
+- **Sforza:** 56 pages.
 - **Botti:** R8618 page 2.
 - **Francia 346:** 1 record in an unusual set of signs (R5668, Madrid, 1 January 1633, f. 405r: a full 29-line cipher page with a contemporary interlinear decipherment above every row, so no blind read was made).
 - **Older code ciphers, 8 cases:**
@@ -52,7 +53,7 @@ Notes on the table:
   - Waldeck (Hessisches Staatsarchiv Marburg, HStAM 118 a Nr. 3954);
   - Stockholm, 1918 (NARA microfilm);
   - Düben (Riksarkivet K 259);
-  - Castelcicala, DECODE records R9553 to R9589 (Naples, Archivio di Stato, Esteri 2337).
+  - Castelcicala, Cifra della Segreteria di Stato, DECODE records R9553 to R9585, R9587 and R9589 (Naples, Archivio di Stato, Esteri 2337; R9586 and R9588 use the separate Cifra Circolare and are now read from key R3586 above).
 
 ## Too small
 

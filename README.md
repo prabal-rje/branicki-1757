@@ -6,7 +6,7 @@ This repository holds my readings of historical cipher letters, from the 15th ce
 | --- | --- | --- |
 | [Botti to Cardinal Gualterio](botti-1710/README.md), 1710 to 1713 | 147 of 189 cipher pages | from ciphertext; 14 word codes take their value from the clerk's decipherment on the page. On the 29 letters that carry a clerk's decipherment, 75% of the shown letters agree with it. The other letters are not checked against a key |
 | [Cosimo I to Agnolo Niccolini](cosimo-1537/README.md), 1537 to 1539 | 19 of 21 letters | 5 from key (the archive's key table); 14 from ciphertext, not checked against a key |
-| [Sforza chancery letters, 160 more records](sforza-160-records/README.md) | 57 of 201 pages | 14 from key: 5 with the archive's key sheet R5347 (4 shown; R5581 page 2 has too few signs to be sure), 9 with the cipher ledger's keys (listed); 43 from ciphertext, with no usable check against a key |
+| [Sforza chancery letters, 160 more records](sforza-160-records/README.md) | 58 of 201 pages | 14 from key: 5 with the archive's key sheet R5347 (4 shown; R5581 page 2 has too few signs to be sure), 9 with the cipher ledger's keys (listed); 44 from ciphertext, with no usable check against a key |
 | [Sforza chancery letters, nine records](sforza-1597/README.md) | 9 records | from ciphertext; partial reads; not checked against a key |
 | [Morosini](morosini-1587/README.md), 1587 to 1589 | 35 records | from ciphertext; checked against the key that A. Meister printed and George Lasry rebuilt in part: 95.1% of the matched single-letter codes right, and 72.7% of all single-letter codes recovered |
 | [Francia 346](francia-346-full/README.md), 1632 to 1634 | 31 later records and 10 early records (R74 to R82, R84), plus 19 records in two other ciphers (R5634, R5638, R5639; and Madrid, Vienna and Brussels 1633 to 1634: R5667, R5672 to R5686) | from key (the key that George Lasry published on DECODE; for the early records, with 30 code values from decipherments of the time and context). My earlier reading of the 22 later records from ciphertext agrees with the key on 98.8% of its shown true letters. R5634, R5638 and R5639 are read from ciphertext alone with their own key, and the 16 Madrid, Vienna and Brussels dispatches (R5667, R5672 to R5686) are read from ciphertext alone with one shared key |
@@ -16,6 +16,7 @@ This repository holds my readings of historical cipher letters, from the 15th ce
 | [Lord Cobham to Walsingham](cobham-1588/README.md), May to June 1588 | 4 records (R8490, R8492, R8495, R8496) | from key (three alphabet corrections from native scans of glossed sibling R8493; 142 of 166 words resolved) |
 | [Johan Adler Salvius to Axel Oxenstierna](salvius-1633/README.md), 27 June 1633 | 1 unglossed record (R4339) | from key (1633 homophonic alphabet from glossed siblings R4338 and R4340; 15 of 15 two-digit runs decoded; R4341 identified as 1635) |
 | [Hopken and Carlson](hopken-1739/README.md), Constantinople, December 1739 | 11 bare pages (p114R to p120R, 1,610 groups) | from key (94.2% frozen gloss-only key from hopken1739 and Swedish glosses; 99.6% with 50 bare-inferred Swedish syllables) |
+| [Prince Castelcicala, Cifra Circolare](castelcicala-1817/README.md), February and June to July 1817 | 2 records (R9586, R9588) | from key (surviving British Library key sheet Add MS 32297, ff. 76-77, DECODE R3586; 944 of 969 tokens decoded verbatim; 34 of 34 pencil glosses agree) |
 
 `STATUS.md` gives the state of every collection that I worked on, with what is not read yet.
 
@@ -72,7 +73,7 @@ Each key below came from the cipher text alone. Each row gives its state.
 | --- | --- | --- | --- | --- |
 | Abbé C. C. Botti to Cardinal F. A. Gualterio, DECODE records R8468 to R8718 (British Library, Add MS 20443) | 1710 to 1713 | Botti asks again and again for leave to travel. He complains of persecution by the local government. A clash with the constables; a water dispute over broken embankments; pardons sold for money; foreign troops hold a tower; peace rumours. | 147 of 189 cipher pages: from ciphertext; 14 word codes take their value from the clerk's decipherment on the page. On the 29 letters that carry a clerk's decipherment, 75% of the shown letters agree with it. The other letters are not checked against a key. | [Notes](botti-1710/README.md) |
 | Cosimo I de' Medici to Agnolo Niccolini, the main system, DECODE records R4039, R4041 to R4050 and R4052 to R4054 (Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1) | October 1538 to August 1539 | A marriage alliance and "the matter of the wife"; a papal motu proprio; the arrest of Biagio della Campana, in a passage that names Giulio, natural son of Duke Alessandro. The passage fits the affair that Luigi Alberto Ferrai printed in 1882. | 14 letters: from ciphertext; not checked against a key | [Notes](cosimo-1537/README.md) |
-| Sforza chancery letters, DECODE records R5297 to R5587 (Archivio di Stato di Milano, Carteggio Sforzesco) | R5521 and R5542: most likely 20 July 1492. R5453: most likely 30 November 1491. R5520, R5523 and R5541: 1465 or before, most likely between 1455 and 1458. No year for the other pages | Letters of Ludovico Maria Sforza, duke of Bari, on a royal marriage, the bishop of Nitra, the pope's illness and the Turk (R5521, R5542). Ludovico and the restitution of a citadel. Earlier letters, not Ludovico's: an agent in Rome on a plan to put Jacopo Piccinino in the pay of the Church (R5520, R5523, R5541). A report on the Breton marriage (R5453). Most pages have no gloss yet. | 43 pages: from ciphertext; no usable check against a key. | [Notes](sforza-160-records/README.md) |
+| Sforza chancery letters, DECODE records R5297 to R5587 (Archivio di Stato di Milano, Carteggio Sforzesco) | R5521 and R5542: most likely 20 July 1492. R5453: most likely 30 November 1491. R5520, R5523 and R5541: 1465 or before, most likely between 1455 and 1458. No year for the other pages | Letters of Ludovico Maria Sforza, duke of Bari, on a royal marriage, the bishop of Nitra, the pope's illness and the Turk (R5521, R5542). Ludovico and the restitution of a citadel. Earlier letters, not Ludovico's: an agent in Rome on a plan to put Jacopo Piccinino in the pay of the Church (R5520, R5523, R5541). A report on the Breton marriage (R5453). A military dispatch to the Duke of Milan on horsemen, the Venetians and pay-soldiers (R5422, partial read). Most pages have no gloss yet. | 44 pages: from ciphertext; no usable check against a key. | [Notes](sforza-160-records/README.md) |
 
 ## The groups read from key
 
@@ -86,6 +87,7 @@ Each row names the key. The folders of Pallotto, Sessa, Francia 32 and Francia 3
 | Cosimo I de' Medici to Agnolo Niccolini, the earlier system, DECODE records R4034 to R4038 (Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1) | December 1537 to March 1538 | The papal tithes on Florence: half of the two tithes, one now and one a year later; the extension to accept. | 5 letters: from key (the archive's key table, DECODE record R4033). A read from ciphertext, made before, agrees with the archive's key table on 16 of 17 codes | [Notes](cosimo-1537/README.md) |
 | Sforza chancery letters, DECODE records R5488, R5528, R5579 and R5581 (Archivio di Stato di Milano, Carteggio Sforzesco) | no year read | The liberation of "Galeazo Pagnano"; a "fact of arms" put off for one year; discontent over ten thousand ducats and guards doubled in all the towns. | 5 pages: from key (the archive's key sheet, DECODE record R5347). 9 more pages are from key, with the cipher ledger's keys; the README lists them | [Notes](sforza-160-records/README.md) |
 | Rome to the nuncio Ceva, Francia 346, the early leaves R79 to R82 and R84 (Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346) | 1632 | The union of the crowns and plenipotentiaries in a third place; Ceva's talk with Richelieu; Montmorency beheaded; after Lützen, Monsieur's flight. | 5 records: from key (the key that George Lasry published on DECODE, as DECODE gives it, with 30 code values from decipherments of the time and context) | [Notes](francia-346-full/README.md#the-early-leaves-r79-to-r84) |
+| Prince Fabrizio Ruffo di Castelcicala to the Neapolitan ambassador in Madrid, DECODE records R9586 and R9588 (Archivio di Stato di Napoli, Ministero degli affari esteri, busta 2337) | February and June to July 1817 | The Anglo-Neapolitan commercial convention signed with Castlereagh in September 1816, a parallel convention with France, a 10% tariff reduction offered to Spain, King Charles III's 1759 cession without reservation, and an inquiry from the Spanish Chargé d'Affaires in London to Romano over the 1667 treaty. | 2 records: from key (surviving British Library key sheet, Add MS 32297, ff. 76-77, DECODE R3586, "Cifra Circolare. 1814. 1820."; 944 of 969 tokens decoded verbatim) | [Notes](castelcicala-1817/README.md) |
 
 ## Four ciphers with a known key, read as a check
 
@@ -154,6 +156,7 @@ DECODE's images are for research use only. They may not be redistributed or publ
 | Farnese to Poggio | R92 | DECODE record R92 (ff. 70r to 73v) |
 | Lord Cobham | R8488, R8490, R8492, R8493, R8495, R8496 | British Library, Harley MS 287 |
 | Salvius to Oxenstierna | R4338 to R4341 | Riksarkivet (Stockholm), Oxenstiernska samlingen E 708 |
+| Castelcicala (Cifra Circolare) | R9586, R9588; and R3586 (key sheet), R3588 (index) | Archivio di Stato di Napoli, Ministero degli affari esteri, busta 2337 (letters); British Library, Add MS 32297, ff. 76-77 and 80-81 (key and index) |
 
 - Zeschau to Seebach, 1841: DECODE record R5005 (HStAD, 10731 Sächsische Gesandtschaft in Russland, Nr. 12), https://de-crypt.org/decrypt-web/RecordsView/5005.
 - DECODE's record pages: https://de-crypt.org/decrypt-web/RecordsView/ followed by the record number.
@@ -295,7 +298,7 @@ The key family may already be in print. Narváez's 2025 article does not print t
 
 **Cosimo I:** `cosimo-1537/` has the notes, my two keys, and one page for each letter with a reading.
 
-**The Sforza letters, 160 more records:** `sforza-160-records/` has the notes, a table of every page that reads, my key of R5521 page 1, and one page for each record or set of pages read together.
+**The Sforza letters, 160 more records:** `sforza-160-records/` has the notes, a table of every page that reads, my keys of R5422 page 1 and R5521 page 1, and one page for each record or set of pages read together.
 
 **Pallotto:** `pallotto-1628/` has the notes and one page for each record that reads.
 
@@ -312,6 +315,8 @@ The key family may already be in print. Narváez's 2025 article does not print t
 **Hopken and Carlson (1739):** `hopken-1739/` has the notes, the provenance-tagged Code-1 key (`key.tsv`), the transcription of 11 bare pages (`p114R` to `p120R`), the frozen and expanded mechanical decodes, and the Swedish/English reading.
 
 **Willem Lodewijk (1594):** `willem-lodewijk-1594/` has the notes, the key table (`key.tsv`), the corrected transcription of all 9 runs, the mechanical decryption, the Dutch reading and the English translation.
+
+**Castelcicala (1817):** `castelcicala-1817/` has the notes, the British Library key table transcribed from Add MS 32297 ff. 76-77 (`key-cifra-circolare-r3586.tsv`), and the verbatim decodes, Italian readings and English translations of R9586 and R9588.
 
 **The French letters:**
 

@@ -1,0 +1,53 @@
+code	value	tokens	visual_shape	notes
+4	i	69	numeral 4 (looped or open 4 with horizontal middle bar and vertical tail)	also reads as null, n, c in some positions
+2	e	64	cursive 2 or z-wave (curved top moving right, flat bottom wave)	consistent
+I	r	63	dotted inverted-T (horizontal base bar, vertical center stem up, flanked by small dots)	also reads as g in some positions
+6	o	52	numeral 6 (curved upper stem ending in closed round bottom loop)	also reads as null, h, t in some positions
+o	a	47	plain small round o (no tail, no crossbar, no dots)	consistent
++	a	46	symmetric plus sign + (equal-armed cross)	also reads as i, o, c in some positions
+K	l	36	single-barred p (bowl on right, one crossbar through descender)	also reads as s, g, t in some positions; context favors l in la and loro
+b	t	36	tall-ascender lowercase b (straight vertical stem on left, round bottom-right loop)	consistent
+s	n	36	single slashed long-s (single tall curved S-stroke with diagonal slash across lower half)	consistent
+1	c	32	plain vertical stroke 1 (single upright stroke, no crossbar or dot)	also reads as e, z in some positions
+9	u	30	open backward-C hook (open on the left, curved tail going down-left)	also reads as t in some positions
+8	s	28	figure-eight 8	also reads as p in some positions
+a	u	28	tailed o (round loop with a straight horizontal tail extending right)	also reads as t, b, p in some positions
+t	o	28	small cursive lowercase t (short cross with curved foot to right)	also reads as null in some positions
+v	d	27	V-shaped lowercase v (sharp bottom vertex, two arms rising)	consistent
+f	e	24	standard lowercase f (curved top hook, straight stem, one horizontal middle bar)	consistent
+H	p	23	double-barred cross (vertical or slanted stroke crossed by two parallel bars)	also reads as m, s in some positions
+d	i	22	round uncial d (round bowl with curved ascender arching left over top)	alternate reading gives o
+E	i	21	compact et or ct ligature standing between cipher signs	alternate reading gives e
+q	_	21	plain q (closed bowl on left, straight uncrossed descender)	also reads as m in some positions; context favors m in mandato
+P	null	17	circled p (plain p with a small superscript circle to upper-right)	consistent
+O	m	15	barred o (round o pierced horizontally by a straight bar)	also reads as r, p, l in some positions
+X	a	14	dotted x (two crossed diagonal strokes with a dot directly above the crossing)	alternate reading gives i
+Q	l	12	double- or triple-barred q (closed bowl on left, two or three parallel bars across descender)	consistent
+L	c	11	plain undotted inverted-T (horizontal base bar, vertical stem up, no dots)	consistent; context favors h in paghe and ha
+R	c	11	capital R	also reads as d in some positions
+3	g	10	curved numeral 3 with lower loop or tail	consistent
+7	o	10	numeral 7 (horizontal top bar extending left with diagonal stroke going down-left)	also reads as q in some positions; context favors q in questo, quaranta, cinquecento
+T	a	10	capital T (flat horizontal top bar, centered vertical stem down)	alternate reading gives o
+*	g	8	three-stroke star or asterisk (x crossed horizontally through center by a third bar)	also reads as u, s in some positions
+S	n	8	double long-s ligature (two tall looped S-strokes side by side, slashed at bottom)	alternate reading gives s
+U	l	8	flat-bottomed square U (flat horizontal base with two upright arms)	also reads as x in some positions
+W	l	8	dotted double-o (two o loops joined by a horizontal bar with dots above or below)	also reads as x in some positions
+A	o	6	trefoil inverted-T (two bottom o loops joined by a bar with a vertical stalk to a top circle)	consistent
+C	_	6	left-tailed horizontal bracket (small open bracket with horizontal bar extending left)	alternate reading gives a
+x	i	6	plain x (two crossed diagonal strokes, no dot above)	consistent
+h	i	5	right-pointing tee (vertical stroke on left with one horizontal bar extending right)	consistent
+r	f	5	gamma or right-hook (vertical stem on left, horizontal top bar going right)	alternate reading gives b
+w	_	5	plain double-o (two o loops joined by a horizontal bar, no dots)	alternate reading gives l
+m	e	4	diagonally slashed m (cursive m crossed by a rising diagonal slash)	alternate reading gives a
+J	b	3	double-barred p (bowl on right, two parallel crossbars through descender)	also reads as m in some positions
+k	null	3	single-barred q (closed bowl on left, one crossbar through descender)	consistent
+D	_	2	closed triangle (closed flat base)	alternate reading gives a
+V	_	2	open inverted-V or lambda (open at bottom)	alternate reading gives s
+Y	e	2	double-barred f (tall f with two parallel horizontal bars across stem)	alternate reading gives l
+e	z	2	plain lowercase e	alternate reading gives c
+u	n	2	accented o (small o with a short acute tick directly above it)	consistent
+B	o	1	Greek phi (round circle pierced vertically by a single straight line)	consistent
+G	d	1	crossed uncial d (uncial d with a small cross stroke across upper ascender)	consistent
+M	d	1	ornate looped M (tall M with small loops at feet and peaks, row C18)	consistent
+N	l	1	circled e or t (small e or t with a superscript circle above)	alternate reading gives c
+p	_	1	plain p (closed bowl on right, uncrossed descender)	alternate reading gives d

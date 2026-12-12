@@ -11,16 +11,19 @@ The files in `transcription/` are my own transcription of the DECODE images, as 
 
 ## The files
 
-- 47 files, one for each of the 47 pages that this folder gives: `<record>_p<page>_signs.txt`. They hold 1,130 rows of 40 records.
+- 48 files, one for each of the 48 pages that this folder gives: `<record>_p<page>_signs.txt`. They hold 1,148 rows of 41 records.
 - The pages read with the cipher ledger's keys have no file here.
 - Three header lines start with `#`; R5582 page 1 has four. Then each row is one line: its label (`C01`, `C02`, ...) and the signs, split by spaces.
-- Clear text is not in the rows.
+- `R5422_p1_signs.txt` uses one single-character visual code per sign shape (documented in `key-r5422-page1.tsv`) and marks inline clear Latin or Italian phrases with `|`.
+- Clear text is not copied in the rows.
 
 ## The marks
 
 | Mark | Meaning |
 | --- | --- |
 | a label of capital letters, sometimes with digits (`BO`, `U01`, `CL01`) | one sign; a label names one sign shape of its own page only |
+| a single ASCII character (in `R5422_p1_signs.txt`) | one visual sign shape on R5422 page 1; `key-r5422-page1.tsv` describes all 52 shapes |
+| `|` (in `R5422_p1_signs.txt`) | position of an inline clear Latin or Italian phrase omitted from the cipher stream |
 | `?` | a sign that I do not read |
 
 ## Doubts

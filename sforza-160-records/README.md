@@ -1,11 +1,11 @@
 # Sforza chancery letters in cipher (Milan): the pages that read, of 160 more records
 
-DECODE holds 160 more records of Sforza cipher letters, R5297 to R5587, besides the nine of `../sforza-1597/`. They have 201 pages. 57 pages count as read in my record:
+DECODE holds 160 more records of Sforza cipher letters, R5297 to R5587, besides the nine of `../sforza-1597/`. They have 201 pages. 58 pages count as read in my record:
 
 - 14 pages from key, on my own transcription: 5 with the archive's key sheet, DECODE record R5347, and 9 with the cipher ledger's keys;
-- 43 pages from ciphertext: the key came from the cipher text alone. They have no usable check against a key.
+- 44 pages from ciphertext: the key came from the cipher text alone. They have no usable check against a key.
 
-This folder gives pages for 47 of them. It lists the 9 pages read with the ledger's keys with their state only, because that reading rests on the ledger's work. R5581 page 2 is not shown: its 54 signs are too few to be sure. Seven more pages are read with the ledger's key on the ledger's own rows only. They are the ledger's work and are not counted here.
+This folder gives pages for 48 of them. It lists the 9 pages read with the ledger's keys with their state only, because that reading rests on the ledger's work. R5581 page 2 is not shown: its 54 signs are too few to be sure. Seven more pages are read with the ledger's key on the ledger's own rows only. They are the ledger's work and are not counted here.
 
 The other pages are not read yet, are too small, or have no cipher rows. `../STATUS.md` gives their counts.
 
@@ -22,6 +22,7 @@ Only some pages have a gloss yet. As I read them:
 - **R5520, R5523 and R5541.** Not Ludovico's letters: an agent in Rome writes, in 1465 or before, most likely between 1455 and 1458. A plan to put "Iacomo Picenino" (perhaps Jacopo Piccinino) in the pay of the Church. The King of Aragon's secretary; the Florentines; "great confusion" at Piccinino's coming; the Venetians.
 - **R5559 and R5563.** An "enterprise", a "Pierantonio", an answer awaited from Naples; the chapters of an agreement, a restitution, the duke.
 - **R5453.** A report on the Breton marriage, most likely of 30 November 1491. Envoys of the Swiss League; the bride has herself called queen of France; a duchy for the duke of Orléans.
+- **R5422.** A military dispatch addressed to the Duke of Milan, read in part. About forty horsemen, taking a good course without waiting for a reply, repeated messages concerning the Venetians, and five hundred or six hundred pay-soldiers ("paghe") and three hundred pay-soldiers. Opening, closing, and personal names stay open.
 
 The names and dates are as the reads show them. I did not check them in registers. The years come from printed sources and open web pages, not from registers.
 
@@ -47,6 +48,7 @@ The names and dates are as the reads show them. I did not check them in register
 | R5509 p1 | from ciphertext | 1,693 | Italian | [r5509](records/r5509.md) |
 | R5432 p1 | from ciphertext | 1,443 | Italian | [r5432](records/r5432.md) |
 | R5421 p1 | from ciphertext | 1,397 | Italian | [r5421](records/r5421.md) |
+| R5422 p1 | from ciphertext; partial read | 933 | Italian | [r5422](records/r5422.md) |
 | R5501 p1 | from ciphertext | 1,078 | Italian | [r5501](records/r5501.md) |
 | R5574 p1 | from ciphertext | 1,056 | Italian | [r5574](records/r5574.md) |
 | R5419 p1 | from ciphertext | 1,031 | Italian | [r5419](records/r5419.md) |
@@ -74,12 +76,13 @@ The names and dates are as the reads show them. I did not check them in register
 
 - **No check against a key** for the pages read from ciphertext: no key sheet and no clear text checks them.
 - **Pages that one key reads together:** their rows do not mark where one page ends.
-- **Some readings are less sure** than the others: R5416, R5419, R5456, R5542, R5574, and the five pages of R5564 to R5584. Their pages say so.
+- **Some readings are less sure** than the others: R5416, R5419, R5422 (partial read), R5456, R5542, R5574, and the five pages of R5564 to R5584. Their pages say so.
 - **Names and dates** are as the reads show them, not checked in registers.
 
 ## Files
 
 - `records/`: one page for each record, or for each set of pages that one key reads together: its state, the gloss (where one exists) and the rows as read.
+- `key-r5422-page1.tsv`: my own key of R5422 page 1, from ciphertext: each single-character visual sign code, its primary decoded value, its token count (933 active signs across 52 sign shapes), its visual description, and notes on mixed or open values.
 - `key-r5521-page1.tsv`: my own key of R5521 page 1, from ciphertext: each sign label of my transcription, its value in the key, the letter that the rows show most often for it, and its count. A rare label can show another letter in the rows than the key's. Every page that this key reaches is read.
 - [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows, in `transcription/`, and how to read it.
 
