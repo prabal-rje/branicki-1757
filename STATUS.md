@@ -19,7 +19,7 @@ The states:
 | Cosimo I to Niccolini (R4034 to R4054) | the archive's key table R4033 (5 letters); from ciphertext, not checked against a key (14 letters) | Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1 | 21 records | 5 | 14 | 0 | 1 | 1 | 0 |
 | Francia 32 (R5612 to R5621) | Meister's printed key no. 65 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32 | 30 cipher pages | 27 | 0 | 0 | 3 | 0 | 0 |
 | Francia 346, the early leaves (R74 to R84) | the published key (19 pages); the clerk's decipherment only (R83, 1 page) | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346 | 20 pages | 20 | 0 | 0 | 0 | 0 | 0 |
-| Francia 346, the later records (R5625 to R5686) | the published key (31 records); a key from the clerk's decipherment (10 records); from ciphertext (6 records: R5634, R5638, R5639, R5673, R5676, R5678) | the same | 62 records | 41 | 6 | 13 | 1 | 1 | 0 |
+| Francia 346, the later records (R5625 to R5686) | the published key (31 records); a key from the clerk's decipherment (10 records); from ciphertext (6 records: R5634, R5638, R5639, R5673, R5676, R5678) | the same | 62 records | 41 | 6 | 14 | 0 | 1 | 0 |
 | Sessa (R9873 to R9905) | the cipher ledger's key, with added values from clear texts of the same letters | Real Academia de la Historia, Salazar A-31 and A-34 | 31 records | 30 | 0 | 0 | 0 | 1 | 0 |
 | R2856 | the clerk's decipherment of the time | Beinecke Library, GEN MSS 146 | 1 letter | 1 | 0 | 0 | 0 | 0 | 0 |
 | R8342 | – | British Library, Harley MS 6988, f. 208 | 1 record | 0 | 0 | 0 | 1 | 0 | 0 |
@@ -27,7 +27,7 @@ The states:
 | Salvius to Oxenstierna (R4339) | 1633 key from glossed siblings R4338 and R4340; blind check on unglossed R4339 | Riksarkivet, Oxenstiernska samlingen E 708 | 1 record | 1 | 0 | 0 | 0 | 0 | 0 |
 | Hopken and Carlson (Dec. 1739, p114R to p120R) | frozen gloss key (hopken1739 + Swedish glosses, 94.2%) + 50 bare-inferred Swedish syllables (99.6%) | Riksarkivet, Diplomatica Turcica SE/RA/2119/2119.1/I/9/21 | 11 bare pages | 11 | 0 | 0 | 0 | 0 | 0 |
 | Older code ciphers | – | see below | 8 cases | 0 | 0 | 8 | 0 | 0 | 0 |
-| **All** |  | | **791** | **362** | **219** | **79** | **97** | **33** | **1** |
+| **All** |  | | **791** | **362** | **219** | **80** | **96** | **33** | **1** |
 
 **581 of 791 units have a reading:** 362 from key and 219 from ciphertext. The units differ by collection: pages, records, letters or cases. Some of these readings are counted but not shown in this repository; the last list below names them. The single letters of the front page, the Morosini despatches, the Farnese letter and the Biglia letter are not in this table; the front page gives their state. The nine early Sforza records are in both.
 
@@ -43,7 +43,7 @@ Notes on the table:
 
 - **Sforza:** 57 pages.
 - **Botti:** R8618 page 2.
-- **Francia 346:** 13 records in an unusual set of signs (R5667, R5672, R5674, R5675, R5677, R5679 to R5686).
+- **Francia 346:** 14 records in an unusual set of signs (R5667, R5668, R5672, R5674, R5675, R5677, R5679 to R5686; R5668 is a full 29-line cipher page with interlinear decipherment).
 - **Older code ciphers, 8 cases:**
   - the letter of 1520 to the Este, DECODE record R1137 (Modena, Archivio di Stato, Ungheria b. 4);
   - Goertz, DECODE record R4350 (KB Stockholm I.g.18);
@@ -61,7 +61,6 @@ Notes on the table:
 - Pallotto: R219.
 - Cosimo: R4040, a letter in another system with too few codes.
 - Francia 32: R5616 f. 71v. My record also counts here R5618 f. 184v and R5620 f. 190r, two pages in another cipher.
-- Francia 346: R5668.
 - R8342 (British Library, Harley MS 6988, f. 208).
 
 ## What stays out of this repository

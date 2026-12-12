@@ -257,7 +257,7 @@ R5634, R5638, R5639, R5660 to R5666 and R5669 to R5671 do not read with the publ
 
 ### Three Madrid dispatches of 1633
 
-Three consecutive monthly dispatches from Madrid (`R5673`, `R5676` page 2 and `R5678` page 1) use a separate mixed cipher with digits `0` to `9`, 19 lowercase letter signs and a ringed 7 (`Z`). No surviving key and no contemporary clerk decipherment exist for these pages.
+Three consecutive monthly dispatches from Madrid (`R5673`, `R5676` page 2 and `R5678` page 1) use a separate mixed cipher with digits `0` to `9`, 19 lowercase letter signs and a ringed 7 (`Z`). No surviving key is known; R5676 carries a decipherment of the time on page 1 (f. 432), which this read did not open, copy or use.
 
 The shared key in [key-madrid-1633.tsv](key-madrid-1633.tsv) (80 entries: 67 firm and 13 probable) comes from the ciphertext alone, on my own transcription of the DECODE images (`transcription/R5673_f422r_signs.txt`, `transcription/R5676_f431r_signs.txt`, `transcription/R5678_f436r_signs.txt`). Two-digit codes stand for Italian letters, pairs ending in 3 (`13` to `93`, without `03`) plus `7` mark word spaces, and single letters and multi-sign groups stand for syllables, function words and open nomenclator entries. Proper names and titles in sparse nomenclator groups stay open, so all three pages are partial reads.
 
