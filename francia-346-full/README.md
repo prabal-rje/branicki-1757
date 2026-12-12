@@ -13,10 +13,10 @@ DECODE holds 73 records of Francia 346 (260 scans).
 | R5626, R5635 to R5637, R5640, R5642, R5643, R5645 to R5659: the first 22 digit records | 22 | read with the known key; a summary and a reading for each | the sections below; `r5626.md` to `r5659.md` |
 | R5627 to R5633, R5641, R5644 | 9 | read with the known key (R5641 is too small to judge); each carries a decipherment of the time | [The records added on 13 November](#the-records-added-on-13-november-2026) |
 | R74 to R78, the earlier leaves | 5 | read with the known key from my pilot transcription; R74 to R76 in fragments | the same section |
-| R5660 to R5666, R5669 to R5671 | 10 | do not read with the known key: another cipher; content from the clerk's decipherment or a clear copy; no decode | [Thirteen records in another cipher](#thirteen-records-in-another-cipher) |
+| R5660 to R5666, R5669 to R5671 | 10 | do not read with the known key; share the same three-capital cipher as R5667 and R5672 to R5686; content here from the clerk's decipherment or a clear copy; no full decode | [Thirteen records in another cipher](#thirteen-records-in-another-cipher) |
 | R5634, R5638, R5639 | 3 | do not read with the known key: another cipher; read from ciphertext with their own key ([key-r5634-r5638-r5639.tsv](key-r5634-r5638-r5639.tsv)) | [r5634.md](r5634.md), [r5638.md](r5638.md), [r5639.md](r5639.md) |
-| R5673, R5676, R5678 | 3 | other signs (Madrid, 1633); read from ciphertext alone with their own key ([key-madrid-1633.tsv](key-madrid-1633.tsv)) | [Three Madrid dispatches of 1633](#three-madrid-dispatches-of-1633); [r5673.md](r5673.md), [r5676.md](r5676.md), [r5678.md](r5678.md) |
-| R5667, R5668, R5672, R5674, R5675, R5677, R5679 to R5686 | 14 | other signs; open | [The other records](#the-other-records-of-the-file) |
+| R5667, R5672 to R5686 | 16 | other signs (Madrid, Vienna and Brussels, 1633 to 1634); read from ciphertext alone with one shared key ([key-madrid-1633.tsv](key-madrid-1633.tsv)) | [Sixteen Madrid, Vienna and Brussels dispatches of 1633 to 1634](#sixteen-madrid-vienna-and-brussels-dispatches-of-1633-to-1634); [r5667.md](r5667.md), [r5672.md](r5672.md) to [r5686.md](r5686.md) |
+| R5668 | 1 | other signs (Madrid, 1 January 1633, f. 405r); carries an interlinear decipherment of the time above every cipher row; no blind read made | [The other records](#the-other-records-of-the-file) |
 | R79 to R82, R84 | 5 | from key (the key that George Lasry published), on DECODE's own transcription | [The early leaves R79 to R84](#the-early-leaves-r79-to-r84) |
 | R83 | 1 | another cipher; only the clerk's decipherment above the rows reads; no decode | the same section |
 | R5625 | 1 | a letter in clear | the same section |
@@ -227,7 +227,7 @@ R5634, R5638, R5639, R5660 to R5666 and R5669 to R5671 do not read with the publ
 - The cipher ledger's notes of 29 October 2026 already say that R5670 uses a different system.
 - **Twelve of the 13 carry a decipherment of the time between the cipher rows,** in my transcription. R5666 shows none there. A letter in clear stands on its later leaves, and I take it as the text of that cipher letter. This is my inference.
   - **R5634, R5638 and R5639:** read from ciphertext alone, without opening the decipherments of the time. They share a two-digit letter cipher with single-digit nulls ([key-r5634-r5638-r5639.tsv](key-r5634-r5638-r5639.tsv)). All three letters concern the same business: the renunciation of a priory, pensions, compensation and four thousand scudi ([r5634.md](r5634.md), [r5638.md](r5638.md), [r5639.md](r5639.md)). Their cipher rows are in `transcription/`.
-  - **R5660 to R5666 and R5669 to R5671:** my tests found no cut of their rows that fits a letter cipher. No decode of mine exists. Their pages say what each letter says, in my words. The source is the clerk's decipherment of the time, or a clear copy on the leaves of the same record. The pages do not copy these texts.
+  - **R5660 to R5666 and R5669 to R5671:** my earlier digit-only tests found no cut of their rows, so their pages here report only what the clerk's decipherment of the time or a clear copy says, with no full decode. Later short ciphertext checks across R5660, R5664, R5666, R5669 and R5670 show that all ten records (October 1632 to September 1634) share the same three-capital Vatican cipher as R5667 and R5672 to R5686, unifying all 27 records R5660 to R5686. The pages do not copy the clerks' texts.
 - One page, R5669 f. 407r, has no transcription yet.
 
 **What the ten letters say.** They come from Vienna and Madrid, 1632 to 1634.
@@ -255,17 +255,34 @@ R5634, R5638, R5639, R5660 to R5666 and R5669 to R5671 do not read with the publ
 2. **A message that must not look Imperial.** At Vienna in November 1632, the Imperial side asked for a sign of French good will. A letter of the King, or a spoken message in his name, would do. The addressee was to present the idea as his own, never as the idea of the Emperor or his ministers (R5665 ff. 395r, 396r and 396v).
 3. **A commission to treat.** At Madrid in [?March] 1633, the writer obtained an order of the King of Spain. Ambassador [?Benavides] may now enter the peace treaty, and so may the [?Marquis] of Aitona in Flanders (R5671 f. 416v). A later letter notes that Bautru could not get such a faculty (R5671 f. 418r; see R5666).
 
-### Three Madrid dispatches of 1633
+### Sixteen Madrid, Vienna and Brussels dispatches of 1633 to 1634
 
-Three consecutive monthly dispatches from Madrid (`R5673`, `R5676` page 2 and `R5678` page 1) use a separate mixed cipher with digits `0` to `9`, 19 lowercase letter signs and a ringed 7 (`Z`). No surviving key is known; R5676 carries a decipherment of the time on page 1 (f. 432), which this read did not open, copy or use.
+Sixteen bare-cipher dispatches from Madrid (8 records), Vienna (7 records) and Brussels (1 record), spanning April 1633 to February 1634, share one mixed cipher with digits `0` to `9`, lowercase letter signs and a ringed 7 (`Z`). Short ciphertext checks on R5660, R5664, R5666, R5669 and R5670 show that the ten earlier records in this file (R5660 to R5666 and R5669 to R5671, October 1632 to September 1634) also use this same three-capital Vatican cipher, unifying all 27 records R5660 to R5686.
 
-The shared key in [key-madrid-1633.tsv](key-madrid-1633.tsv) (80 entries: 67 firm and 13 probable) comes from the ciphertext alone, on my own transcription of the DECODE images (`transcription/R5673_f422r_signs.txt`, `transcription/R5676_f431r_signs.txt`, `transcription/R5678_f436r_signs.txt`). Two-digit codes stand for Italian letters, pairs ending in 3 (`13` to `93`, without `03`) plus `7` mark word spaces, and single letters and multi-sign groups stand for syllables, function words and open nomenclator entries. Proper names and titles in sparse nomenclator groups stay open, so all three pages are partial reads.
+The shared key in [key-madrid-1633.tsv](key-madrid-1633.tsv) (80 entries: 67 firm and 13 probable) came from the ciphertext alone of the three Madrid dispatches R5673, R5676 (page 2) and R5678 (page 1). That same key was then applied with no refit to my own transcriptions of the other 13 bare-cipher dispatches (15 pages in `transcription/`), without opening any decipherment of the time. Two-digit codes stand for Italian letters, pairs ending in 3 (`13` to `93`, without `03`) plus `7` mark word spaces, and single letters and multi-sign groups stand for syllables, function words and open nomenclator entries. Proper names, titles and local Vienna or Brussels homophones stay open, so all 16 records are partial reads.
+
+- **Unopened decipherment leaves and an archival misbinding.** Fifteen of these 16 records have a contemporary decipherment leaf inside DECODE, none of which was opened, copied or used in these reads. A post-read archival check showed that DECODE misbound the contemporary decipherment of [R5678](r5678.md) page 1 (f. 436r) into [R5677](r5677.md) page 3 (f. 435r), while R5678 page 2 (f. 437r) deciphers a different letter whose cipher leaf is not in DECODE. Among all 17 records in this group (R5667, R5668 and R5672 to R5686), [R5673](r5673.md) (f. 422r, Madrid, 14 April 1633) is the sole record with no matching contemporary decipherment leaf in DECODE.
+- **Brussels local shape.** On [R5672](r5672.md) (f. 420r), the Brussels scribe writes digit `8` as a tall looped `d` (108 times). The transcription keeps visual `d`, and the decode reads `d` as `8` with no refit of the key.
+- **Inline clear text.** On [R5681](r5681.md) (f. 445r), seven short inline clear-text phrases inside rows C01, C08, C14 and C15 and the clear Italian prose on the lower half of the page are not copied.
 
 | Record | Place, date and folio | Rows and active signs | What reads, in one line |
 | --- | --- | --- | --- |
+| [R5667](r5667.md) | Madrid, 16 January 1634, f. 402r (page 4) | 19 rows; 1,307 active signs | Renewed representations, promoting and cooperating, welcomed zeal, never failing on his part, delivering, hope for an opening, and "lustrier" |
+| [R5672](r5672.md) | Brussels, 3 September 1633, f. 420r (page 1) | 16 rows; 1,035 active signs | Something not had, sending and receiving, a renewal, their work, and forces preparing first to take the field ("uscir in cam[p]agna") |
 | [R5673](r5673.md) | Madrid, 14 April 1633, f. 422r | 16 rows; 1,119 active signs | Truth, an agreed settlement ("dell agiustato"), a faculty for "monsu", a request made several times, an "ilustrisimo", a prior dispatch and a separate part |
+| [R5674](r5674.md) | Vienna, 27 April 1633, f. 425r (page 1) | 28 rows; 1,814 active signs | Arrival at court, a message of 23 March, discovering disputed points ("i punti controuersi"), replies, committing, actions, and keeping parties united |
+| [R5675](r5675.md) | Madrid, 1 May 1633, ff. 427r-v (pages 2 and 1) | 41 rows; 2,841 active signs | Five items from March and April, replies, the Swede ("sueco"), authority, a settlement, "monti", sending a writing, and pressing the matter to overcome difficulties |
 | [R5676](r5676.md) | Madrid, 12 May 1633, f. 431r (page 2) | 30 rows; 2,233 active signs | A settlement, proposed terms, a conference, a signed writing, correspondence, mediation ("mezanita"), a preparatory writing, sharing it to settle points between the parties, and two other effects mentioned shortly before |
+| [R5677](r5677.md) | Vienna, 18 May 1633, f. 433r (page 1) | 22 rows; 1,413 active signs | A copy, "campegi", one party and the other, particulars, refusing plenipotentiaries in a third place ("in [l]uogo terzo"), campaign outcomes, enemies and delay |
 | [R5678](r5678.md) | Madrid, 15 June 1633, f. 436r (page 1) | 25 rows; 1,733 active signs | Being disposed to act, a writing and reply, accustomed prudence, distancing the parties over their claims ("pretensioni"), persistence, standing firm on the fundamental point, and noting that something would be superfluous and useless |
+| [R5679](r5679.md) | Madrid, 22 September 1633, ff. 441r-v (pages 2 and 3) | 42 rows; 2,674 active signs | Another signed writing, the greatest difficulties and sole controversies, easing one with the other, other interests, acting to the same end, necessity, and a matter between the two crowns |
+| [R5680](r5680.md) | Vienna, 28 September 1633, f. 443r (page 3) | 18 rows; 1,277 active signs | Reply and proposals, terms, departure, court, power to mature the points ("maturare i punti"), availing oneself, hope and a conclusion |
+| [R5681](r5681.md) | Vienna, 5 October 1633, f. 445r (page 2) | 15 rows; 1,073 active signs | Communicating, sufficiency in treating, particular interests, departing in two or three days, the mentioned points, finding a compromise, and a third place |
+| [R5682](r5682.md) | Vienna, 12 October 1633, f. 448r (page 2) | 18 rows; 1,347 active signs | Arriving within a few days, power, interests, facilitating, points, hope, advantage, general proposals, and observing the same |
+| [R5683](r5683.md) | Vienna, 2 November 1633, f. 450r (page 3) | 12 rows; 840 active signs | Something cooling ("andata la fredando"), what was spoken, wider and sufficient powers, what occurred concerning a matter, and "moienuic" (Moyenvic) |
+| [R5684](r5684.md) | Vienna, 30 November 1633, f. 452r (page 1) | 17 rows; 1,187 active signs | An event, inducing to greater things, motives and replying, operations, enemies, coming to plenipotentiaries, refusing, and a more precise disposition |
+| [R5685](r5685.md) | Madrid, 30 December 1633, f. 454r (page 1) | 28 rows; 1,778 active signs | Vigilance and prudent solicitude, forestalling a request, assistance, piety, other crowns, concern lest advances cool a settlement, an equal and constant disposition, "monti" and "padre" |
+| [R5686](r5686.md) | Madrid, 1 February 1634, f. 456r (page 1) | 19 rows; 1,118 active signs | Contents, hope for a new reply with greater opening, "monti", warming up what is established there, points in controversy, arrival of Lustrier, effective measures, January, and an anticipated command |
 
 ## The key
 
@@ -328,17 +345,17 @@ The cipher writes no double letters, so "sarebe" stands for "sarebbe". The readi
 ## The other records of the file
 
 - **R5625** is a letter in clear. It holds no cipher. DECODE catalogues 9 pages but shows 2 scans.
-- **17 records use other signs:** three Madrid dispatches of 1633 (R5673, R5676 and R5678) are read from ciphertext alone with their own key ([Three Madrid dispatches of 1633](#three-madrid-dispatches-of-1633)). The other 14 records (R5667, R5668, R5672, R5674, R5675, R5677 and R5679 to R5686) name Madrid, Vienna and Brussels, and stay open.
+- **17 records use other signs:** 16 bare-cipher dispatches from Madrid, Vienna and Brussels (R5667 and R5672 to R5686) are read from ciphertext alone with one shared key ([Sixteen Madrid, Vienna and Brussels dispatches of 1633 to 1634](#sixteen-madrid-vienna-and-brussels-dispatches-of-1633-to-1634)). One record, R5668 (Madrid, 1 January 1633, f. 405r), carries a contemporary interlinear decipherment above every cipher row, so no blind transcription or read was made.
 - **R79 to R82 and R84** are read from key (the key that George Lasry published), on DECODE's own transcription: see [The early leaves R79 to R84](#the-early-leaves-r79-to-r84). DECODE marks them "Decrypted" or "Partially decrypted". R83 uses another system.
 - **Francia 32** is another file (1590 to 1592) in another cipher. See `../francia-32/README.md`.
 
 ## Credits
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project (Héder and Megyesi 2022): records R74 to R82, R84, R5626 to R5634, R5635 to R5639, R5640 to R5644, R5645 to R5659, R5660 to R5666, R5669 to R5671, R5673, R5676 and R5678. https://de-crypt.org/decrypt-web/RecordsList
+- **DECODE**, the database of historical ciphers of the DECRYPT project (Héder and Megyesi 2022): records R74 to R82, R84, R5626 to R5634, R5635 to R5639, R5640 to R5644, R5645 to R5667 and R5669 to R5686. https://de-crypt.org/decrypt-web/RecordsList
 - **The archive:** Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346.
 - **The key:** George Lasry, Beáta Megyesi and Nils Kopal (2020). The ledger's values for three-digit codes and two pairs: the cipher ledger at https://github.com/dbourdeau/cyphersolver.
 
-DECODE's images are for research use only. They may not be redistributed or published without permission from the archive. No DECODE image is in this repository. The cipher rows in `transcription/` (the 22 records R5626 to R5659, the three records R5634, R5638 and R5639, and the three Madrid records R5673, R5676 and R5678) are my own transcription of the DECODE images. Each decode line gives its record, folio and row.
+DECODE's images are for research use only. They may not be redistributed or published without permission from the archive. No DECODE image is in this repository. The cipher rows in `transcription/` (the 22 records R5626 to R5659, the three records R5634, R5638 and R5639, and the 16 Madrid, Vienna and Brussels records R5667 and R5672 to R5686) are my own transcription of the DECODE images. Each decode line gives its record, folio and row.
 
 ## Files
 
@@ -348,6 +365,6 @@ DECODE's images are for research use only. They may not be redistributed or publ
 - `r79.md` to `r84.md` (without R83): the early leaves added on 19 November, with a summary and the decode
 - `r5660.md` to `r5666.md` and `r5669.md` to `r5671.md`: ten records in another cipher: what each letter says, from the decipherment of the time or a clear copy; no decode
 - `r5634.md`, `r5638.md`, `r5639.md`: three records in another cipher, read from ciphertext alone, with their key in `key-r5634-r5638-r5639.tsv` and their cipher rows in `transcription/`
-- `r5673.md`, `r5676.md`, `r5678.md`: three Madrid dispatches of 1633 in another cipher, read from ciphertext alone, with their shared key in `key-madrid-1633.tsv` and their cipher rows in `transcription/`
+- `r5667.md` and `r5672.md` to `r5686.md`: 16 Madrid, Vienna and Brussels dispatches of 1633 to 1634 in another cipher, read from ciphertext alone with one shared key in `key-madrid-1633.tsv` and their cipher rows in `transcription/`
 - `rereads.md`: the decode of ten pages that my pipeline read again
-- [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows of the 28 transcribed records in `transcription/`, and how to read them
+- [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows of the 41 transcribed records in `transcription/`, and how to read them

@@ -9,7 +9,7 @@ This repository holds my readings of historical cipher letters, from the 15th ce
 | [Sforza chancery letters, 160 more records](sforza-160-records/README.md) | 57 of 201 pages | 14 from key: 5 with the archive's key sheet R5347 (4 shown; R5581 page 2 has too few signs to be sure), 9 with the cipher ledger's keys (listed); 43 from ciphertext, with no usable check against a key |
 | [Sforza chancery letters, nine records](sforza-1597/README.md) | 9 records | from ciphertext; partial reads; not checked against a key |
 | [Morosini](morosini-1587/README.md), 1587 to 1589 | 35 records | from ciphertext; checked against the key that A. Meister printed and George Lasry rebuilt in part: 95.1% of the matched single-letter codes right, and 72.7% of all single-letter codes recovered |
-| [Francia 346](francia-346-full/README.md), 1632 to 1634 | 31 later records and 10 early records (R74 to R82, R84), plus 6 records in two other ciphers (R5634, R5638, R5639; and Madrid 1633: R5673, R5676, R5678) | from key (the key that George Lasry published on DECODE; for the early records, with 30 code values from decipherments of the time and context). My earlier reading of the 22 later records from ciphertext agrees with the key on 98.8% of its shown true letters. R5634, R5638 and R5639 are read from ciphertext alone with their own key, and the three Madrid 1633 dispatches (R5673, R5676, R5678) are read from ciphertext alone with a separate shared key |
+| [Francia 346](francia-346-full/README.md), 1632 to 1634 | 31 later records and 10 early records (R74 to R82, R84), plus 19 records in two other ciphers (R5634, R5638, R5639; and Madrid, Vienna and Brussels 1633 to 1634: R5667, R5672 to R5686) | from key (the key that George Lasry published on DECODE; for the early records, with 30 code values from decipherments of the time and context). My earlier reading of the 22 later records from ciphertext agrees with the key on 98.8% of its shown true letters. R5634, R5638 and R5639 are read from ciphertext alone with their own key, and the 16 Madrid, Vienna and Brussels dispatches (R5667, R5672 to R5686) are read from ciphertext alone with one shared key |
 | [Pallotto to Cardinal Barberini](pallotto-1628/README.md), 1628 | 69 of 70 records | from key (the 1628 key) |
 | [The Duke of Sessa to Charles V](sessa-1524/README.md), 1524 to 1525 | 30 records | from key (the cipher ledger's key, with added values) |
 | [Filippo Sega to Rome, Francia 32](francia-32/README.md), 1590 to 1591 | 27 of 30 cipher pages | from key (Meister's printed key no. 65) |
@@ -149,7 +149,7 @@ DECODE's images are for research use only. They may not be redistributed or publ
 | Pallotto | R215 to R235, R237 to R242, R244 to R285 and R318 | Biblioteca Apostolica Vaticana, Barb. lat. 6956 |
 | Sessa | R9873 to R9881, R9883 to R9887, R9889 to R9901 and R9903 to R9905 | Real Academia de la Historia, Madrid, Colección Salazar y Castro A-31 and A-34 |
 | Francia 32 | R5612 to R5621 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32 |
-| Francia 346 | R74 to R82, R84, R5626 to R5666, R5669 to R5671, R5673, R5676 and R5678; the appendix of my reading from ciphertext: R5642, R5645, R5646, R5649, R5650 and R5651 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346 |
+| Francia 346 | R74 to R82, R84, R5626 to R5667 and R5669 to R5686; the appendix of my reading from ciphertext: R5642, R5645, R5646, R5649, R5650 and R5651 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346 |
 | Morosini | R17, R18 to R22, R27 to R49, R51, R52 and R55 to R58 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 22 (R18 to R58) and Francia 18/3 (R17) |
 | Farnese to Poggio | R92 | DECODE record R92 (ff. 70r to 73v) |
 | Lord Cobham | R8488, R8490, R8492, R8493, R8495, R8496 | British Library, Harley MS 287 |
@@ -286,7 +286,7 @@ The key family may already be in print. Narváez's 2025 article does not print t
 
 - Nine more records, which carry a decipherment of the time, and the early leaves R74 to R82 and R84 have pages with a summary and the decode.
 - Thirteen records use another cipher. Three of them (R5634, R5638 and R5639) are read from ciphertext alone, with their key in `key-r5634-r5638-r5639.tsv` and their cipher rows in `transcription/`. The pages of the other ten report what a decipherment of the time or a clear copy says, with no decode. One of the ten holds only one short line.
-- Three Madrid dispatches of 1633 (`r5673.md`, `r5676.md`, `r5678.md`) use a separate mixed cipher and are read from ciphertext alone, with their shared key in `key-madrid-1633.tsv` and their cipher rows in `transcription/`.
+- Sixteen Madrid, Vienna and Brussels dispatches of 1633 to 1634 (`r5667.md` and `r5672.md` to `r5686.md`) use a separate mixed cipher and are read from ciphertext alone, with their shared key in `key-madrid-1633.tsv` and their cipher rows in `transcription/`. Short ciphertext checks show that the ten earlier records (`R5660` to `R5666`, `R5669` to `R5671`) also share this same cipher.
 - `key-and-key-free-read/` holds the key table and the frozen key-free read. `rereads.md` decodes ten pages that were read again.
 
 **Francia 32:** `francia-32/` has the notes and a page for each of the seven records with a reading from key.
