@@ -1,0 +1,83 @@
+# DECODE records R5673, R5676 (page 2) and R5678 (page 1). Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346.
+# Key from ciphertext alone. No surviving key and no decipherment of the time went into this table.
+code	kind	value	count	grade	note
+63	space	space	127	firm	two-digit X3 word space
+23	space	space	99	firm	two-digit X3 word space
+13	space	space	95	firm	two-digit X3 word space
+43	space	space	68	firm	two-digit X3 word space
+7	space	space	51	firm	single-sign word space
+93	space	space	24	firm	two-digit X3 word space
+83	space	space	21	firm	two-digit X3 word space
+53	space	space	19	firm	two-digit X3 word space
+33	space	space	11	firm	two-digit X3 word space
+d	space	space	7	firm	single-sign word space
+t	space	space	5	firm	single-sign word space
+65	letter	e	139	firm	two-digit letter code
+49	letter	a	110	firm	two-digit letter code
+10	letter	r	102	firm	two-digit letter code
+51	letter	o	99	firm	two-digit letter code
+52	letter	i	68	firm	two-digit letter code
+12	letter	t	65	firm	two-digit letter code
+96	letter	a	62	firm	two-digit letter code
+48	letter	u	61	firm	two-digit letter code (u/v)
+19	letter	p	58	firm	two-digit letter code
+89	letter	i	58	firm	two-digit letter code
+25	letter	n	55	firm	two-digit letter code
+20	letter	c	52	firm	two-digit letter code
+26	letter	s	52	firm	two-digit letter code
+8	letter	d	47	firm	single-sign letter code
+92	letter	r	41	firm	two-digit letter code
+54	letter	a	38	probable	two-digit letter code
+85	letter	r	33	firm	two-digit letter code
+99	letter	t	33	firm	two-digit letter code
+64	letter	o	32	firm	two-digit letter code
+41	letter	e	29	firm	two-digit letter code
+94	letter	l	29	firm	two-digit letter code
+40	letter	n	28	firm	two-digit letter code
+66	letter	f	25	firm	two-digit letter code
+42	letter	l	21	firm	two-digit letter code
+16	letter	g	20	firm	two-digit letter code
+2	letter	i	20	firm	single-sign letter code
+45	letter	o	17	probable	two-digit letter code
+60	letter	m	15	firm	two-digit letter code
+86	letter	u	15	probable	two-digit letter code (u/v)
+62	letter	u	14	firm	two-digit letter code (u/v)
+58	letter	e	13	firm	two-digit letter code
+24	letter	m	11	firm	two-digit letter code
+80	letter	z	9	firm	two-digit letter code
+02	letter	s	7	firm	two-digit letter code
+z	letter	n	7	firm	single-sign letter code
+46	letter	i	6	firm	two-digit letter code
+50	letter	g	6	firm	two-digit letter code
+61	letter	c	6	firm	two-digit letter code
+c12	letter	p	4	firm	multi-sign letter code
+15	syllable	si	35	firm	two-digit syllable
+e	syllable	al	25	firm	single-sign syllable
+q	syllable	st	20	firm	single-sign syllable
+n	syllable	mo	15	probable	single-sign syllable; alternates between mo and ma
+p	syllable	ui	15	probable	single-sign syllable; alternates with chi and la
+l	syllable	ti	11	firm	single-sign group; also stands at word breaks in R5678 C22
+m	syllable	sta	11	firm	single-sign syllable
+w	syllable	lia	10	firm	single-sign syllable
+00	syllable	gi	9	probable	two-digit syllable
+6	syllable	lle	9	firm	single-sign syllable
+c	syllable	in	9	firm	single-sign syllable
+68	syllable	ica	8	firm	two-digit syllable
+51q	syllable	ont	7	firm	multi-sign syllable
+7826	syllable	one	6	firm	multi-sign syllable
+1096	syllable	re	5	firm	multi-sign syllable
+2520	syllable	ltr	5	firm	multi-sign syllable
+al	syllable	ore	5	firm	multi-sign syllable
+21	syllable	un	4	firm	two-digit syllable
+6951	syllable	no	3	probable	multi-sign syllable; also reads do in two places
+9051	syllable	za	3	firm	multi-sign syllable
+442	word	la	9	probable	multi-sign function word
+808	word	che	6	firm	multi-sign function word
+814	word	il	5	firm	multi-sign function word
+821	word	che	5	firm	multi-sign function word
+968	word	il	4	firm	multi-sign function word
+h248	word	che	4	probable	multi-sign group; may hold an open nomenclator value
+y	null	null	46	probable	single-sign null or open mark
+r	null	null	18	probable	single-sign null or open mark
+u	null	null	6	probable	single-sign null or open mark
+826Z	null	null	3	probable	multi-sign null or open group

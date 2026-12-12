@@ -15,7 +15,8 @@ DECODE holds 73 records of Francia 346 (260 scans).
 | R74 to R78, the earlier leaves | 5 | read with the known key from my pilot transcription; R74 to R76 in fragments | the same section |
 | R5660 to R5666, R5669 to R5671 | 10 | do not read with the known key: another cipher; content from the clerk's decipherment or a clear copy; no decode | [Thirteen records in another cipher](#thirteen-records-in-another-cipher) |
 | R5634, R5638, R5639 | 3 | do not read with the known key: another cipher; read from ciphertext with their own key ([key-r5634-r5638-r5639.tsv](key-r5634-r5638-r5639.tsv)) | [r5634.md](r5634.md), [r5638.md](r5638.md), [r5639.md](r5639.md) |
-| R5667, R5668, R5672 to R5686 | 17 | other signs; a blind fit is in progress | [The other records](#the-other-records-of-the-file) |
+| R5673, R5676, R5678 | 3 | other signs (Madrid, 1633); read from ciphertext alone with their own key ([key-madrid-1633.tsv](key-madrid-1633.tsv)) | [Three Madrid dispatches of 1633](#three-madrid-dispatches-of-1633); [r5673.md](r5673.md), [r5676.md](r5676.md), [r5678.md](r5678.md) |
+| R5667, R5668, R5672, R5674, R5675, R5677, R5679 to R5686 | 14 | other signs; open | [The other records](#the-other-records-of-the-file) |
 | R79 to R82, R84 | 5 | from key (the key that George Lasry published), on DECODE's own transcription | [The early leaves R79 to R84](#the-early-leaves-r79-to-r84) |
 | R83 | 1 | another cipher; only the clerk's decipherment above the rows reads; no decode | the same section |
 | R5625 | 1 | a letter in clear | the same section |
@@ -254,6 +255,18 @@ R5634, R5638, R5639, R5660 to R5666 and R5669 to R5671 do not read with the publ
 2. **A message that must not look Imperial.** At Vienna in November 1632, the Imperial side asked for a sign of French good will. A letter of the King, or a spoken message in his name, would do. The addressee was to present the idea as his own, never as the idea of the Emperor or his ministers (R5665 ff. 395r, 396r and 396v).
 3. **A commission to treat.** At Madrid in [?March] 1633, the writer obtained an order of the King of Spain. Ambassador [?Benavides] may now enter the peace treaty, and so may the [?Marquis] of Aitona in Flanders (R5671 f. 416v). A later letter notes that Bautru could not get such a faculty (R5671 f. 418r; see R5666).
 
+### Three Madrid dispatches of 1633
+
+Three consecutive monthly dispatches from Madrid (`R5673`, `R5676` page 2 and `R5678` page 1) use a separate mixed cipher with digits `0` to `9`, 19 lowercase letter signs and a ringed 7 (`Z`). No surviving key and no contemporary clerk decipherment exist for these pages.
+
+The shared key in [key-madrid-1633.tsv](key-madrid-1633.tsv) (80 entries: 67 firm and 13 probable) comes from the ciphertext alone, on my own transcription of the DECODE images (`transcription/R5673_f422r_signs.txt`, `transcription/R5676_f431r_signs.txt`, `transcription/R5678_f436r_signs.txt`). Two-digit codes stand for Italian letters, pairs ending in 3 (`13` to `93`, without `03`) plus `7` mark word spaces, and single letters and multi-sign groups stand for syllables, function words and open nomenclator entries. Proper names and titles in sparse nomenclator groups stay open, so all three pages are partial reads.
+
+| Record | Place, date and folio | Rows and active signs | What reads, in one line |
+| --- | --- | --- | --- |
+| [R5673](r5673.md) | Madrid, 14 April 1633, f. 422r | 16 rows; 1,119 active signs | Truth, an agreed settlement ("dell agiustato"), a faculty for "monsu", a request made several times, an "ilustrisimo", a prior dispatch and a separate part |
+| [R5676](r5676.md) | Madrid, 12 May 1633, f. 431r (page 2) | 30 rows; 2,233 active signs | A settlement, proposed terms, a conference, a signed writing, correspondence, mediation ("mezanita"), a preparatory writing, sharing it to settle points between the parties, and two other effects mentioned shortly before |
+| [R5678](r5678.md) | Madrid, 15 June 1633, f. 436r (page 1) | 25 rows; 1,733 active signs | Being disposed to act, a writing and reply, accustomed prudence, distancing the parties over their claims ("pretensioni"), persistence, standing firm on the fundamental point, and noting that something would be superfluous and useless |
+
 ## The key
 
 - **The published key** gives 61 pair codes: 40 letter codes for 19 letters, and 21 syllable codes such as che, per and di. George Lasry reconstructed it, and it stands on DECODE with a key note of 24 October 2020.
@@ -315,17 +328,17 @@ The cipher writes no double letters, so "sarebe" stands for "sarebbe". The readi
 ## The other records of the file
 
 - **R5625** is a letter in clear. It holds no cipher. DECODE catalogues 9 pages but shows 2 scans.
-- **17 records use other signs:** R5667, R5668 and R5672 to R5686. A test before the key found another system. Their pages name Madrid and Vienna. They stay open.
+- **17 records use other signs:** three Madrid dispatches of 1633 (R5673, R5676 and R5678) are read from ciphertext alone with their own key ([Three Madrid dispatches of 1633](#three-madrid-dispatches-of-1633)). The other 14 records (R5667, R5668, R5672, R5674, R5675, R5677 and R5679 to R5686) name Madrid, Vienna and Brussels, and stay open.
 - **R79 to R82 and R84** are read from key (the key that George Lasry published), on DECODE's own transcription: see [The early leaves R79 to R84](#the-early-leaves-r79-to-r84). DECODE marks them "Decrypted" or "Partially decrypted". R83 uses another system.
 - **Francia 32** is another file (1590 to 1592) in another cipher. See `../francia-32/README.md`.
 
 ## Credits
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: records R74 to R82, R84, R5626 to R5634, R5635 to R5639, R5640 to R5644, R5645 to R5659, R5660 to R5666 and R5669 to R5671. https://de-crypt.org/decrypt-web/RecordsList
+- **DECODE**, the database of historical ciphers of the DECRYPT project (Héder and Megyesi 2022): records R74 to R82, R84, R5626 to R5634, R5635 to R5639, R5640 to R5644, R5645 to R5659, R5660 to R5666, R5669 to R5671, R5673, R5676 and R5678. https://de-crypt.org/decrypt-web/RecordsList
 - **The archive:** Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346.
 - **The key:** George Lasry, Beáta Megyesi and Nils Kopal (2020). The ledger's values for three-digit codes and two pairs: the cipher ledger at https://github.com/dbourdeau/cyphersolver.
 
-DECODE's images are for research use only. They may not be redistributed or published without permission from the archive. No DECODE image is in this repository. The digit rows of the 22 records R5626 to R5659 in `transcription/` are my own transcription of the DECODE images. Each decode line gives its record, folio and row.
+DECODE's images are for research use only. They may not be redistributed or published without permission from the archive. No DECODE image is in this repository. The cipher rows in `transcription/` (the 22 records R5626 to R5659, the three records R5634, R5638 and R5639, and the three Madrid records R5673, R5676 and R5678) are my own transcription of the DECODE images. Each decode line gives its record, folio and row.
 
 ## Files
 
@@ -335,5 +348,6 @@ DECODE's images are for research use only. They may not be redistributed or publ
 - `r79.md` to `r84.md` (without R83): the early leaves added on 19 November, with a summary and the decode
 - `r5660.md` to `r5666.md` and `r5669.md` to `r5671.md`: ten records in another cipher: what each letter says, from the decipherment of the time or a clear copy; no decode
 - `r5634.md`, `r5638.md`, `r5639.md`: three records in another cipher, read from ciphertext alone, with their key in `key-r5634-r5638-r5639.tsv` and their cipher rows in `transcription/`
+- `r5673.md`, `r5676.md`, `r5678.md`: three Madrid dispatches of 1633 in another cipher, read from ciphertext alone, with their shared key in `key-madrid-1633.tsv` and their cipher rows in `transcription/`
 - `rereads.md`: the decode of ten pages that my pipeline read again
-- [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows of the 22 records R5626 to R5659, in `transcription/`, and how to read it
+- [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows of the 28 transcribed records in `transcription/`, and how to read them
