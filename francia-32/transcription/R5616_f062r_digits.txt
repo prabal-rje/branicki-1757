@@ -2,17 +2,19 @@
 # My own transcription of the DECODE image. No DECODE image is published.
 # One cipher row per line, in page order. The labels are the rows of the decode lines in r5616.md. ‖ marks clear text, which this file does not copy.
 # Marks: [d?] = a doubtful digit; [a|b?] = two readings, the decode takes the left one when it is a digit; [?] = a sign not read; ⟨...⟩ and [... sign] describe a sign. TRANSCRIPTION.md lists the marks.
-L04 [⟨u-shaped sign⟩|4?][3|9?][2|7?]35422[3|9?]285224313732256285233282242[3|9?]732 ‖
-L05 ‖ [unresolved span] ‖ [unresolved span] ‖ ⟨two crossed uprights⟩52283342352425[6|8?]32354̄
-L06 2328373̂[unresolved span]37243[6|8?]37323[6|8?]37423[1?]3724⟨π-shaped sign⟩31[9|2?]4223̂36283742⟨crossed-loop sign⟩36
-L07 [7?]384229[9|3?]3594385̂3[3?]622 ‖[?] ‖ 364231[6|8?]28
-L08 9742293̂ ‖ [unresolved span] ⟨upright-on-baseline sign⟩52320525̄[unresolved span]4383[6|4?]28 ‖
-L09 234̄33[6|8?]2836 ‖ [unresolved span] ‖
-L10 ‖ 128 ‖ [6|4?]2212422[9?]283232 ‖ᵃ ‖
-L13 ‖ 352832231234237[9?]42292363728425232 ‖
-L14 ‖ f‖ 23̂7283132[6|8?]5̄2328
-L15 3532522̈⟨baseline-and-upright sign⟩2924373̂359̈24⟨x-shaped sign⟩373524253̂[6|8?]22[6|8?]232823̂2224522435243622
-L16 3528373̂29242342236335̄3537⟨ω-shaped sign⟩2228253542 ‖
-L17 ‖ 36242[9?]3̂3632315̄22̈32234237243̄2̈3[6|8?]32328363231 ‖
-L18 ‖ 6329283624373̂28̂328△5̄242[6|4?]294̄3633242328223255283̂3532
-L19 42225̄[3?]6[7?]243637423[8?]32293742 ‖
+C01 u 3 7 3 5 4 2 2 3 2 8 5 2 2 4 3 1 3 7 3 2 2 5 ⟨non-digit symbol⟩ 2 8 5 2 3 3 2 8 2 2 4 2 3 7 3 2 ‖
+C02 ‖ ⟨non-digit symbol⟩ 5 2 2 8 3 3 4 2 3 5 2 4 2 5 ⟨non-digit symbol⟩ 3 2 3 5 4̄
+C03 2 3 2 8 9 7 3̂ 5 2 9 9 3 2 f 9 9 8̂ 3 5 3̂ 3 7 2 4 3 6 3 7 3 2 3 6 3 7 4 2 3 1 3 5 2 4 n 3 1 2 4 2 2 3̂ 3 6 2 8 3 7 4 2 ⟨non-digit symbol⟩ 3 6
+C04 3 8 4 2 2 3 9̈ 3 5 2 4 3 6̂ 5 9 1 6 2 2̈ ‖ 3 6 4 2 3 1 ⟨non-digit symbol⟩ 2 8
+C05 3 7 4 2 2 9 3̂ ‖ ⟨non-digit symbol⟩ 5 2 3 2 0 5 2 5⁺ 3 5 4 2 3 2 3 6 2 8 ‖
+C06 2 3 4̄ 3 3 ⟨non-digit symbol⟩ 2 8 3 6 ‖
+C07 ‖ 1 2 8̇ ‖ ⟨non-digit symbol⟩ 2 1 2 4 2 9 2 8 3 1 3 2 ‖
+C08 ‖ 2 1 3̂ 2 9 4̄ 3 1 5⁺ ‖
+C09 ‖ 1 2 8̇ q ⟨non-digit symbol⟩ 2 4 i ‖
+C10 ‖ 3 5 2 8 5 2 2̈ 3 1 2 3 4 2 3 7 0 4 2 2 9 2̈ 3 6 3 7 2 8 4 2 5 2 3 2 ‖
+C11 ‖ 2 3 7̂ 2 8 3 1 3 2 ⟨non-digit symbol⟩ 5⁺ 2 3 2 8
+C12 3 5 3 2 5 2 2̈ ⟨non-digit symbol⟩ 2 9 2 4 3 7 3̂ 3 5 9̈ 2 4 x 3 7 3 5 2 4 2 3 3̂ 2 2 2 8 2 3 0 2 8 2 3 3̂ 2 2 2 4 5 2 2 2 3 5 2 4 3 6 2 2
+C13 3 5 2 8 3 7 3̂ 2 9 2 4 2 3 4 2 2 3 ⟨non-digit symbol⟩ 3 3 5⁺ 3 5 3 7 ⟨non-digit symbol⟩ 2 2 2 8 2 5 3 5 4 2 ‖
+C14 ‖ 3 6 2 4 2 9 3̂ 3 6 3 2 3 1 5⁺ 5 2 2̈ 3 1 2 3 4 2 3 7 2 4 2̈ 3 6 3 2 2 8 3 6 3 2 3 1 ‖
+C15 ‖ b 2 9 2 8 3 6 2 4 3 7 3̂ 2 8̂ 3 2 8 ⟨non-digit symbol⟩ 5⁺ 2 4 2 6 2 9 4̄ 3 6 3 3 2 4 2 3 2 8 2 2 3 2 8 5 2 8 3̂ 3 5 3 2
+C16 4 2 2 2 5⁺ 3̂ 7 2 4 3 6 3 7 4 2 3 8 3 2 2 9 3 7 4 2 ‖

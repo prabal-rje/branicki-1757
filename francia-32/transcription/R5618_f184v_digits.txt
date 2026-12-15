@@ -2,5 +2,6 @@
 # My own transcription of the DECODE image. No DECODE image is published.
 # One cipher row per line, in page order. The labels are the rows of the decode lines in r5618.md. ‖ marks clear text, which this file does not copy.
 # Marks: [d?] = a doubtful digit; [a|b?] = two readings, the decode takes the left one when it is a digit; [?] = a sign not read; ⟨...⟩ and [... sign] describe a sign. TRANSCRIPTION.md lists the marks.
-C01 144331074055[9|8?]57489472589317844387[9|8?]4237[9|8?]3862725843941431457336[9|8?]14177342[8|9?]
-C02 62283792[9|8?]14363142879437[9|8?]3862134216438425543473425514433631[9|8?]435237436237[9|8?]
+C01 1 4 4 3 3 1 2 7 4 2 5 5 ⟨non-digit symbol⟩ 5 7 4 3 9 4 7 2 5 8 9 3 1 7 8 4 4 3 8 7 ⟨non-digit symbol⟩ 4 2 3 7 ⟨non-digit symbol⟩ 3 8 6 2 7 2 5 8 4 3 9 4 1 4 3 1 4 3 7 3 3 6 ⟨non-digit symbol⟩ 1 4 1 7 7 9 4 2 ⟨non-digit symbol⟩
+C02 6 2 2 8 3 7 9 2 ⟨non-digit symbol⟩ 1 4 3 6 3 1 4 2 8 7 9 4 3 7 ⟨non-digit symbol⟩ 3 8 6 2 1 3 4 2 1 6 4 3 8 4 2 5 5 4 3 4 7 3 4 2 5 5 1 4 4 3 3 6 3 1 ⟨non-digit symbol⟩ 4 3 5 2 3 7 4 3 6 2 3 7 ⟨non-digit symbol⟩
+C03 4 3 2 5 5 8 ‖
