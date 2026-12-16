@@ -5,6 +5,8 @@ The collection brings together cipher keys, transcriptions, plaintext readings a
 
 [Branicki](#branicki-and-the-french-cipher-letters-in-warsaw) · [Browse by date](#browse-by-date) · [Letters and telegrams](#individual-letters-and-telegrams) · [Collections](#collections) · [Accuracy](#four-comparisons-with-known-keys) · [Methods](#methods-and-tools) · [Files](#files) · [Status](#status) · [Credits](#acknowledgments-and-archival-credits)
 
+![Map of European correspondence and archives from Toledo to Białystok and Stockholm to Rome. An inset shows the telegrams from Mexico City in 1911 and Veracruz in 1915.](assets/cipher-archive-map.svg)
+
 On 22 March 1757, Jan Klemens Branicki thanked Antoni Potocki for his letter. Then he switched to cipher.
 He wanted Potocki's help to publish a manifesto accusing an envoy of abusing his mission.
 
@@ -46,6 +48,8 @@ The opening seven signs of [446, line p1.01](transcription_446.txt) spell the fi
 
 Each pair works both ways. For instance, `a` gives `h` and `h` gives `a`.
 The 12 pairs are `a-h`, `b-q`, `c-r`, `d-s`, `e-l`, `f-t`, `g-z`, `i-m`, `k-x`, `n-o`, `p-u` and `w-y`.
+
+![Branicki's reciprocal alphabet. The five highlighted pairs b-q, e-l, i-m, n-o and p-u turn bpnmbpl into quoique.](assets/branicki-alphabet.svg)
 
 The [line-by-line decryption](decryption_446.txt) keeps the numbers in place.
 The [number table](letters/numbers.md) explains each proposed value.
@@ -119,6 +123,11 @@ The Mexican telegrams fall under 1462 (1911) and 1464 (1915).
 The same archive can hold several ciphers. The sections below separate them by the evidence used.
 
 [Recovered keys](#keys-recovered-from-ciphertext) · [Existing keys](#readings-with-existing-keys) · [Independent comparisons](#four-comparisons-with-known-keys) · [Archive shelfmarks](#archival-credits)
+
+![Bronzino's portrait of Cosimo I beside two cipher readings. In 1538, 29 0 14 19 16 0 reads sempre (always). In 1757, Branicki's bpnmbpl reads quoique (although).](assets/medici-branicki-plate.webp)
+
+In [Cosimo's cipher](cosimo-1537/key-main.tsv), both zeros stand for `e`.
+In [Branicki's opening word](reading_446.md#en-chiffre), `bp` gives `qu` twice.
 
 <a name="the-groups-read-from-ciphertext"></a>
 
@@ -461,6 +470,15 @@ To find a [DECODE record](https://de-crypt.org/decrypt-web/RecordsView/), append
 
 The [inventory](STATUS.md#older-code-ciphers) also credits the Archivio di Stato di Modena, KB Stockholm, the Nationaal Archief in The Hague, Hessisches Staatsarchiv Marburg and NARA.
 The Beinecke Library holds the Barras letter (GEN MSS 146).
+
+### Image credits
+
+All images in this repository are open access. They contain no restricted DECODE scans or crops.
+The map, alphabet diagram and plate design are original illustrations under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- **Map.** [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) supplies the public-domain coastlines, lakes and city coordinates. The dates refer to the letters and telegrams.
+- **Portrait.** Agnolo Bronzino, [*Portrait of Cosimo I de' Medici in Armour*](https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_Cosimo_I_de%27_Medici_in_armour_-_Google_Art_Project.jpg), c. 1545. Art Gallery of New South Wales, Sydney, 78.1996. Public domain, via Google Art Project and Wikimedia Commons.
+- **Cipher examples.** The plate shows one word from [Cosimo's letter to Niccolini (R4039)](cosimo-1537/records/r4039.md#plaintext-by-row) and one from [Branicki's letter to Potocki (AGAD 446)](reading_446.md#en-chiffre). The diagram shows [Branicki's twelve pairs](key.tsv).
 
 ### Keys, transcriptions and reuse
 

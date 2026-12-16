@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1680 372" width="1680" height="372" role="img" aria-labelledby="title description">
+<title id="title">Branicki's reciprocal alphabet, 1757</title>
+<desc id="description">Read each of the twelve pairs in either direction. The five highlighted pairs turn bpnmbpl into quoique. The pairs are a and h, b and q, c and r, d and s, e and l, f and t, g and z, i and m, k and x, n and o, p and u, w and y.</desc>
+<style>
+  text{font-family:Georgia,'Times New Roman','Liberation Serif',serif;font-size:71px;text-anchor:middle}
+  .active{color:#a23b28;fill:#8a2f20}
+  .caption{font-size:40px}
+</style>
+<defs>
+  <linearGradient id="paper" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#fff8e5"/><stop offset="1" stop-color="#ffedca"/>
+  </linearGradient>
+  <g id="exchange" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 140V179M-11 151 0 140 11 151M-11 168 0 179 11 168"/>
+  </g>
+  <g id="highlight">
+    <rect x="-49" y="40" width="98" height="238" rx="49" fill="#f8dcac" stroke="#be7544" stroke-width="2"/>
+  </g>
+</defs>
+<rect width="1680" height="372" fill="url(#paper)"/>
+<g stroke="#153e49" fill="none">
+  <rect x="5" y="5" width="1670" height="362" stroke-width="10"/>
+  <rect x="17" y="17" width="1646" height="338" stroke="#b37c40" stroke-width="2.5"/>
+</g>
+<g fill="#153e49" color="#28656b">
+  <g transform="translate(125 0)">
+
+    <text y="111">a</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">h</text>
+  </g>
+  <g transform="translate(255 0)" class="active">
+    <use xlink:href="#highlight"/>
+    <text y="111">b</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">q</text>
+  </g>
+  <g transform="translate(385 0)">
+
+    <text y="111">c</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">r</text>
+  </g>
+  <g transform="translate(515 0)">
+
+    <text y="111">d</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">s</text>
+  </g>
+  <g transform="translate(645 0)" class="active">
+    <use xlink:href="#highlight"/>
+    <text y="111">e</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">l</text>
+  </g>
+  <g transform="translate(775 0)">
+
+    <text y="111">f</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">t</text>
+  </g>
+  <g transform="translate(905 0)">
+
+    <text y="111">g</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">z</text>
+  </g>
+  <g transform="translate(1035 0)" class="active">
+    <use xlink:href="#highlight"/>
+    <text y="111">i</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">m</text>
+  </g>
+  <g transform="translate(1165 0)">
+
+    <text y="111">k</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">x</text>
+  </g>
+  <g transform="translate(1295 0)" class="active">
+    <use xlink:href="#highlight"/>
+    <text y="111">n</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">o</text>
+  </g>
+  <g transform="translate(1425 0)" class="active">
+    <use xlink:href="#highlight"/>
+    <text y="111">p</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">u</text>
+  </g>
+  <g transform="translate(1555 0)">
+
+    <text y="111">w</text>
+    <use xlink:href="#exchange"/>
+    <text y="247">y</text>
+  </g>
+</g>
+<path d="M100 317H520l16-5 14 5-14 5-16-5M1580 317H1160l-16-5-14 5 14 5 16-5" stroke="#ae7e42" fill="#ae7e42" stroke-width="2.5"/>
+<text x="840" y="328" class="caption" fill="#153e49">Five pairs spell <tspan fill="#8a2f20" font-style="italic">quoique</tspan></text>
+</svg>
