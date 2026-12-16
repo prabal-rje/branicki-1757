@@ -1,6 +1,12 @@
 # Cardinal Alessandro Farnese to Giovanni Poggio, 1542: English translation
 
-English translation of the readable stretches in [reading.md](reading.md), read from ciphertext alone on DECODE record R92.
+This English translation follows the [Italian passages](reading.md) recovered from DECODE R92.
+Folio and line numbers follow DECODE's public transcription of 2016.
+
+[Italian](reading.md) · [70r](#f-70r-l01l04) · [70v](#f-70v-l01l21) · [71r](#f-71r-l01l21) · [71v](#f-71v-l01l21) · [72r](#f-72r-l01l22) · [72v to 73r](#ff-72v73r-l03l16)
+
+The partial reading uses ciphertext alone. `[...]` marks missing or unreadable text.
+Brackets preserve gaps and uncertain references in the Italian.
 
 ## f. 70r (L01–L04)
 
@@ -35,3 +41,5 @@ English translation of the readable stretches in [reading.md](reading.md), read 
 > **f. 72v, L03–L08.** [...] Signor Ridolfo Gonzaga, son of Signor Giovan Francesco [...] has seized [...] the fortress of [...] castle in the Mantuan territory of Signor [...] his brother, with [...] infantry, with a show of wishing to do more [...] for the preparations that [...]
 >
 > **f. 73r, L03–L11.** [...] in the territory of those [...] has begun to fortify, continuing also [...] of the said Ridolfo [...] the fortification of the castle [...]
+
+[Farnese to Poggio](README.md) · [Decryption](decryption.txt) · [Back to top](#cardinal-alessandro-farnese-to-giovanni-poggio-1542-english-translation)

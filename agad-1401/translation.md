@@ -1,6 +1,13 @@
-# AGAD 1/338/0/1/1401: English translation
+# AGAD 1/338/0/1/1401, English translation
 
-From `reading.md`, with the same holes. `[175]` is an unread code group, `[?word]` is a doubtful reading, and a word in square brackets is supplied. Latin phrases are translated with the Polish. The reading marks the cipher in bold.
+Prussia, 4 February [?1736]. A courier from Versailles brings the French court's reply to the exiles.
+
+[Letter](#letter) · [Terms](#terms) · [French reply](#french-reply) · [Warsaw](#warsaw) · [Turkey and the Khan](#turkey-and-the-khan) · [Original languages](reading.md)
+
+The [Polish and Latin reading](reading.md) marks cipher passages in bold. This translation follows both languages.
+`[175]` marks an unread code group, `[?word]` a doubtful reading and other brackets a supplied word or editorial note.
+
+## Letter
 
 Monseigneur,
 
@@ -16,11 +23,15 @@ For so it was. When we received this wholly unexpected news, after so many assur
 
 So Orlik here was received most ungratefully by [613], and he was sent back wholly with this resolution. They cannot be at all content with this step, least of all with the unexpected removal of our lord from the Polish throne, a throne that has stood for ages for the safety of Polish freedom. They give no other answer than this. To the preliminary articles and to the abdication of the lord, if the whole French power must by our fate abandon him, they can never agree on other conditions, only on these.
 
+<a name="terms"></a>
+
 First. That Stanisław be first recognised by all the powers of Europe as King of Poland, rightly and lawfully elected, and that he enjoy this title for all his life, may God let it never end.
 
 Second. That he issue the summons to a Diet, convene all the estates of the Republic, and at that Diet use his royal rights, that is, give out the vacant offices. Only then, according to our laws, should he abdicate at that Diet. Only after the abdication of Stanisław, carried out with the consent of the Republic, should the reign of Augustus begin.
 
 Orlik was sent with this resolution, and with such a memorial, already sent ahead through His Honour the Field Quartermaster of the Crown, our envoy. I add a copy of it for Your Honour.
+
+<a name="french-reply"></a>
 
 Then, when we all hoped for a good answer, given our steadfast hearts and the unbreakable bond of our eternal friendship and understanding with the Most Serene French Power, a second courier came. He was sent from Versailles on 11 January and reached us here in twelve days. He brought this final reply from the French Court: Mr Du Theil, chief clerk of the bureau of Foreign Affairs, has been sent with these articles to the Court of Vienna, and at once, to support all these articles as far as he can at the negotiation in Vienna.
 
@@ -34,6 +45,8 @@ Stanisław himself strongly pressed for his own abdication, to meet the wishes o
 
 They answered, finally and with full submission, that the abdication of Stanisław, elected to the Polish throne by free votes, is already the last step in the ruin of freedom and the misfortune of the whole Republic. So they cannot in any way rush into it, and they begged for patience for some weeks, to deliberate.
 
+<a name="warsaw"></a>
+
 Meanwhile, not giving up in this last drowning and ruin of ours, [715] and the Treasurer of Lithuania offered of their own will to the confederated estates to go to Warsaw. They would there come to an understanding with the foreign ministers, above all with the imperial and Russian envoys, in case some negotiation to this end had already begun in Warsaw.
 
 So the said gentlemen wrote to Warsaw to Mr Keyserling, Envoy Plenipotentiary of Her Majesty the Tsarina, and obtained passports with full power to go and come back. Four days ago they left for Warsaw. What state of affairs they will find there, how they will be received, and what fate they will bring back for us and for the confederated estates, a short time will show. For they will surely come back here in person and report what is to be reported.
@@ -44,12 +57,18 @@ Stanisław wishes the Illustrious Lords, in all things, and all of us who await 
 
 Of the late Nuncio a rumour also spreads here, and the Warsaw Gazettes already confirm the same, that he was to come there and has already made a private and secret recognition of the Elector of Saxony, in the name of the Holy Father. But this has not yet followed in a public Consistory in Rome, and will not, until the Vienna negotiation decides our fate and the Republic's. For we by ourselves are now beyond any state of natural defence.
 
+<a name="turkey-and-the-khan"></a>
+
 Meanwhile, dear Benefactor: what does the Turkish power plan in this case there? What consequences appear there from the [?provocation] of Muscovy by the Khan ("Ham")? Is the war against the Tatars and the Khan ("Ham") not declared by [505]? Is the Khan ("Han") not already on the march for this purpose? Rumours of this have already grown strong here. We ask you to let us know through a special messenger, and we in turn, through the same man, will tell you our last fate.
 
 And I also report this to Your Honour for curiosity. [156] does not at all demand the abdication of Stanisław, and does not wish in any way that our pacification end in a general treaty. The reason is that we should leave no trace that our election was honest and theirs unjust. Afterwards, when we were to join, one by one or all together, only by a private arrangement or by a treaty, he would be free to break it at any time at the Diets, not allowing us, stripping us, and never withdrawing [5455] from [289].
 
-Your Honour's cordially well-wishing Brother and serving servant. The signature is a large flourish, not read.
+Your Honour's cordially well-wishing Brother and serving servant.
+
+*[The signature is an unreadable flourish.]*
 
 4 February [?1736].
 
 P.S. I ask you, dear Benefactor, to tell all this to His Grace the Bishop of Kiev and to all upholders of our just cause. Madame the Starost's wife of [?Pekrzyn] has arrived here in Prussia safely. But she does not go on to Königsberg, and she now stays in [?Biała] on the border.
+
+[Collection guide](README.md) · [Back to top](#agad-1338011401-english-translation)

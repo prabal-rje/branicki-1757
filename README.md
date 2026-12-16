@@ -1,174 +1,280 @@
 # Readings of historical cipher letters
 
-This repository holds my readings of historical cipher letters, from the 15th century to 1915. Each reading is marked in one of two ways. "From ciphertext" means that the key came from the cipher text alone. "From key" means that the reading uses a key that exists: a key of the time, a printed key or another person's key. Each folder names its sources, its key and the state of its reading.
+Diplomatic correspondence and telegrams from the 15th century to 1915.
+The collection brings together cipher keys, transcriptions, plaintext readings and English translations.
 
-| Group | Units | State |
+[Branicki](#branicki-and-the-french-cipher-letters-in-warsaw) · [Browse by date](#browse-by-date) · [Letters and telegrams](#individual-letters-and-telegrams) · [Collections](#collections) · [Accuracy](#four-comparisons-with-known-keys) · [Methods](#methods-and-tools) · [Files](#files) · [Status](#status) · [Credits](#acknowledgments-and-archival-credits)
+
+On 22 March 1757, Jan Klemens Branicki thanked Antoni Potocki for his letter. Then he switched to cipher.
+He wanted Potocki's help to publish a manifesto accusing an envoy of abusing his mission.
+
+[Read the French](reading_446.md) · [Read the English](translation_446.md) · [See the manuscript](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28224155) · [Try the key](key.tsv)
+
+The [collection inventory](STATUS.md) lists readings and unresolved cases.
+For the software, see the [Cipher Lab solver](https://github.com/prabal-rje/cipher-lab-solver) and [release page](https://prabal.ca/cipher-lab).
+
+## Browse by date
+
+| Period | Letters and collections |
+| --- | --- |
+| 15th century | [Sforza chancery](sforza-160-records/README.md) · [Lorenzo de' Medici](medici-1479/README.md) |
+| 1500 to 1569 | [Pucci](pucci-1514/README.md) · [Duke of Sessa](sessa-1524/README.md) · [Cosimo I](cosimo-1537/README.md) · [Farnese](farnese-1542/README.md) · [Charles V](charles-v-1542/README.md) · [Biglia](biglia-1565/README.md) |
+| 1570 to 1599 | [Bazin](bazin-1573/README.md) · [Morosini](morosini-1587/README.md) · [Cobham](cobham-1588/README.md) · [Sega, Francia 32](francia-32/README.md) · [Willem Lodewijk](willem-lodewijk-1594/README.md) |
+| 17th century | [Pallotto](pallotto-1628/README.md) · [Barberini and Ceva, Francia 346](francia-346-full/README.md) · [Selected leaves](francia-346-leaves/README.md) · [Salvius](salvius-1633/README.md) |
+| 18th century | [Botti](botti-1710/README.md) · [Guastalla](guastalla-1717/README.md) · [Polish exiles](agad-1401/README.md) · [Höpken and Carlson](hopken-1739/README.md) · [Lithuanian correspondence](letters/README.md) · [Wilno](agad-131/README.md) · [Branicki](reading_446.md) |
+| 1817 to 1915 | [Castelcicala](castelcicala-1817/README.md) · [Zeschau](zeschau-1841/README.md) · [González Garza](mexico-1911/README.md) · [Carranza](carranza-1915/README.md) |
+| Year unknown | [Nine Sforza letters](sforza-1597/README.md) in cartella 1597. The number identifies the box. |
+
+<a name="the-french-letters-agad-warsaw-fonds-338"></a>
+
+## Branicki and the French cipher letters in Warsaw
+
+One [reciprocal alphabet](key.tsv) reads five letters in AGAD, Warsaw, fonds 338. Each reference starts with `1/338/0/1/`.
+The writers used French in cipher and reserved numbers for names, titles, sums of money and dates.
+Four letters are nearly complete. [Letter 131](agad-131/README.md) mixes clear Polish with French in cipher and remains partial.
+
+<a name="key"></a>
+
+### How the reciprocal alphabet works
+
+The opening seven signs of [446, line p1.01](transcription_446.txt) spell the first word of the [cipher passage](reading_446.md#en-chiffre).
+
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cipher | b | p | n | m | b | p | l |
+| Plaintext | q | u | o | i | q | u | e |
+
+Each pair works both ways. For instance, `a` gives `h` and `h` gives `a`.
+The 12 pairs are `a-h`, `b-q`, `c-r`, `d-s`, `e-l`, `f-t`, `g-z`, `i-m`, `k-x`, `n-o`, `p-u` and `w-y`.
+
+The [line-by-line decryption](decryption_446.txt) keeps the numbers in place.
+The [number table](letters/numbers.md) explains each proposed value.
+In [letter 1399](letters/1399/reading.md#letter), `[195]` marks an unresolved group.
+Throughout these letters, `[?word]` marks a doubtful reading and `[word]` an editorial addition.
+
+<a name="what-stands-out"></a>
+
+### Boeven and the Iwie fund
+
+| Manuscript | Place and date | What the writer reports | Text |
+| --- | --- | --- | --- |
+| [AGAD 1399](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225112) | Before August 1756 | At Iwie, five lords agree to put up 146,000 francs to buy the coming dietines, or local assemblies. The writer reports on Hetman Radziwiłł's party in Lithuania. | [French](letters/1399/reading.md) · [English](letters/1399/translation.md) |
+| [AGAD 1400](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225113) | Nieśwież, 11 September 1756 | Boeven describes bloodshed at the Brest election assembly. A rival party is distributing 200,000 francs across Lithuania. | [French](letters/1400/reading.md) · [English](letters/1400/translation.md) |
+| [AGAD 446](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28224155) | Białystok, 22 March 1757 | Hetman Branicki accuses an envoy of abusing his mission. The envoy's title, `[?Stolnik]` of Lithuania, probably refers to Stanisław Poniatowski, later King of Poland. Potocki, the recipient, was palatine of Bełz. | [French](reading_446.md) · [English](translation_446.md) |
+| [AGAD 131](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28223838) | Wilno, 11 July 1757 | Probably Matuszewicz. He asks for French subsidies for the Tribunal and reports a killing at the Brasław dietine. Apraksin shields Strutyński. | [Notes](agad-131/README.md) · [Polish and French](agad-131/reading.md) · [English](agad-131/translation.md) |
+| [AGAD 1398](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225111) | Jaswojnie, 24 July 1757 | Matusewic reports on Apraxin's Russian army at the Prussian frontier. He describes requisitions, Cossacks and town deputies who come to submit. | [French](letters/1398/reading.md) · [English](letters/1398/translation.md) |
+
+In his 1909 history, Władysław Konopczyński identifies Boeven as Radziwiłł's secretary.
+He places him in touch with the French minister in 1756 and on the embassy payroll.
+Boeven signed 1400. The unsigned hand in 1399 looks similar, and the writer calls the hetman "mon maître".
+I suspect Boeven reported on his own master for French money.
+
+Marcin Matuszewicz's memoirs give two of the same contributions at Iwie and name the same depositary.
+The hetman's share and the total differ. Letter 1399 gives a separate account.
+The memoirs and Konopczyński also describe the Strutyński affair in 131.
+Matuszewicz likely wrote both 131 and 1398. The latter bears the signature "Matusewic".
+
+The [historical notes](letters/README.md) match names and titles to printed sources, with page references.
+
+<a name="how-i-date-them"></a>
+
+### Dating the letters
+
+- **1400.** In the date line, `824 811 823 818 810` reads "mil sept cent cinquante six". Codes 805 to 824 stand for number words. A blot obscures part of the penultimate group.
+- **1399.** The undated letter looks ahead to the Tribunal of 1757 and to payments due next August. Matuszewicz places the Iwie collection in 1756.
+- **1398.** The writer gives 24 July without a year. The memoirs place Matuszewicz at Jaswojnie in July 1757 as Apraxin marched on Prussia.
+
+[Back to top](#readings-of-historical-cipher-letters)
+
+<a name="the-single-letters"></a>
+
+## Individual letters and telegrams
+
+When I first read these texts, the archives and [Daniel Bourdeau's CypherSolver catalogue](https://github.com/dbourdeau/cyphersolver) listed them as unread.
+I recovered the keys from the ciphertext, except for the 1911 telegram. Its key card survives in the archive.
+Jean Bazin's letter had appeared in print in 1867. I found that edition after recovering the key.
+
+| Manuscript | Place and date | Subject | Reading |
+| --- | --- | --- | --- |
+| [To Lorenzo de' Medici](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79510) | Toledo, 1479, endorsed 31 August | An unnamed writer at the court of Castile describes a league "for the defence of the states", an agreement with the queen, a marriage or betrothal, a papal legate and a tithe on the clergy. | [Notes](medici-1479/README.md) · [Italian](medici-1479/reading.md) · [English](medici-1479/translation.md) |
+| [Antonio Pucci to Lorenzo de' Medici](https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=644&c=) | Valladolid, 31 August 1514 | After the Treaty of London, the nuncio meets Ferdinand the Catholic. He reports discontent with `[43]` over the excluded marriage pact of `[99]`, the Crusade bull, ancient privileges invoked to excuse spiritual injuries and a proposed Italian defence league. | [Notes](pucci-1514/README.md) · [Italian](pucci-1514/reading.md) · [English](pucci-1514/translation.md) |
+| [Charles V to Ferrante Gonzaga](https://lodovico.medialibrary.it/media/schedadl.aspx?id=c710a32c-42a7-4159-8abc-472aed58f7c9) | Monzón, 11 August 1542 | The Emperor tells his viceroy of Sicily that he cannot send help for the infantry, the galleys or La Goleta. Spies place the main French advance at Perpignan. | [Notes](charles-v-1542/README.md) · [Spanish](charles-v-1542/reading.md) · [English](charles-v-1542/translation.md) |
+| [Jean Bazin to Henri de Valois](https://gallica.bnf.fr/ark:/12148/btv1b10033937d) | Cracow, September 1573 | The French envoy reports to Poland's king-elect on a diet, money, Danzig, a truce with Muscovy, the Tartars and letters of Mahomet Bascha. | [Notes](bazin-1573/README.md) · [French](bazin-1573/reading.md) · [English](bazin-1573/translation.md) · [Check](bazin-1573/check.md) |
+| Willem Lodewijk of Nassau to an unnamed officer | Leeuwarden, 5 April 1594 | The stadholder of Friesland says rain will keep the States' army out of the field until May. Reinforcements are scarce. Action must await a clearer reply. | [Notes](willem-lodewijk-1594/README.md) · [Dutch](willem-lodewijk-1594/reading.md) · [English](willem-lodewijk-1594/translation.md) |
+| [Antonio Ferdinando Gonzaga, Duke of Guastalla](https://lodovico.medialibrary.it/media/schedadl.aspx?id=848189d6-1008-497b-bcde-0e3a3ad9757f) | Guastalla, 24 September 1717 | The duke refuses to sign a "lettera reversale" that would surrender old claims in exchange for imperial land. | [Notes](guastalla-1717/README.md) · [Italian](guastalla-1717/reading.md) · [English](guastalla-1717/translation.md) |
+| [AGAD 1401](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225114) | 4 February [?1736] | Polish exiles in Prussia learn that France will no longer support Stanisław Leszczyński on the Polish throne. They set terms for his abdication. | [Notes](agad-1401/README.md) · [Polish](agad-1401/reading.md) · [English](agad-1401/translation.md) |
+| [Telegram to González Garza](https://www.cehm.org.mx/) | Mexico City, 19 May 1911 | Two Maderistas relay General Huerta's warning of a possible military mutiny against the addressee in the capital. | [Notes](mexico-1911/README.md) · [Spanish](mexico-1911/reading.md) · [English](mexico-1911/translation.md) |
+| [Carranza's ten telegrams](https://www.cehm.org.mx/Buscador/FichaBasica/38647?Tipo=A) | Veracruz, May and June 1915 | During the war against Villa, Carranza discusses ammunition for Obregón, a million pesos for Pablo González and rifles to buy in New York. | [Notes](carranza-1915/README.md) · [Spanish](carranza-1915/reading.md) · [English](carranza-1915/translation.md) |
+
+**CypherSolver catalogue numbers.** Medici 2322, Pucci 2392, Charles V 1560, Bazin 1571, Willem Lodewijk `targets/casimir1618` (KHA A23-311, scan 027) and Guastalla under 1569.
+AGAD 446 is 1578, 1398 to 1401 are 1579 and 131 is part of 1580.
+The Mexican telegrams fall under 1462 (1911) and 1464 (1915).
+
+[Back to top](#readings-of-historical-cipher-letters)
+
+## Collections
+
+**From ciphertext** means I recovered a key by analysing the cipher.
+**From key** means a reading draws on a surviving key, a published reconstruction or a contemporary decipherment.
+The same archive can hold several ciphers. The sections below separate them by the evidence used.
+
+[Recovered keys](#keys-recovered-from-ciphertext) · [Existing keys](#readings-with-existing-keys) · [Independent comparisons](#four-comparisons-with-known-keys) · [Archive shelfmarks](#archival-credits)
+
+<a name="the-groups-read-from-ciphertext"></a>
+
+### Keys recovered from ciphertext
+
+| Correspondence | Extent | A place to start |
 | --- | --- | --- |
-| [Botti to Cardinal Gualterio](botti-1710/README.md), 1710 to 1713 | 147 of 189 cipher pages | from ciphertext; 14 word codes take their value from the clerk's decipherment on the page. On the 29 letters that carry a clerk's decipherment, 75% of the shown letters agree with it. The other letters are not checked against a key |
-| [Cosimo I to Agnolo Niccolini](cosimo-1537/README.md), 1537 to 1539 | 19 of 21 letters | 5 from key (the archive's key table); 14 from ciphertext, not checked against a key |
-| [Sforza chancery letters, 160 more records](sforza-160-records/README.md) | 58 of 201 pages | 14 from key: 5 with the archive's key sheet R5347 (4 shown; R5581 page 2 has too few signs to be sure), 9 with the cipher ledger's keys (listed); 44 from ciphertext, with no usable check against a key |
-| [Sforza chancery letters, nine records](sforza-1597/README.md) | 9 records | from ciphertext; partial reads; not checked against a key |
-| [Morosini](morosini-1587/README.md), 1587 to 1589 | 35 records | from ciphertext; checked against the key that A. Meister printed and George Lasry rebuilt in part: 95.1% of the matched single-letter codes right, and 72.7% of all single-letter codes recovered |
-| [Francia 346](francia-346-full/README.md), 1632 to 1634 | 31 later records and 10 early records (R74 to R82, R84), plus 19 records in two other ciphers (R5634, R5638, R5639; and Madrid, Vienna and Brussels 1633 to 1634: R5667, R5672 to R5686) | from key (the key that George Lasry published on DECODE; for the early records, with 30 code values from decipherments of the time and context). My earlier reading of the 22 later records from ciphertext agrees with the key on 98.8% of its shown true letters. R5634, R5638 and R5639 are read from ciphertext alone with their own key, and the 16 Madrid, Vienna and Brussels dispatches (R5667, R5672 to R5686) are read from ciphertext alone with one shared key |
-| [Pallotto to Cardinal Barberini](pallotto-1628/README.md), 1628 | 69 of 70 records | from key (the 1628 key) |
-| [The Duke of Sessa to Charles V](sessa-1524/README.md), 1524 to 1525 | 30 records | from key (the cipher ledger's key, with added values) |
-| [Filippo Sega to Rome, Francia 32](francia-32/README.md), 1590 to 1591 | 27 of 30 cipher pages | from key (Meister's printed key no. 65) |
-| [Lord Cobham to Walsingham](cobham-1588/README.md), May to June 1588 | 4 records (R8490, R8492, R8495, R8496) | from key (three alphabet corrections from native scans of glossed sibling R8493; 142 of 166 words resolved) |
-| [Johan Adler Salvius to Axel Oxenstierna](salvius-1633/README.md), 27 June 1633 | 1 unglossed record (R4339) | from key (1633 homophonic alphabet from glossed siblings R4338 and R4340; 15 of 15 two-digit runs decoded; R4341 identified as 1635) |
-| [Hopken and Carlson](hopken-1739/README.md), Constantinople, December 1739 | 11 bare pages (p114R to p120R, 1,610 groups) | from key (94.2% frozen gloss-only key from hopken1739 and Swedish glosses; 99.6% with 50 bare-inferred Swedish syllables) |
-| [Prince Castelcicala, Cifra Circolare](castelcicala-1817/README.md), February and June to July 1817 | 2 records (R9586, R9588) | from key (surviving British Library key sheet Add MS 32297, ff. 76-77, DECODE R3586; 944 of 969 tokens decoded verbatim; 34 of 34 pencil glosses agree) |
+| [Sforza chancery, 160 records](sforza-160-records/README.md) | 58 of 201 pages, 44 from ciphertext and 14 from existing keys | [R5521](sforza-160-records/records/r5521.md) and [R5542](sforza-160-records/records/r5542.md). A royal marriage, the bishop of Nitra, the pope's illness and the Turk. |
+| [Sforza chancery, nine records](sforza-1597/README.md) | Nine partial readings, no reference key | [R5463](sforza-1597/r5463/second-read/reading.md). How does one learn to write in cipher? |
+| [Cosimo I de' Medici to Agnolo Niccolini](cosimo-1537/README.md), October 1538 to August 1539 | 14 letters without a reference key | [R4039](cosimo-1537/records/r4039.md) on a marriage alliance and "the matter of the wife", [R4047](cosimo-1537/records/r4047.md) on a papal *motu proprio* and [R4054](cosimo-1537/records/r4054.md) on an arrest. |
+| [Francia 346](francia-346-full/README.md), 1633 to 1634 | 19 records in two ciphers | [R5634](francia-346-full/r5634.md), R5638 and R5639 share one key. [R5667](francia-346-full/r5667.md) and R5672 to R5686 link Madrid, Vienna and Brussels. |
+| [Abbé C. C. Botti to Cardinal F. A. Gualterio](botti-1710/README.md), 1710 to 1713 | 147 of 189 cipher pages | Botti asks for leave to travel and accuses local officials of persecution. He reports clashes with constables, broken embankments, pardons for sale, foreign troops in a tower and rumours of peace. |
 
-`STATUS.md` gives the state of every collection that I worked on, with what is not read yet.
+The clerks' decipherments supply 14 code values in Botti's letters. In the 29 letters with contemporary decipherments, 75% of the displayed characters agree with the clerk's text.
+The other 22 letters lack a key check.
 
-## The single letters
+Cosimo's later cipher occurs in R4039, R4041 to R4050 and R4052 to R4054.
+In R4054, the account of Biagio della Campana's arrest names Giulio, natural son of Duke Alessandro.
+It fits the affair Luigi Alberto Ferrai described in 1882.
 
-The table below lists each letter, with its date, its content and its files.
+#### Dating the Milanese letters
 
-The archives and the historical cipher ledger at https://github.com/dbourdeau/cyphersolver listed these letters as unread when I read them. All but one were read from the ciphertext, with no key from outside. The 1911 telegram was read with the archive's own key card.
+The [160-record guide](sforza-160-records/README.md) lists the evidence for six proposed dates.
+The deciphered lines give no year. Most pages still lack an English gloss.
+The 44 pages read from ciphertext have no usable reference key.
 
-One letter is a special case. Jean Bazin's letter of 1573 has been in print in clear since 1867. I found that print after my read, and it now checks the read.
+- Ludovico Maria Sforza, duke of Bari, writes in R5521 and R5542, probably on 20 July 1492. Other letters concern Ludovico and the restitution of a citadel.
+- [R5453](sforza-160-records/records/r5453.md) reports on the Breton marriage, probably on 30 November 1491.
+- In R5520, R5523 and R5541, an earlier agent in Rome discusses putting Jacopo Piccinino in the pay of the Church. These letters predate Ludovico's correspondence. They belong to 1465 or earlier, most likely 1455 to 1458.
+- [R5422](sforza-160-records/records/r5422.md) is a partial military dispatch to the Duke of Milan about horsemen, the Venetians and paid troops.
 
-The Sforza letters are another special case. The ledger's maintainer read part of record 5464 before me. He also saw fragments of record 5463 before me. My earlier reads of records 5463 to 5465 use his transcription of the signs. My second reads of those records, and my read of records 5425 to 5430, use my own transcription of the DECODE images.
+#### Nine letters in cartella 1597
 
-Four more ciphers have a known key. They are the Morosini despatches of 1587 to 1589, the Francia 346 letters of 1632 to 1634, Cardinal Farnese's letter of 1542 and a letter of Melchiorre Biglia of 1565. I read them without the key, as a check of my algorithm. They have their own section below.
+Daniel Bourdeau first read part of R5464 and fragments of R5463.
+The first readings of R5463 to R5465 use his transcriptions.
+The second readings and R5425 to R5430 use my transcriptions of the DECODE images.
+Some days are legible, but no year. The catalogue numbers appear beside each record.
 
-| Letter | Date | What it says | Read it |
-| --- | --- | --- | --- |
-| [A letter to Lorenzo de' Medici](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79510) | Toledo, 1479; endorsed 31 August | An unnamed writer at the court of Castile reports on a league "for the defence of the states", an agreement with the queen, a marriage or betrothal, a papal legate and a tithe on the clergy. Read in part. | [Notes](medici-1479/README.md), [Italian](medici-1479/reading.md), [English](medici-1479/translation.md) |
-| [Antonio Pucci to Lorenzo de' Medici](https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=137&d=644&c=) | Valladolid, 31 August 1514 | Papal nuncio Antonio Pucci reports his audience with King Ferdinand the Catholic after the Treaty of London: discontent with `[43]` over the excluded marriage pact of `[99]`, the Crusade bull, spiritual injuries excused by ancient privileges, and a proposed Italian defence league. Read in part. | [Notes](pucci-1514/README.md), [Italian](pucci-1514/reading.md), [English](pucci-1514/translation.md) |
-| [Charles V to Ferrante Gonzaga](https://lodovico.medialibrary.it/media/schedadl.aspx?id=c710a32c-42a7-4159-8abc-472aed58f7c9) | Monzón, 11 August 1542 | The Emperor tells his viceroy of Sicily that no help can come for the infantry, the galleys and La Goleta. Spies report that the main French effort is heading for Perpignan. | [Notes](charles-v-1542/README.md), [Spanish](charles-v-1542/reading.md), [English](charles-v-1542/translation.md) |
-| [Jean Bazin to Henri de Valois](https://gallica.bnf.fr/ark:/12148/btv1b10033937d) | Cracow, September 1573 | A French envoy reports to the king elect of Poland: a diet, money and Danzig, a truce with Muscovy, the Tartars and letters of Mahomet Bascha. 84% of the aligned letters agree with a print of 1867. | [Notes](bazin-1573/README.md), [French](bazin-1573/reading.md), [English](bazin-1573/translation.md), [Check](bazin-1573/check.md) |
-| Willem Lodewijk of Nassau to an unnamed officer (KHA A23-311, scan 027) | Leeuwarden, 5 April 1594 | The stadholder of Friesland writes that wet weather keeps the States' army from taking the field before May, that they can hardly send reinforcements, and that action is postponed until a clearer reply arrives. | [Notes](willem-lodewijk-1594/README.md), [Dutch](willem-lodewijk-1594/reading.md), [English](willem-lodewijk-1594/translation.md) |
-| [Antonio Ferdinando Gonzaga, Duke of Guastalla](https://lodovico.medialibrary.it/media/schedadl.aspx?id=848189d6-1008-497b-bcde-0e3a3ad9757f) | Guastalla, 24 September 1717 | The duke will not sign a "lettera reversale" that gives up old claims in return for imperial land. | [Notes](guastalla-1717/README.md), [Italian](guastalla-1717/reading.md), [English](guastalla-1717/translation.md) |
-| [AGAD 1401](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225114) | 4 February [?1736] | Polish exiles in Prussia learn that France will not keep Stanisław Leszczyński on the Polish throne. They set conditions for his abdication. | [Notes](agad-1401/README.md), [Polish](agad-1401/reading.md), [English](agad-1401/translation.md) |
-| [AGAD 446](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28224155) | Białystok, 22 March 1757 | Hetman Jan Klemens Branicki to Antoni Potocki, palatine of Bełz. Branicki plans a manifesto against an envoy's abuse of his mission. The envoy is probably Stanisław Poniatowski, later King of Poland. | [French](reading_446.md), [English](translation_446.md) |
-| [AGAD 1398](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225111) | Jaswojnie, 24 July 1757 | Signed Matusewic. A field report on the Russian army under Apraxin at the frontier of Prussia: requisitions, Cossacks, and town deputies who come to submit. | [French](letters/1398/reading.md), [English](letters/1398/translation.md) |
-| [AGAD 1399](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225112) | 1756, before August | An insider's report on Hetman Radziwiłł's party in Lithuania. A congress at Iwie agrees a fund of 146,000 francs to buy the coming dietines, and lists five lords' shares. | [French](letters/1399/reading.md), [English](letters/1399/translation.md) |
-| [AGAD 1400](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225113) | Nieśwież, 11 September 1756 | Signed Boeven. A bloody election assembly at Brest, and a rival party spreading two hundred thousand francs across Lithuania. | [French](letters/1400/reading.md), [English](letters/1400/translation.md) |
-| [AGAD 131](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28223838) | Wilno, 11 July 1757 | Probably Matuszewicz. Requests for French subsidies for the Tribunal, and the Strutyński affair: a killing at the Brasław dietine, shielded by Apraksin. Read in part. | [Notes](agad-131/README.md), [Polish and French](agad-131/reading.md), [English](agad-131/translation.md) |
-| [A telegram to González Garza](https://www.cehm.org.mx/) | Mexico City, 19 May 1911 | Two Maderistas pass on General Huerta's warning: a military mutiny against the addressee is feared in the capital. Read with the archive's key card. | [Notes](mexico-1911/README.md), [Spanish](mexico-1911/reading.md), [English](mexico-1911/translation.md) |
-| [Carranza's telegrams](https://www.cehm.org.mx/Buscador/FichaBasica/38647?Tipo=A) | Veracruz, May and June 1915 | Ten telegrams in the war against Villa: ammunition for Obregón, a million pesos for Pablo González, rifles to buy in New York. | [Notes](carranza-1915/README.md), [Spanish](carranza-1915/reading.md), [English](carranza-1915/translation.md) |
-| Sforza chancery letters, DECODE records 5425 to 5430, 5463, 5464 and 5465 (Milan, Carteggio Sforzesco, cartella 1597) | No year read; some days are read in part | 5464: a league for the defence of the states, in which the Pope takes part; troops bound to serve; the writings must stay secret; Milan and Naples. The ledger's maintainer read part of it first. 5463: writing in cipher: a request for a letter in a very light cipher, no rule but long practice and experience, and Zohane Antonio da Pavia, who sets down [?rules] in writing. Its earlier read has a rival key as a stated limit. 5465: written at Naples; Antonio da Trezo, ambassador of the lord; a plea for pardon. 5425 to 5430, read together: a league and its proposals, the investiture of the lordship of Milan, his Majesty and his Holiness, the Swiss and Bern. The letter model's text names the Swiss and Bern often, so such a name alone proves little. All are partial reads; the reading pages mark the doubts. An earlier read of 5425 to 5430 is sealed. | [Notes](sforza-1597/README.md), [5463 in Italian and English](sforza-1597/r5463/reading.md), [5463 check](sforza-1597/r5463/check.md), [5463, second read](sforza-1597/r5463/second-read/reading.md), [5463, second check](sforza-1597/r5463/second-read/check.md), [5464 in Italian and English](sforza-1597/r5464/reading.md), [5464 check](sforza-1597/r5464/check.md), [5465 check](sforza-1597/r5465/check.md), [5464 and 5465, second read](sforza-1597/r5464-r5465/reading.md), [5464 and 5465, second check](sforza-1597/r5464-r5465/check.md), [5425 to 5430 in Italian and English](sforza-1597/r5425-r5430/reading.md), [5425 to 5430 check](sforza-1597/r5425-r5430/check.md) |
+| DECODE and CypherSolver | Subject | Readings and tests |
+| --- | --- | --- |
+| R5425 to R5430 (2399) | A league and its proposals, investiture of the lordship of Milan, his Majesty and his Holiness, the Swiss and Bern. The model's training text mentions the Swiss and Bern often, so such a name alone proves little. | [Italian and English](sforza-1597/r5425-r5430/reading.md) · [Check](sforza-1597/r5425-r5430/check.md) |
+| R5463 (2410) | A request for a letter in a very light cipher. The writer knows no [?rule] beyond long practice and experience. Zohane Antonio da Pavia sets down [?rules] in writing. A competing key fits the earlier transcription nearly as well. | [First reading](sforza-1597/r5463/reading.md) · [Check](sforza-1597/r5463/check.md) · [Second reading](sforza-1597/r5463/second-read/reading.md) · [Check](sforza-1597/r5463/second-read/check.md) |
+| R5464 (2409) | The Pope takes part in a defensive league. Troops must serve and the writings must stay secret. The letter names Milan and Naples. | [First reading](sforza-1597/r5464/reading.md) · [Check](sforza-1597/r5464/check.md) |
+| R5465 (2411) | A letter from Naples names Antonio da Trezo, the lord's ambassador, and asks for pardon. | [First check](sforza-1597/r5465/check.md) · [Joint reading of R5464 and R5465](sforza-1597/r5464-r5465/reading.md) · [Joint check](sforza-1597/r5464-r5465/check.md) |
 
-The ledger's catalogue numbers:
+[Back to top](#readings-of-historical-cipher-letters)
 
-- The Medici letter: 2322
-- Antonio Pucci (1514): 2392
-- Charles V: 1560
-- Bazin: 1571
-- Willem Lodewijk (1594): `targets/casimir1618` (KHA A23-311, scan 027)
-- Guastalla: part of 1569
-- 446: 1578
-- 1398 to 1401: 1579
-- AGAD 131: part of 1580
-- The 1911 telegram: part of 1462
-- Carranza's telegrams: 1464
-- The Sforza letters: 2410 (record 5463), 2409 (record 5464), 2411 (record 5465) and 2399 (records 5425 to 5430)
+<a name="the-groups-read-from-key"></a>
 
-## The groups read from ciphertext
+### Readings with existing keys
 
-Each key below came from the cipher text alone. Each row gives its state.
+| Correspondence | What the letters say | Key and extent |
+| --- | --- | --- |
+| [Sforza chancery](sforza-160-records/README.md), year unknown | The release of "Galeazo Pagnano", a "fact of arms" postponed for a year, discontent over ten thousand ducats and doubled guards in every town. | R5347 covers five pages in R5488, R5528, R5579 and R5581. Four appear here. R5581 page 2 is short. CypherSolver keys cover nine further pages. |
+| [Duke of Sessa to Charles V](sessa-1524/README.md), April 1524 to June 1525 | The Pope hesitates to join a league and leans towards France out of fear. Sessa discusses the archbishop of Capua, army funds, the French campaign and an ambassador sent by the French king's mother. | CypherSolver's key plus values from clear copies. The reading covers 68.1% of 20,998 cipher elements in 30 records. |
+| [Cosimo I to Niccolini](cosimo-1537/README.md), December 1537 to March 1538 | Cosimo proposes half of the two papal tithes on Florence, one now and one a year later. Niccolini should accept the extension. | R4033 covers R4034 to R4038. A prior reconstruction from ciphertext agrees on 16 of 17 codes. Together the two systems yield readings for 19 of 21 letters. |
+| [Lord Cobham to Walsingham](cobham-1588/README.md), May to June 1588 | [Four letters](cobham-1588/reading.md) from the peace negotiations, R8490, R8492, R8495 and R8496. | Glosses on R8493 give three corrections. [Checks](cobham-1588/check.md) support readings of 142 of 166 words. |
+| [Filippo Sega to Rome, Francia 32](francia-32/README.md), 1590 to 1591 | During the war of the League, the nuncio in Paris reports on an imprisoned bishop, Mayenne and Lignerac, Nemours, the agreement at Tours and the Duchess of Guise. | A. Meister's key no. 65 (1906) covers 27 of 30 cipher pages. |
+| [Pallotto to Cardinal Francesco Barberini](pallotto-1628/README.md), May to August 1628 | The Mantuan succession, the Emperor's decree on Mantua and Monferrato, Spain's attack on Casale, Guastalla's claim and the imperial ban against Nevers. Also the English Ladies and Propaganda Fide. | Norbert Biermann and Thomas Bosbach's 1628 key, filed under R215, covers 69 of 70 records. |
+| [Rome to the nuncio Ceva, Francia 346](francia-346-full/README.md#the-early-leaves-r79-to-r84), 1632 | The union of the crowns, plenipotentiaries in a third place, Ceva's talks with Richelieu, Montmorency's execution and Monsieur's flight after Lützen. | R79 to R82 and R84 use George Lasry's published key. Contemporary decipherments and context supply 30 further values for the early leaves. |
+| [Johan Adler Salvius to Axel Oxenstierna](salvius-1633/README.md), 27 June 1633 | [Swedish and Latin passages](salvius-1633/reading.md) in the unglossed R4339. | A homophonic alphabet from R4338 and R4340 reads all 15 two-digit runs in the [held-out letter](salvius-1633/check.md). R4341 dates to 1635. |
+| [Höpken and Carlson](hopken-1739/README.md), Constantinople, December 1739 | [Swedish envoys await an answer from the Grand Vizier](hopken-1739/reading.md). | Glosses and `hopken1739` cover 94.2% of 1,610 groups on 11 unglossed pages (p114R to p120R). With 50 values inferred from those pages, coverage rises to 99.6%. |
+| [Prince Fabrizio Ruffo di Castelcicala to the Neapolitan ambassador in Madrid](castelcicala-1817/README.md), February and June to July 1817 | [R9586](castelcicala-1817/r9586.md) discusses the Anglo-Neapolitan commercial convention signed with Castlereagh in September 1816, a parallel treaty with France, Charles III's unconditional cession in 1759 and a 10% tariff cut for Spain. In [R9588](castelcicala-1817/r9588.md) the Spanish Chargé d'Affaires in London asks Romano about the treaty of 1667. | British Library key R3586, "Cifra Circolare. 1814. 1820.", gives exact values for 944 of 969 tokens. All 34 pencil glosses agree. |
 
-| Group | Date | What the letters say | State | Read it |
-| --- | --- | --- | --- | --- |
-| Abbé C. C. Botti to Cardinal F. A. Gualterio, DECODE records R8468 to R8718 (British Library, Add MS 20443) | 1710 to 1713 | Botti asks again and again for leave to travel. He complains of persecution by the local government. A clash with the constables; a water dispute over broken embankments; pardons sold for money; foreign troops hold a tower; peace rumours. | 147 of 189 cipher pages: from ciphertext; 14 word codes take their value from the clerk's decipherment on the page. On the 29 letters that carry a clerk's decipherment, 75% of the shown letters agree with it. The other letters are not checked against a key. | [Notes](botti-1710/README.md) |
-| Cosimo I de' Medici to Agnolo Niccolini, the main system, DECODE records R4039, R4041 to R4050 and R4052 to R4054 (Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1) | October 1538 to August 1539 | A marriage alliance and "the matter of the wife"; a papal motu proprio; the arrest of Biagio della Campana, in a passage that names Giulio, natural son of Duke Alessandro. The passage fits the affair that Luigi Alberto Ferrai printed in 1882. | 14 letters: from ciphertext; not checked against a key | [Notes](cosimo-1537/README.md) |
-| Sforza chancery letters, DECODE records R5297 to R5587 (Archivio di Stato di Milano, Carteggio Sforzesco) | R5521 and R5542: most likely 20 July 1492. R5453: most likely 30 November 1491. R5520, R5523 and R5541: 1465 or before, most likely between 1455 and 1458. No year for the other pages | Letters of Ludovico Maria Sforza, duke of Bari, on a royal marriage, the bishop of Nitra, the pope's illness and the Turk (R5521, R5542). Ludovico and the restitution of a citadel. Earlier letters, not Ludovico's: an agent in Rome on a plan to put Jacopo Piccinino in the pay of the Church (R5520, R5523, R5541). A report on the Breton marriage (R5453). A military dispatch to the Duke of Milan on horsemen, the Venetians and pay-soldiers (R5422, partial read). Most pages have no gloss yet. | 44 pages: from ciphertext; no usable check against a key. | [Notes](sforza-160-records/README.md) |
+[Back to top](#readings-of-historical-cipher-letters)
 
-## The groups read from key
+<a name="four-ciphers-with-a-known-key-read-as-a-check"></a>
 
-Each row names the key. The folders of Pallotto, Sessa, Francia 32 and Francia 346 say who read these letters, or their cipher, before me.
+## Four comparisons with known keys
 
-| Group | Date | What the letters say | State and key | Read it |
-| --- | --- | --- | --- | --- |
-| The nuncio Pallotto to Cardinal Francesco Barberini, DECODE records R215 to R285 and R318 (Biblioteca Apostolica Vaticana, Barb. lat. 6956) | May to August 1628 | The war of the Mantuan succession: the Emperor's decree on Mantua and Monferrato, the Spanish attack on Casale, the claim of Guastalla, the imperial ban against Nevers. Church business: the English Ladies, Propaganda Fide. | 69 of 70 records: from key (the 1628 key of Norbert Biermann and Thomas Bosbach, filed on DECODE record R215) | [Notes](pallotto-1628/README.md) |
-| The Duke of Sessa to Charles V, DECODE records R9873 to R9905 (Real Academia de la Historia, Salazar A-31 and A-34) | April 1524 to June 1525 | The Pope will not declare himself in a league and leans to the French out of fear; the archbishop of Capua; money for the army; the enterprise of France; the mother of the King of France sends an ambassador. | 30 records: from key (the cipher ledger's key, with added values from clear texts of the same letters); 68.1% of 20,998 cipher units read | [Notes](sessa-1524/README.md) |
-| Filippo Sega, nuncio in Paris, to Rome, DECODE records R5612 to R5621 (Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32) | 1590 to 1591 | The war of the League: the imprisoned bishop, Mayenne and Lignerac, Nemours, the agreement at Tours, the Duchess of Guise. | 27 of 30 cipher pages: from key (A. Meister's printed key no. 65, 1906) | [Notes](francia-32/README.md) |
-| Cosimo I de' Medici to Agnolo Niccolini, the earlier system, DECODE records R4034 to R4038 (Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1) | December 1537 to March 1538 | The papal tithes on Florence: half of the two tithes, one now and one a year later; the extension to accept. | 5 letters: from key (the archive's key table, DECODE record R4033). A read from ciphertext, made before, agrees with the archive's key table on 16 of 17 codes | [Notes](cosimo-1537/README.md) |
-| Sforza chancery letters, DECODE records R5488, R5528, R5579 and R5581 (Archivio di Stato di Milano, Carteggio Sforzesco) | no year read | The liberation of "Galeazo Pagnano"; a "fact of arms" put off for one year; discontent over ten thousand ducats and guards doubled in all the towns. | 5 pages: from key (the archive's key sheet, DECODE record R5347). 9 more pages are from key, with the cipher ledger's keys; the README lists them | [Notes](sforza-160-records/README.md) |
-| Rome to the nuncio Ceva, Francia 346, the early leaves R79 to R82 and R84 (Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346) | 1632 | The union of the crowns and plenipotentiaries in a third place; Ceva's talk with Richelieu; Montmorency beheaded; after Lützen, Monsieur's flight. | 5 records: from key (the key that George Lasry published on DECODE, as DECODE gives it, with 30 code values from decipherments of the time and context) | [Notes](francia-346-full/README.md#the-early-leaves-r79-to-r84) |
-| Prince Fabrizio Ruffo di Castelcicala to the Neapolitan ambassador in Madrid, DECODE records R9586 and R9588 (Archivio di Stato di Napoli, Ministero degli affari esteri, busta 2337) | February and June to July 1817 | The Anglo-Neapolitan commercial convention signed with Castlereagh in September 1816, a parallel convention with France, a 10% tariff reduction offered to Spain, King Charles III's 1759 cession without reservation, and an inquiry from the Spanish Chargé d'Affaires in London to Romano over the 1667 treaty. | 2 records: from key (surviving British Library key sheet, Add MS 32297, ff. 76-77, DECODE R3586, "Cifra Circolare. 1814. 1820."; 944 of 969 tokens decoded verbatim) | [Notes](castelcicala-1817/README.md) |
-
-## Four ciphers with a known key, read as a check
-
-I read these four ciphers from the ciphertext alone, without the key. Their keys are in print or online. Each folder explains the reference and its limits.
-
-Francia 346 has two rows. The second row adds a full decode of the later letters with the published key.
-
-| Cipher | Date | What it says | Read it |
-| --- | --- | --- | --- |
-| Morosini, 35 DECODE records between R17 and R58 (Vatican, Francia 22 and 18/3) | 1587 to 1589 | My read shows the Council of Trent, the nuncio, Guise, Navarre, Paris, Angers and Brissac, a castle and a river bridge. Where my cut matches a single-letter code, 95.1% of my letters are right (80,553 of 84,667). But my read recovers only 72.7% of all single-letter codes (80,553 of 110,821). Read in part. | [Notes](morosini-1587/README.md), [Italian and English](morosini-1587/reading.md), [Check](morosini-1587/check.md) |
-| Francia 346, DECODE records R74 to R78, R5626, R5635, R5636, R5637, R5640, R5643, R5647 and R5648, with R5642, R5645, R5646, R5649, R5650 and R5651 in an appendix (Vatican) | 1632 to 1634 | My read shows Benavides, the Imperial court, Nuremberg and Regensburg, the Swedes, a universal peace, and pensions. Of the true letters that my read shows, 99.2% are right (6,953 of 7,012). But about a third of the graded shown tokens are not letter codes (3,579 of 10,591). | [Notes](francia-346-leaves/README.md), [Italian and English](francia-346-leaves/reading.md), [Check](francia-346-leaves/check.md) |
-| Francia 346, the later letters: 22 DECODE records between R5626 and R5659 (Vatican) | Rome, 1633 | Rome to the nuncio Ceva: the peace talks, Benavides and his writing, Lorraine, the Swedes, a priory and the bull "de non infeudandis". My read without the key, frozen first: 98.8% of its shown true letters are right (6,930 of 7,017). Then a full decode with the published key: 92.3% of 10,919 code tokens have a value. Read in part. | [Notes](francia-346-full/README.md), [Check](francia-346-full/check.md) |
-| Cardinal Alessandro Farnese to Giovanni Poggio, DECODE record R92 (ff. 70r to 73v) | 1542 | Read from ciphertext alone on DECODE's public 2016 transcription: preparations against the Turk and a fleet of galleys, defense of the Papal States and Lombardy, and Signor Ridolfo Gonzaga seizing and fortifying a castle in the Mantuan territory. Read in part. | [Notes](farnese-1542/README.md), [Italian](farnese-1542/reading.md), [English](farnese-1542/translation.md) |
-| Melchiorre Biglia to Rome (Milan, Ambrosiana, Trotti 22) | Vienna, December 1565 | My read shows words of devotion, foot soldiers and horse, and the king. Within words, 82.2% of the aligned letter pairs agree with Brice Dudout's reading, with gaps left out (957 of 1,164). | [Notes](biglia-1565/README.md), [Italian and English](biglia-1565/reading.md), [Check](biglia-1565/check.md) |
+I read these four ciphers without the published keys. I then compared the results with the keys or other scholars' readings.
+The distinction between precision and recovery matters most when the writer left no spaces between codes.
 
 ### Morosini, 1587 to 1589
 
-Codes of one, two or three digits stand for letters, syllables and words, and some codes are nulls. A. Meister printed the key in 1906. George Lasry rebuilt it in part on DECODE in 2020.
+The [35 Vatican records](morosini-1587/README.md) mention the Council of Trent, the nuncio, Guise, Navarre, Paris, Angers and Brissac.
+One passage describes a castle and a bridge over a river.
+The cipher mixes one-, two- and three-digit codes for letters, syllables, words and nulls.
+A. Meister printed the key in 1906. George Lasry reconstructed part of it on DECODE in 2020.
 
-My algorithm read all 35 records as one text, without the key. The read is partial. Where my cut matches a single-letter code of the key, 95.1% of my letters are right (80,553 of 84,667). In all, it recovers 72.7% of the single-letter codes (80,553 of 110,821).
+The [first reading](morosini-1587/reading.md) treats all 35 records as one text.
+Of 84,667 matched single-letter codes, 80,553 agree with the key (**95.1% precision**).
+The reference has 110,821 single-letter codes. Those same 80,553 letters give **72.7% recovery**.
 
-My cut misses the three-digit letter codes, and my key reads the digit 2 as i, not a. Three of my 18 smaller test windows ended on a wrong key, and nothing flagged them. Over the window sizes, the mean recovery on the real text is 49.7% to 72.7%. On artificial test letters of the same sizes, it is 81.1% to 96.6%. `morosini-1587/check.md` gives the details.
+The method misses three-digit letter codes and assigns `i` to `2` where the key gives `a`.
+Three of 18 smaller samples converged on the wrong key without warning.
+Mean recovery by sample size ranged from 49.7% to 72.7% on the manuscripts and 81.1% to 96.6% on simulated letters.
 
-**Correction, 12 November 2026.** A later check found a fault in this read. My rule cuts the digits under the best of 20 first starts. This read cut them under the second-best start. The cause is not known.
+**Correction, 12 November 2026.** The files reflect the second-best of 20 initial random starts. The stated rule selects the best.
+The cause of that discrepancy is unknown. With the rule applied, precision is 95.2% (80,251 of 84,284) and recovery is 72.4% (80,251 of 110,821).
 
-- The read under the rule gets 95.2% of the matched single-letter codes right (80,251 of 84,284). It recovers 72.4% of all single-letter codes (80,251 of 110,821).
-- The two reads show a different value on 25 of their 135 shared code types.
-- The 12 test windows of 10,000 tokens or fewer follow the rule. The 6 larger windows are not checked yet.
-- The files of this page are still those of the first read. I will rebuild them from the read under the rule.
+The two keys differ on 25 of 135 shared code types.
+The 12 samples of 10,000 tokens or fewer follow the rule. Six larger samples remain unchecked.
+A further search for missing code forms failed on simulated letters, so it never ran on the manuscripts.
+See the [comparison with the published key](morosini-1587/check.md).
 
 ### Francia 346, 1632 to 1634
 
-A lone 6 is a word space, pairs 2x are nulls, and the other pairs stand for letters and syllables. Three-digit codes stand for words and names. George Lasry published the key on DECODE in 2020.
+The [Barberini-Ceva correspondence](francia-346-full/README.md) concerns peace talks, Benavides and his paper, Lorraine, the Swedes, the Imperial court, Nuremberg and Regensburg.
+The aim was a universal peace. Other passages mention pensions, a priory and the bull *de non infeudandis*.
 
-My key reads 39 of the 40 letter codes right. But it also gives letters to codes that are syllables, nulls or no code at all. It does not read the three-digit codes. `francia-346-leaves/check.md` gives the details.
+George Lasry published the key on DECODE in 2020. A single `6` separates words, `2x` pairs are nulls, and other pairs encode letters or syllables.
+Three-digit codes represent words and names. The [first reconstruction](francia-346-leaves/README.md) gets 39 of 40 letter codes right.
+It also assigns letters to syllables, nulls and spurious pairs, and misses three-digit codes.
+
+| Sample | Among displayed tokens that encode letters | What the denominator leaves out |
+| --- | --- | --- |
+| [Selected leaves](francia-346-leaves/reading.md) | 6,953 of 7,012 correct (99.2%) | 3,579 of 10,591 graded tokens do not encode single letters. Counting all 10,591 gives 65.7% correct. [Check](francia-346-leaves/check.md) |
+| [22 later records](francia-346-full/check.md) between R5626 and R5659, Rome, 1633 | 6,930 of 7,017 correct (98.8%) before consulting the key | The subsequent reading with the published key assigns values to 10,081 of 10,919 tokens (92.3%) on its first pass. |
+
+The first sample covers R74 to R78, R5626, R5635, R5636, R5637, R5640, R5643, R5647 and R5648.
+The appendix adds R5642, R5645, R5646, R5649, R5650 and R5651.
+The [full series](francia-346-full/README.md) includes 31 later records and ten early records (R74 to R82 and R84) under the published key.
 
 ### Biglia, 1565
 
-A single digit mostly stands for a letter, and some digits have both a vowel and a consonant value. Two digits together mostly make a syllable. `00` is a word space. Brice Dudout read the letter and rebuilt its key from the ciphertext (L'Europe chiffrée, 29 October 2026).
+In December, Melchiorre Biglia wrote from Vienna to Rome about devotion, foot soldiers, horsemen and the king.
+Brice Dudout recovered the key and published his reading in *L'Europe chiffrée* on 29 October 2026.
 
-My algorithm took each digit as a code by itself, so it misses the syllables. Even so, within words, 82.2% of the aligned letter pairs agree with Dudout's reading, with gaps left out (957 of 1,164). Words in a random order give 29.0% on average. `biglia-1565/check.md` gives the details.
+Single digits usually represent letters. Some can represent a vowel or a consonant. Digit pairs usually encode syllables, and `00` separates words.
+My [reconstruction](biglia-1565/README.md) treats each digit inside a word separately and misses the syllable codes.
+Within words, 957 of 1,164 aligned letters agree with Dudout's text (82.2%, excluding gaps).
+Randomly paired words average 29.0%. [Italian and English](biglia-1565/reading.md) · [Comparison](biglia-1565/check.md)
 
-DECODE's images are for research only. Biglia's images carry no reuse licence. This repository copies no image. Its cipher rows are my own transcription, and none of them is from these four ciphers. Each decryption gives the place of each line: the DECODE record, page and row or line, or for Biglia the folio and line.
+### Farnese, 1542
 
-## Sources and credit
+[Cardinal Alessandro Farnese writes to Giovanni Poggio](farnese-1542/README.md) about preparations against the Turk, a fleet of galleys and the defence of the Papal States and Lombardy.
+He reports that Ridolfo Gonzaga seized and began to fortify a castle in the Mantuan territory.
 
-Some of the ciphers on this page come from DECODE. DECODE is the database of historical ciphers of the DECRYPT project: https://de-crypt.org/decrypt-web/RecordsList. I thank the DECODE team for access to the records.
+The partial reading uses DECODE's public 2016 transcription of R92, ff. 70r to 73v.
+It predates my comparison with Simon Klee's solution.
+[Italian](farnese-1542/reading.md) · [English](farnese-1542/translation.md)
 
-The reference for DECODE:
+[Back to top](#readings-of-historical-cipher-letters)
 
-- Mihály Héder and Beáta Megyesi, "The DECODE Database of Historical Ciphers and Keys: Version 2". HistoCrypt 2022, pp. 111 to 114. https://doi.org/10.3384/ecp188397
+<a name="what-opened-them"></a>
 
-DECODE's images are for research use only. They may not be redistributed or published without permission from the archive that holds the document. No DECODE image is in this repository, and I copy no transcription file of DECODE. The cipher rows in the `transcription/` folders of Botti, Cosimo I, the nine and the 160 Sforza records, Sessa, Francia 32 and the two Francia 346 folders are my own transcription. Each folder names the DECODE record and the archive of its cipher.
+## Methods and tools
 
-| Group | DECODE records | Archive |
-| --- | --- | --- |
-| Botti | R8468 to R8470, R8617, R8618 and R8659 to R8718 | British Library, Add MS 20443 |
-| Cosimo I to Niccolini | R4034 to R4054, and R4033 (the key table) | Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1 |
-| The Sforza letters, nine records | R5425 to R5430, R5463, R5464 and R5465 | Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597 |
-| The Sforza letters, 160 more records | R5297 to R5587, and R5347 (a key sheet) | Archivio di Stato di Milano, Carteggio Sforzesco, cartelle 1597 and 1598 |
-| Pallotto | R215 to R235, R237 to R242, R244 to R285 and R318 | Biblioteca Apostolica Vaticana, Barb. lat. 6956 |
-| Sessa | R9873 to R9881, R9883 to R9887, R9889 to R9901 and R9903 to R9905 | Real Academia de la Historia, Madrid, Colección Salazar y Castro A-31 and A-34 |
-| Francia 32 | R5612 to R5621 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32 |
-| Francia 346 | R74 to R82, R84, R5626 to R5667 and R5669 to R5686; the appendix of my reading from ciphertext: R5642, R5645, R5646, R5649, R5650 and R5651 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346 |
-| Morosini | R17, R18 to R22, R27 to R49, R51, R52 and R55 to R58 | Archivio Apostolico Vaticano, Segreteria di Stato, Francia 22 (R18 to R58) and Francia 18/3 (R17) |
-| Farnese to Poggio | R92 | DECODE record R92 (ff. 70r to 73v) |
-| Lord Cobham | R8488, R8490, R8492, R8493, R8495, R8496 | British Library, Harley MS 287 |
-| Salvius to Oxenstierna | R4338 to R4341 | Riksarkivet (Stockholm), Oxenstiernska samlingen E 708 |
-| Castelcicala (Cifra Circolare) | R9586, R9588; and R3586 (key sheet), R3588 (index) | Archivio di Stato di Napoli, Ministero degli affari esteri, busta 2337 (letters); British Library, Add MS 32297, ff. 76-77 and 80-81 (key and index) |
+A **cipher element** can be a single sign or a group of digits. A **token** is one occurrence of an element.
+With supplied boundaries, the solver knows where each element ends.
+In an uninterrupted stream of digits, it must also decide how to group them.
 
-- Zeschau to Seebach, 1841: DECODE record R5005 (HStAD, 10731 Sächsische Gesandtschaft in Russland, Nr. 12), https://de-crypt.org/decrypt-web/RecordsView/5005.
-- DECODE's record pages: https://de-crypt.org/decrypt-web/RecordsView/ followed by the record number.
-- The published key of Francia 346: George Lasry, Beáta Megyesi and Nils Kopal.
-- The folders of Botti, Cosimo I, the 160 Sforza records, Pallotto, Sessa and Francia 32 cite the keys of others and copy none of them: the key table and the key sheet of the archives, the 1628 key, Meister's printed key and the cipher ledger's keys. `francia-346-full/` carries the published key table and the ledger's values of some codes.
-- The cipher ledger at https://github.com/dbourdeau/cyphersolver holds keys and readings of some of these letters. Each folder says where.
+For example, the [Francia 346 test](francia-346-full/key-and-key-free-read/README.md) uses Viterbi decoding to find the highest-scoring sequence of groups under a fixed model.
+Other experiments compare keys from several random starts. A held-out letter tests a key on text that did not supply its values.
 
-## What opened them
+[Cipher Lab solver](https://github.com/prabal-rje/cipher-lab-solver) · [Software release](https://prabal.ca/cipher-lab)
 
-My bespoke count matching algorithm did the work on most of these. Each number is the share of tokens that it gets right on that text alone, with no key, crib or other letter.
+### Counting pairs of cipher elements
 
-| Text | Tokens right |
+I compared the frequency of adjacent cipher elements with the frequency of letter pairs in the language.
+Each test used just the indicated text, without a supplied key, known phrase or second letter.
+A single run with French letter counts gave the results for 1399, 446 and 1400.
+The percentages measure agreement with the reconstructed reading at individual tokens.
+
+| Text | Token agreement |
 | --- | ---: |
 | AGAD 1399 | 99.4% |
 | AGAD 446 | 98.9% |
@@ -176,200 +282,202 @@ My bespoke count matching algorithm did the work on most of these. Each number i
 | AGAD 1401 | 98.2% |
 | AGAD 131 | 97.7% |
 | AGAD 1398 | 93.1% |
-| Carranza, largest set (758 tokens) | 65% to 77%, over six runs |
+| Carranza, largest set (758 tokens, six runs) | 65% to 77% |
 
-Charles V's letter and the Guastalla letter are the exceptions. Count matching does not read Charles V's sign-and-digit plan, so that letter needed a different bespoke fit. The Guastalla letter also came from a bespoke fit, on an Italian letter model. The 1911 telegram needed no fit, because the archive keeps its key card.
+### A letter to Lorenzo de' Medici, 1479
 
-Bazin's letter came from a bespoke fit on a French letter model, for a cipher with several signs for each frequent letter. It is the one text here with an outside check: 84.1% of its decoded letters that line up with the print of 1867 are equal.
+Each letter of the alphabet has one sign. Numbers and symbols stand for people.
+Clear words between cipher passages provided clues to the key. The [small manuscript images](medici-1479/README.md) limit the reading.
 
-## A letter to Lorenzo de' Medici, 1479
+### Charles V, 1542
 
-One sign stands for each letter, and code numbers and symbols stand for persons. The key came from the cipher alone, with the clear words between the cipher runs as cribs.
+A base sign gives a consonant. A small digit above it adds a vowel.
+Count matching alone failed on this system. Sign frequencies revealed the structure, and a Spanish letter model supplied the [key](charles-v-1542/key.tsv).
 
-It is read in part, because the archive's images are small. `medici-1479/README.md` gives the checks and what stays open.
+Charles repeats an order to pay the Count of Anguillara. A 1906 history of Gonzaga's rule in Sicily records that the count took his galleys to the French that month.
 
-## Charles V, 1542
+### Jean Bazin, 1573
 
-Each base sign is a consonant, and a small digit above it adds the vowel. `charles-v-1542/README.md` gives the table, the checks and what stays open.
+I used a French letter model to recover the key from this letter alone.
+Of the 53 sign labels, several can represent the same frequent French letter.
+The [comparison with the 1867 edition](bazin-1573/check.md) gives 84.1% agreement on aligned letters, against 47% for a different passage.
+The [seven omissions](bazin-1573/check.md#5-passages-missing-from-the-edition) include three substantial passages with strong readings.
+Read the pages in the order 191, 192, 195, 196, 193, 194, 197, 198.
 
-A bespoke fit took the plan from the letter's own sign statistics, then solved it on a Spanish letter model.
+### Guastalla, 1717
 
-A 1906 history of Gonzaga's rule in Sicily supports the content. The letter repeats the order to pay the Count of Anguillara, and that same month the Count went over to the French with his galleys.
+An Italian letter model recovered the key. Two digits usually encode a letter.
+A single digit can supply a word's final vowel, and a few numbers stand for entire words, such as `18` for *non*.
 
-## Jean Bazin, 1573
+### AGAD 1401, 1736
 
-The transcription has 53 sign labels, with several for each frequent letter. The key came from this letter alone, from a fit on a French letter model.
+Each number encodes one letter, apart from about 14 groups for names.
+Polish letter counts yield 98.2% agreement. Comparison with the Polish text confirms the rare signs.
+Two undotted groups spell *ham* and *han*, both referring to the Khan.
 
-A clear text of the letter was printed in 1867. I found it after the key was fixed. `bazin-1573/check.md` compares the two:
+### A telegram of 19 May 1911
 
-- of my decoded letters that line up with a printed letter, 84.1% are equal, against 47% for a wrong passage;
-- my decode has three passages that the print leaves out;
-- the letter reads in the page order 191, 192, 195, 196, 193, 194, 197, 198.
+The archive's key card counts `ch`, `ll` and `ñ` as letters in a shifted alphabet.
+The same card reads the next day's telegram. A contemporary pencil gloss agrees on all ten coded words.
 
-## Guastalla, 1717
+### Carranza's telegrams, 1915
 
-Most letters are two-digit numbers, and a single digit can end a word with its vowel. A few numbers stand for whole words, such as 18 for "non".
+Four runs of numbers follow the Spanish alphabet from different starting points.
+Fragments recovered by count matching revealed this pattern. The alphabetic telegrams use 13 reciprocal pairs.
 
-A bespoke fit took the key from this letter alone, on an Italian letter model. `guastalla-1717/README.md` gives the checks and what stays open.
+The key family may already be in print. Narváez's 2025 article omits these tables and gives no decipherment of the ten telegrams.
+I could not consult his 2019 book.
 
-## AGAD 1401, 1736
-
-One number stands for one letter, and about 14 code groups stand for names. Two groups written without dots are not code: they spell "ham" and "han", the Khan.
-
-Bespoke count matching based on Polish next-letter counts deciphered 98.2% of letter tokens, on this letter alone. Reading the numbers against the Polish gives the same values, and settles the rare signs. `agad-1401/README.md` gives the checks and what stays open.
-
-## The French letters, AGAD Warsaw, fonds 338
-
-Each reference code is AGAD 1/338/0/1/ plus the letter number. One key reads all five.
-
-446, 1398, 1399 and 1400 are almost entirely read, and 131 is read in part. Every cipher letter reads as French. A few number codes stay open, mostly names and titles.
-
-Bespoke count matching algorithm based on the French next-letter counts (deciphered 98.9% of tokens on 446 and 1400, and 99.4% on 1399, in one shot).
-
-### What stands out
-
-- **An informer.** Boeven signs 1400. A 1909 history makes him Hetman Radziwiłł's secretary, in touch with the French minister in 1756 and on the French payment list. 1399 looks like his hand, and it reports on "mon maître". This is my reading.
-- **The same congress in a memoir.** Matuszewicz's memoirs describe the Iwie congress of 1399, with two of the same shares and the same depositary. Their hetman's share and total differ, so the letter is a separate source.
-- **Names in print.** The memoirs and the 1909 history name most people in these letters with the same titles. `letters/README.md` gives each match and its page.
-- **A killing and its protector.** 131 tells the Strutyński affair, which the memoirs and the 1909 history also tell. It probably comes from Matuszewicz, like 1398. `agad-131/README.md` gives the limits of its reading.
-
-### How I date them
-
-**1400.** The date line ends with the code groups 824 811 823 818 810. Numbers 805 to 824 are number words, so this reads "mil sept cent cinquante six". The second-last group is less sure, because of a blot.
-
-**1399.** It has no date line. It plans for the Tribunal of 1757, and for shares due next August. Matuszewicz's memoirs place the collection at Iwie in 1756.
-
-**1398.** It gives 24 July with no year. The memoirs put Matuszewicz at Jaswojnie in July 1757, as Apraxin marched on Prussia.
-
-### Key
-
-A reciprocal alphabet of 12 pairs. Each pair swaps: a stands for h, and h stands for a.
-
-a-h, b-q, c-r, d-s, e-l, f-t, g-z, i-m, k-x, n-o, p-u, w-y
-
-## A telegram of 19 May 1911
-
-The archive's own key card reads it: a shifted alphabet that counts ch, ll and ñ as letters. The same card reads a telegram of the next day. A hand of the time glossed that telegram in pencil, and all ten coded words agree. `mexico-1911/README.md` gives the checks and what stays open.
-
-## Carranza's telegrams, 1915
-
-In the number telegrams, four runs of numbers each go through the alphabet from their own start. The letter telegrams swap thirteen pairs of letters.
-
-Bespoke count matching based on Spanish next-letter counts opened the number telegrams. It gets 65% to 77% of tokens right on the largest set, and those readable fragments gave the plan of the key.
-
-The key family may already be in print. Narváez's 2025 article does not print these tables, and it deciphers none of these ten telegrams. I have not reached his 2019 book. `carranza-1915/README.md` gives the checks and what stays open.
+[Back to top](#readings-of-historical-cipher-letters)
 
 ## Files
 
-**The Medici letter:** `medici-1479/` has the notes, the reading, the translation, the transcription, the line-by-line decryption, the key and the open code groups.
+For Branicki's letter, compare [the original signs](transcription_446.txt) with [the decryption](decryption_446.txt) using the same line numbers.
+The [clear text](clear_446.txt) preserves the unciphered passages as written.
+The [alphabet](key.tsv) and [number codes](letters/numbers.md) explain the [French reading](reading_446.md) and [English translation](translation_446.md).
 
-**Charles V:** `charles-v-1542/` has the notes, the reading, the translation, the transcription and the line-by-line decryption.
+| Material | Where to find it |
+| --- | --- |
+| Letters with transcriptions, keys, line-by-line decryptions and translations | [Medici](medici-1479/) and its [open codes](medici-1479/codes.md), [Charles V](charles-v-1542/), [Bazin](bazin-1573/), [Willem Lodewijk](willem-lodewijk-1594/), [Guastalla](guastalla-1717/), [AGAD 1401](agad-1401/), [AGAD 131](agad-131/), [Carranza](carranza-1915/) |
+| The other French letters under Branicki's key | [1398](letters/1398/), [1399](letters/1399/), [1400](letters/1400/), [historical checks and corrections](letters/README.md) |
+| Alphabet and word-by-word decryption | [1911 telegram](mexico-1911/) |
+| Keys and bilingual readings | [Pucci](pucci-1514/), [Farnese](farnese-1542/) with [folio and line numbers](farnese-1542/decryption.txt), [Castelcicala](castelcicala-1817/) with [R3586](castelcicala-1817/key-cifra-circolare-r3586.tsv) and verbatim decryptions |
+| Sign tables and independent checks | [Cobham](cobham-1588/) with Dudout's 13 November comparison and scan checks, [Salvius](salvius-1633/) with [15 transcribed runs](salvius-1633/transcription_r4339.txt) and a Latin 4-gram check |
+| Two Swedish readings of the same transcription | [Höpken and Carlson](hopken-1739/), [key and sources](hopken-1739/key.tsv), [glosses only](hopken-1739/decryption_frozen.txt), [expanded key](hopken-1739/decryption_expanded.txt) |
+| Code-by-code comparisons | [Bazin](bazin-1573/key_check.tsv), [Biglia](biglia-1565/key_check.tsv), [Morosini](morosini-1587/key_check.tsv), [Francia 346 leaves](francia-346-leaves/key_check.tsv). The folders also contain the recovered keys and line-by-line results. |
+| Record pages with readings or English summaries | [Botti](botti-1710/records/), [Cosimo I](cosimo-1537/records/), [Francia 32](francia-32/records/), [Pallotto](pallotto-1628/records/), [Sessa](sessa-1524/records/), [Sforza](sforza-160-records/records/) |
 
-**Bazin:** `bazin-1573/` has the notes, the check against the print, the reading, the translation, the transcription, the line-by-line decryption, the key and the key check.
+### Sforza files
 
-**Guastalla:** `guastalla-1717/` has the notes, the reading, the translation, the transcription, the line-by-line decryption and the key.
+The first readings of [R5463](sforza-1597/r5463/) and [R5464](sforza-1597/r5464/) include a text, key, line-by-line decryption and check.
+[R5465](sforza-1597/r5465/) has fragments only, with a key, decryption and check.
 
-**AGAD 1401:** `agad-1401/` has the notes, the reading, the translation, the transcription, the line-by-line decryption and the key.
+The [second R5463 reading](sforza-1597/r5463/second-read/), [R5464 and R5465 together](sforza-1597/r5464-r5465/) and [R5425 to R5430](sforza-1597/r5425-r5430/) also include fitted tables and [transcriptions](sforza-1597/TRANSCRIPTION.md).
+An earlier version of R5425 to R5430 remains sealed.
 
-**AGAD 131:** `agad-131/` has the notes, the reading, the translation, the transcription, the line-by-line decryption and the key.
+The [other 160 records](sforza-160-records/README.md#every-page-that-reads) have a page index and keys for [R5422 page 1](sforza-160-records/key-r5422-page1.tsv) and [R5521 page 1](sforza-160-records/key-r5521-page1.tsv).
 
-**The 1911 telegram:** `mexico-1911/` has the notes, the reading, the translation, the transcription, the reading of each coded word and the key card's alphabet.
+### Francia 346 files
 
-**Carranza's telegrams:** `carranza-1915/` has the notes, the reading, the translation, the transcription, the line-by-line decryption and the key.
+- The [first 22 record pages](francia-346-full/README.md) include readings, translations and line-by-line results. Nine further records with contemporary decipherments and the early leaves R74 to R82 and R84 have summaries and deciphered rows.
+- The [key table and earlier reading](francia-346-full/key-and-key-free-read/) document the comparison. [Second transcriptions](francia-346-full/rereads.md) cover ten pages.
+- Of [13 other records](francia-346-full/README.md#thirteen-records-in-another-cipher), R5634, R5638 and R5639 have a [separate key](francia-346-full/key-r5634-r5638-r5639.tsv). For the other ten, the summaries draw on a contemporary decipherment or clear copy. One has only a short line.
+- [R5667](francia-346-full/r5667.md) and [R5672](francia-346-full/r5672.md) to [R5686](francia-346-full/r5686.md) share the [Madrid, Vienna and Brussels key](francia-346-full/key-madrid-1633.tsv). Short tests on the [transcriptions](francia-346-full/transcription/) link R5660 to R5666 and R5669 to R5671 to that cipher too.
 
-**The Sforza letters:** `sforza-1597/` has the notes. For the earlier reads of records 5463 and 5464, it has the reading, the line-by-line decryption, the key and the check. For the earlier read of record 5465, it has the line-by-line decryption, the key and the check. The second reads are in `r5463/second-read/` and `r5464-r5465/`, and records 5425 to 5430 are in `r5425-r5430/`. Each of these folders has the reading, the row-by-row decryption, the key, the fitted table and the check. The cipher rows of these reads are my own transcription of the DECODE images, in `transcription/`. An earlier read of records 5425 to 5430 is in one sealed file.
-
-**Morosini:** `morosini-1587/` has the notes, the check against the published key, the reading, the line-by-line decryption, the key and the key check.
-
-**Farnese:** `farnese-1542/` has the notes, the key, the line-by-line decryption, the reading and the translation.
-
-**Francia 346:** `francia-346-leaves/` has the notes, the check against the published key, the reading, the line-by-line decryption, the key and the key check.
-
-**Francia 346, the later letters:** `francia-346-full/` has the notes, the check of my frozen read against the published key, and one page for each record. Each record page of the first 22 has the reading, the translation and the decode row by row.
-
-- Nine more records, which carry a decipherment of the time, and the early leaves R74 to R82 and R84 have pages with a summary and the decode.
-- Thirteen records use another cipher. Three of them (R5634, R5638 and R5639) are read from ciphertext alone, with their key in `key-r5634-r5638-r5639.tsv` and their cipher rows in `transcription/`. The pages of the other ten report what a decipherment of the time or a clear copy says, with no decode. One of the ten holds only one short line.
-- Sixteen Madrid, Vienna and Brussels dispatches of 1633 to 1634 (`r5667.md` and `r5672.md` to `r5686.md`) use a separate mixed cipher and are read from ciphertext alone, with their shared key in `key-madrid-1633.tsv` and their cipher rows in `transcription/`. Short ciphertext checks show that the ten earlier records (`R5660` to `R5666`, `R5669` to `R5671`) also share this same cipher.
-- `key-and-key-free-read/` holds the key table and the frozen key-free read. `rereads.md` decodes ten pages that were read again.
-
-**Francia 32:** `francia-32/` has the notes and a page for each of the seven records with a reading from key.
-
-**Botti:** `botti-1710/` has the notes, the key, and one page for each letter with the rows as read and an English gloss.
-
-**Cosimo I:** `cosimo-1537/` has the notes, my two keys, and one page for each letter with a reading.
-
-**The Sforza letters, 160 more records:** `sforza-160-records/` has the notes, a table of every page that reads, my keys of R5422 page 1 and R5521 page 1, and one page for each record or set of pages read together.
-
-**Pallotto:** `pallotto-1628/` has the notes and one page for each record that reads.
-
-**Sessa:** `sessa-1524/` has the notes and one page for each record.
-
-**Biglia:** `biglia-1565/` has the notes, the check against Dudout's reading, the reading, the line-by-line decryption, the key and the key check.
-
-**Cobham (1588):** `cobham-1588/` has the notes, the corrected sign table (`key.tsv`), the readings of R8490, R8492, R8495 and R8496, and the blind checks against Dudout's 13 November TSVs and native-scan rows.
-
-**Salvius (1633):** `salvius-1633/` has the notes, the 1633 key table (`key.tsv`), the transcription of the 15 two-digit cipher runs in unglossed R4339, the reading and the blind Latin 4-gram check.
-
-**Antonio Pucci (1514):** `pucci-1514/` has the notes, the key table (`key.tsv`), the Italian reading and the English translation.
-
-**Hopken and Carlson (1739):** `hopken-1739/` has the notes, the provenance-tagged Code-1 key (`key.tsv`), the transcription of 11 bare pages (`p114R` to `p120R`), the frozen and expanded mechanical decodes, and the Swedish/English reading.
-
-**Willem Lodewijk (1594):** `willem-lodewijk-1594/` has the notes, the key table (`key.tsv`), the corrected transcription of all 9 runs, the mechanical decryption, the Dutch reading and the English translation.
-
-**Castelcicala (1817):** `castelcicala-1817/` has the notes, the British Library key table transcribed from Add MS 32297 ff. 76-77 (`key-cifra-circolare-r3586.tsv`), and the verbatim decodes, Italian readings and English translations of R9586 and R9588.
-
-**The French letters:**
-
-- `letters/numbers.md`: the number code, with the evidence for each value
-- `letters/README.md`: short summaries, the outside checks and the corrections
-- `letters/1398/`, `letters/1399/`, `letters/1400/`: the reading, the translation, the transcription and the line-by-line decryption of each letter
-- `reading_446.md`: letter 446 in French
-- `translation_446.md`: letter 446 in English
-- `transcription_446.txt`: the cipher text of 446, line by line
-- `decryption_446.txt`: the decryption of 446, line by line
-- `clear_446.txt`: the clear parts of 446, as written
-- `key.tsv`: the key
+[Back to top](#readings-of-historical-cipher-letters)
 
 ## Status
 
-`STATUS.md` gives the state of every group. This section gives the letters and the checks above.
+[STATUS.md](STATUS.md) counts the larger collections. The figures here describe individual readings.
+A word count measures how much text can be read. A comparison with a printed edition measures agreement where the texts line up.
 
-- The Medici letter: read in part. 88 of 113 cipher words are read in full, 77.9%, and 663 of 730 letter positions, 90.8%. About 60 code groups and symbols stay unread.
-- Charles V: 240 of 246 cipher words read, 97.6%. Six stay marked, where the writer left out a letter or wrote a wrong sign.
-- Bazin: 84.1% of the decoded letters that line up with the print of 1867 are equal (12,254 of 14,570). The reading gives the firm stretches only.
-- Willem Lodewijk (1594): all 9 cipher runs read from the ciphertext alone (258 signs: 19 letter signs, 6 homophonic word-boundary dividers, 2 nomenclator word signs). One four-sign sequence (`abvr`) on unseen Run 6 sits on an overwritten spot noted in `recheck_027.md` and stays marked.
-- Guastalla: the cipher part reads as sense, apart from about ten code groups and a few doubtful passages.
-- 446, 1399 and 1400 come from reconciled transcriptions. Cipher words read: 446 376 of 389, 1399 744 of 750, 1400 490 of 493.
-- Pages 2 to 4 of 1398 come from a reread made with the key in view, checked against three blind passes and settled on the enlarged scan. Cipher words read: 590 of 613.
-- AGAD 1401: 518 of 530 cipher words read, 97.7%. Nine code groups stay open.
-- AGAD 131: read in part. Two transcription passes agree on 88%, and about 300 differences are not yet settled on the scan. About 25 of some 460 cipher words stay doubtful.
-- The 1911 telegram: read in full with the archive's key card. Three words keep a doubt.
-- Carranza's telegrams: 96.5% of the number tokens give the reading's letter as typed. The others are mostly the clerk's slips, repaired by sense.
-- The Sforza letters: read in part, with no key. No key sheet and no clear text checks them. By the ledger's read bar, they are partial reads, not readings.
-  - Record 5463: a letter shows on 78.0% of the signs (1,070 of 1,372, real). Two blind readers find sense in 51% to 59% of all signs (real). A rival key scores almost as well.
-  - Record 5464: a letter shows on 86.4% of the signs (2,808 of 3,249, real). Two blind readers find sense in 56% to 61% of all signs (real).
-  - Record 5465: a letter shows on 68.0% of the signs (3,961 of 5,828, real). The blind readers find sense in 37% of all signs (real).
-  - Second reads, on my own transcription of the DECODE images. Record 5463 shows a letter on 97.6% of the signs (1,110 of 1,137, real). Records 5464 and 5465, read as one text under one key, show a letter on 94.2% (8,186 of 8,691, real). Twins of these sizes get 87% and 94% of the shown letters right (twin). Two blind readers say that each record reads as sentences. Records 5464 and 5465 share most of one key at least. One test statistic of two cannot judge whether they share all of it.
-  - Where the earlier and the second decode of a page both show a letter, they agree on 93% to 97% of the places (real). Different pages give 49% to 69% by the same count (real).
-  - Records 5425 to 5430: a partial read from the ciphertext alone, not checked against a key, on our own transcription of the DECODE images. A letter shows on 87.1% of the signs (12,963 of 14,888, real). Twins of this size read .95 of the shown letters right (twin). Two blind readers read each record as Italian sentences; where a reader stated its base, 40% to 60% of all signs make sense to it (real). An earlier read of these records is sealed.
-  - Records 5437, 5443 to 5445, 5447 and 5467: the same method did not read them.
-- Morosini: read in part, with no key; 95.1% of the matched single-letter codes right (80,553 of 84,667). 72.7% of all single-letter codes recovered (80,553 of 110,821). The cut is wrong for the three-digit letter codes. A second search for the missing code forms failed its test on artificial letters, so it did not run on the real text. The read is the first one. A correction of 12 November is in the Morosini section: the read under my start rule gives 95.2% and 72.4%.
-- Francia 346: read with no key; 99.2% of the shown true letters right (6,953 of 7,012). 65.7% of the graded shown tokens show the true letter (6,953 of 10,591).
-- Francia 346, the later letters: my read with no key, frozen first, gets 98.8% of the shown true letters right (6,930 of 7,017). Then the published key gives a value to 92.3% of the 10,919 code tokens.
-- Biglia: read with no key; within words, 82.2% of the aligned letter pairs equal to Dudout's reading, with gaps left out (957 of 1,164). The cut misses the syllable codes.
+| Text | Result | Remaining questions |
+| --- | --- | --- |
+| Medici | 88 of 113 complete cipher words (77.9%), 663 of 730 letter positions (90.8%) | About 60 code groups and symbols |
+| Pucci | Partial Italian reading | Bracketed codes include `[43]` and `[99]` |
+| Charles V | 240 of 246 cipher words (97.6%) | [Six words](charles-v-1542/doubtful_places.md) with missing letters or unexpected signs |
+| Bazin | 12,254 of 14,570 aligned letters agree with the 1867 print (84.1%) | The reading gives the clearest passages |
+| Willem Lodewijk | All nine runs, 258 signs. The alphabet has 19 letter signs, six word dividers and two signs for whole words. | `abvr` on an overwritten spot in held-out run 6, noted in `recheck_027.md` |
+| Guastalla | The cipher passage reads continuously in most places | About ten code groups and several passages |
+| AGAD 446, 1399, 1400 | 376 of 389, 744 of 750 and 490 of 493 cipher words respectively | Reconciled transcriptions, some names and titles unresolved |
+| AGAD 1398 | 590 of 613 cipher words | For pages 2 to 4, an enlarged scan settled differences between three blind transcriptions and a reading with the key in view |
+| AGAD 1401 | 518 of 530 cipher words (97.7%) | Nine unresolved groups |
+| AGAD 131 | Two transcriptions agree on 88% | About 300 differences await comparison with the scan. About 25 of roughly 460 cipher words remain doubtful. |
+| Mexico, 1911 | The archive's key card covers the whole telegram | Three words remain uncertain |
+| Carranza, 1915 | 96.5% of number tokens give the proposed letter as typed | Context supplies most corrections to apparent clerical errors |
+| [Zeschau to Seebach, 18 January 1841](zeschau-1841/README.md) | About 28% read | The partial reading and key remain sealed |
 
-In the readings, `[195]` is a number group that stays unread, and `[?word]` is a doubtful reading.
+### Sforza evidence
 
-The cipher ledger at https://github.com/dbourdeau/cyphersolver checks contributed readings against the contributor's files and a word list, not against the scans.
+A displayed letter is a prediction. The nine records lack a reference key or a clear text.
+Two language models assessed the readings in blind tests.
+Where the table gives a percentage for readability, the denominator is **all signs**.
 
-- It marks the Branicki letters (446, 1398 to 1400), Charles V and AGAD 1401 as complete, and credits their keys to me.
-- It ran four more reads again from my files, without the scans, and it holds a page for each.
-  - Guastalla: filed as "key recovered from ciphertext-only", read in part. Its decryption with my key matches mine on 95.2% of 1,668 letters. Its maintainer calls his word-list control weak. https://dbourdeau.github.io/cyphersolver/guastalla1717.html
-  - Carranza's telegrams: filed as "key recovered from ciphertext-only". The page notes that the key family may be in print. https://dbourdeau.github.io/cyphersolver/carranza1915.html
-  - The 1911 telegram: filed as "read with known key", read in part. https://dbourdeau.github.io/cyphersolver/mexico1911.html
-  - AGAD 131: filed as read in part, with the key of letter 446. https://dbourdeau.github.io/cyphersolver/agad131.html
-- It applied my three earlier Sforza keys to its own tokens, and the shown shares of records 5463, 5464 and 5465 came out the same. By its read bar, these are partial reads, not readings.
+| Reading | Signs with a letter | Interpretable in context |
+| --- | ---: | ---: |
+| R5463, first | 1,070 of 1,372 (78.0%) | 51% to 59% |
+| R5464, first | 2,808 of 3,249 (86.4%) | 56% to 61% |
+| R5465, first | 3,961 of 5,828 (68.0%) | 37% |
+| R5463, second | 1,110 of 1,137 (97.6%) | Both readers found sentences |
+| R5464 and R5465, second | 8,186 of 8,691 (94.2%) | Both readers found sentences |
+| R5425 to R5430 | 12,963 of 14,888 (87.1%) | Both found Italian sentences. Estimates with a stated denominator cover 40% to 60% of all signs. |
+
+On simulated letters of the last three sizes, 87%, 94% and 95% of displayed letters were correct, respectively.
+In R5463, R5464 and the first page of R5465, the two transcriptions agree at 93% to 97% of positions where both supply a letter.
+Different pages agree at 49% to 69%. The two readings of R5465 page 2 do not align.
+
+R5464 and R5465 share at least most of one key. One of two tests could not establish whether they share every value.
+The same method failed on R5437, R5443 to R5445, R5447 and R5467.
+
+### Independent catalogue checks
+
+[CypherSolver](https://github.com/dbourdeau/cyphersolver) checked contributed readings against files and a word list, without consulting the scans.
+It credits me with the keys for AGAD 446, 1398 to 1400, 1401 and Charles V, which it lists as complete.
+
+- [Guastalla](https://dbourdeau.github.io/cyphersolver/guastalla1717.html). Partial reading, key recovered from ciphertext. The catalogue reproduces 95.2% of 1,668 letters. Its maintainer describes the word-list check as weak.
+- [Carranza](https://dbourdeau.github.io/cyphersolver/carranza1915.html). Key recovered from ciphertext. The key family may already appear in print.
+- [Mexico, 1911](https://dbourdeau.github.io/cyphersolver/mexico1911.html). The catalogue lists a partial reading with a known key.
+- [AGAD 131](https://dbourdeau.github.io/cyphersolver/agad131.html). Partial reading with the key of 446.
+- For R5463 to R5465, CypherSolver applied my three earlier keys to its own tokens and reproduced the coverage figures. It classifies the results as partial.
+
+[Back to top](#readings-of-historical-cipher-letters)
+
+<a name="sources-and-credit"></a>
+
+## Acknowledgments and archival credits
+
+I thank **[DECODE](https://de-crypt.org/decrypt-web/RecordsList)** for access to the historical ciphers, keys and catalogue records, and its contributors for their transcriptions.
+My thanks to Prof. [Beáta Megyesi](https://www.su.se/english/profiles/b/beba5639) and the **DECRYPT / DESCRYPT** teams at Stockholm University and [Uppsala University](https://www.uu.se/en/research/research-projects/project?query=2014-00678_VR).
+See the [DECRYPT](https://www.de-crypt.org/) and [DESCRYPT](https://descrypt.org/) projects for their work on historical cryptology.
+
+Mihály Héder and Beáta Megyesi describe the database in [The DECODE Database of Historical Ciphers and Keys: Version 2](https://doi.org/10.3384/ecp188397), *HistoCrypt* 2022, pp. 111 to 114.
+To find a [DECODE record](https://de-crypt.org/decrypt-web/RecordsView/), append its number without the R, as in [R4054](https://de-crypt.org/decrypt-web/RecordsView/4054).
+
+### Archival credits
+
+| Holding archive | Collection and shelfmark | Letters or DECODE records |
+| --- | --- | --- |
+| Archiwum Główne Akt Dawnych (AGAD), Warsaw | Fonds 338, `1/338/0/1/` | 131, 446, 1398, 1399, 1400 and 1401 |
+| Archivio di Stato di Firenze | Mediceo avanti il Principato, filza LXXII, doc. 171 (old c. 203) and filza CXXXVII, doc. 644 (cc. 652r to 652 bis v) | Medici and Pucci |
+| Archivio Niccolini di Camugliano, Florence | Fondo antico 214, inserto 1 | Cosimo I, R4034 to R4054 and key table R4033 |
+| Archivio di Stato di Milano | Carteggio Sforzesco, cartella 1597 | R5425 to R5430, R5463, R5464 and R5465 |
+| Archivio di Stato di Milano | Carteggio Sforzesco, cartelle 1597 and 1598 | 160 more records between R5297 and R5587, key sheet R5347 |
+| Veneranda Biblioteca Ambrosiana, Milan | Trotti 22, letter 2, ff. 7r to 7v. Digital images from Università Cattolica | Biglia |
+| Biblioteca Estense Universitaria, Modena | Autografoteca Campori, Lettera K, Karl V, sfasc. IV, cc. 109-110 and Lettera A, Antonio Ferdinando, cc. 15-16 | Charles V and Guastalla |
+| Real Academia de la Historia, Madrid | Colección Salazar y Castro A-31 and A-34. Additional clear copies at the Biblioteca Nacional de España | Sessa, R9873 to R9881, R9883 to R9887, R9889 to R9901 and R9903 to R9905 |
+| Bibliothèque nationale de France, Paris | Cinq cents de Colbert 338, pp. 191 to 198, Gallica | Bazin |
+| Koninklijk Huisarchief, The Hague | A23-311, scan 027, via Koninklijke Verzamelingen | Willem Lodewijk |
+| Archivio Apostolico Vaticano | Segreteria di Stato, [Spagna 1A, ff. 70r to 73v](https://simonklee.dk/farnese-letter/fig/SOURCES.md) | Farnese, [R92](https://de-crypt.org/decrypt-web/RecordsView/92) |
+| Archivio Apostolico Vaticano | Segreteria di Stato, Francia 18/3 (R17) and Francia 22 | Morosini, R17, R18 to R22, R27 to R49, R51, R52 and R55 to R58 |
+| Archivio Apostolico Vaticano | Segreteria di Stato, Francia 32 | Sega, R5612 to R5621 |
+| Archivio Apostolico Vaticano | Segreteria di Stato, Francia 346 | R74 to R82, R84, R5626 to R5667 and R5669 to R5686. See [R83 and R5668](STATUS.md) separately. |
+| Biblioteca Apostolica Vaticana | Barb. lat. 6956 | Pallotto, R215 to R235, R237 to R242, R244 to R285 and R318 |
+| British Library, London | Harley MS 287 | Cobham, R8488, R8489, R8490, R8492, R8493, R8495 and R8496 |
+| British Library, London | Add MS 20443 | Botti, R8468 to R8470, R8617, R8618 and R8659 to R8718 |
+| Riksarkivet, Stockholm | Oxenstiernska samlingen E 708 and Diplomatica Turcica `SE/RA/2119/2119.1/I/9/21` | Salvius, R4338 to R4341. Höpken and Carlson, R0003582 |
+| Archivio di Stato di Napoli and British Library | Ministero degli affari esteri, busta 2337. Add MS 32297, ff. 76-77 and 80-81 | Castelcicala, R9586 and R9588. Key R3586 and index R3588 |
+| Saxon State Archive, Hauptstaatsarchiv Dresden | HStAD, 10731 Sächsische Gesandtschaft in Russland, Nr. 12 | Zeschau to Seebach, [R5005](https://de-crypt.org/decrypt-web/RecordsView/5005) |
+| CEHM-Carso, Mexico City | Fondo CMXV, Archivo Federico González Garza, CMXV.18.1770.2-4 and key card CMXV.16.1557.1. Fondo CDLXXX | González Garza and Carranza |
+
+The [inventory](STATUS.md#older-code-ciphers) also credits the Archivio di Stato di Modena, KB Stockholm, the Nationaal Archief in The Hague, Hessisches Staatsarchiv Marburg and NARA.
+The Beinecke Library holds the Barras letter (GEN MSS 146).
+
+### Keys, transcriptions and reuse
+
+Daniel Bourdeau's [CypherSolver](https://github.com/dbourdeau/cyphersolver) supplies transcriptions, keys and independent readings identified in each collection.
+George Lasry, Beáta Megyesi and Nils Kopal published the Francia 346 key.
+The [key table](francia-346-full/key-and-key-free-read/key.tsv) credits the source of each value, including additions from CypherSolver.
+
+Botti, Cosimo I, the larger Sforza set, Pallotto, Sessa and Francia 32 cite the external keys they use without reproducing those tables.
+The `transcription/` folders for Botti, Cosimo I, both Sforza sets, Sessa, Francia 32 and both Francia 346 sets contain my transcriptions.
+The decryption files identify the record, page and line, or the folio and line for Biglia.
+
+DECODE images are for research use. Publication or redistribution requires the holding archive's permission.
+The Biglia images carry no reuse licence. This repository contains no manuscript images or copies of DECODE transcription files.
 
 AI tools were used to help verify the decipherments.
 
-© 2026 Prabal Gupta. First published here, 7 November 2026. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. First published here on 7 November 2026.
+You may reuse this work under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution.
+
+[Back to top](#readings-of-historical-cipher-letters) · [Solver](https://github.com/prabal-rje/cipher-lab-solver) · [Release](https://prabal.ca/cipher-lab)

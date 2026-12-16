@@ -1,6 +1,11 @@
 # Italian reading: Antonio Pucci to Lorenzo de' Medici (Valladolid, 31 August 1514)
 
-Archivio di Stato di Firenze, MAP CXXXVII, doc. 644, cc. 652r to 652v. Clear text is in roman type; decoded cipher words are in **bold**; unconfirmed ligatures are marked `[...]`; two-digit nomenclator codes are preserved as raw numbers `[NN]`.
+Archivio di Stato di Firenze, MAP CXXXVII, doc. 644, cc. 652r to 652v. The cipher occupies lines 4 to 14 on the recto.
+
+[English](translation.md) · [Opening](#clear-opening-c-652r-lines-1-to-3) · [Cipher passage](#deciphered-core-c-652r-lines-4-to-14) · [Closing](#clear-closing-cc-652r-to-652v)
+
+**Bold** marks deciphered text. Plain type follows the clear passages.
+`[...]` indicates an unconfirmed ligature. Bracketed numbers such as `[43]` retain the diplomatic codes.
 
 ## Clear opening (c. 652r, lines 1 to 3)
 
@@ -13,3 +18,5 @@ Archivio di Stato di Firenze, MAP CXXXVII, doc. 644, cc. 652r to 652v. Clear tex
 ## Clear closing (cc. 652r to 652v)
 
 > Partendomi sabato che sara a doi de septembre et fra pochi giorni spero essere in Lisbona. Credo inviar al S[igno]r Mag[nifi]co un cavallo di belleza et di bonta... donato dal Conte di Almazano... ho dato comessione et ordine di comprar quatro belli polledri della montagna de Alcarazo, dui per V[ostra] S[ignoria] et dui pel S[igno]r Mag[nifi]co... et perche so quanto se diletta di musica, a Saragoza li fo far uno instrumento simile a quello che dono S[an]ta Croce al Papa che suona tre over quatro [voci]... Vallisoleti die ultima Aug[us]ti M. D. Xiiij. S[ervito]r Ant[oniu]s Puc[ciu]s.
+
+[Pucci to Lorenzo](README.md) · [Key](key.tsv) · [Back to top](#italian-reading-antonio-pucci-to-lorenzo-de-medici-valladolid-31-august-1514)

@@ -1,12 +1,21 @@
-# Guastalla, 24 September 1717: translation
+<a name="guastalla-24-september-1717-translation"></a>
 
-English translation of `reading.md`, clause by clause. Brackets mark code groups and doubtful places. "?" marks a guess.
+# Guastalla, 24 September 1717, English translation
+
+The Duke of Guastalla tells his correspondent why he refuses the proposed *lettera reversale*.
+The numbering follows the 23 clauses in the [Italian reading](reading.md).
+
+[Italian](reading.md) · [Clear opening](#clear-opening) · [Deciphered passage](#deciphered-passage) · [Clear closing](#clear-closing) · [Why the duke refuses](#why-the-duke-refuses)
+
+Brackets mark code groups and doubtful passages. A question mark signals a proposed reading.
 
 ## Clear opening
 
 I receive your welcome letter of the 15th of this month, from which
 
-## Cipher text
+<a name="cipher-text"></a>
+
+## Deciphered passage
 
 1. In substance I see that [the Prince?] Trautson had come back from the family estates.
 2. [Count?] Starhemberg and Trautson [?] were expected the following week.
@@ -36,6 +45,12 @@ I receive your welcome letter of the 15th of this month, from which
 
 I hear with much regret of the bad health of the young Count, your son. I understand the distress of mind that you feel. I pray the Lord to give him back his former health, and to you every true good. Guastalla, 24 September [written "7bre"] 1717. Antonio Ferdinando Gonzaga.
 
-## Gist
+<a name="gist"></a>
 
-The duke writes to an agent at the imperial court, or in touch with it. The court has offered the duke a territory. The duke refuses to sign a "reversal letter" that would give up other claims. The duke will accept the territory only on the old terms of investiture. The territory's income is too small to justify any loss of rights.
+## Why the duke refuses
+
+The recipient appears to be an agent at the imperial court or in touch with it.
+The duke will accept the territory only on the old terms of investiture.
+He considers the income too small to justify giving up any claim.
+
+[Collection guide](README.md) · [Back to top](#guastalla-24-september-1717-english-translation)

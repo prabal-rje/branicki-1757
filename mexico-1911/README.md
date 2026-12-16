@@ -1,70 +1,72 @@
-# Mexico City, 19 May 1911: a warning about General Huerta
+<a name="mexico-city-19-may-1911-a-warning-about-general-huerta"></a>
 
-A coded telegram to the Maderista agent Federico González Garza at El Paso, signed by Fausto E. Miranda and S. Herrera Moreno. It passes on a warning from General Huerta: a military mutiny against the addressee is feared in the capital.
+# Mexico City, 19 May 1911. A warning from General Huerta
 
-- **Where:** CEHM-Carso, Mexico City, Fondo CMXV (Archivo Federico González Garza), CMXV.18.1770.2-4. A Western Union form, addressed to the alias "W. Olliphant".
-- **Scans:** the CEHM online catalogue, https://www.cehm.org.mx/ , record CMXV.18.1770.2-4.
-- **Ledger:** catalogue 1462 at https://github.com/dbourdeau/cyphersolver lists this telegram as "partly read", from the archive's catalogue record.
+Fausto E. Miranda and S. Herrera Moreno warn of a military mutiny in the capital.
+Their telegram went to "W. Olliphant" in El Paso, an alias of the Maderista agent Federico González Garza.
+
+[Spanish](reading.md) · [English](translation.md) · [Summary](#what-it-says) · [The key](#the-key) · [Checks](#checks) · [Earlier work](#earlier-work) · [Status](#status) · [Files](#files)
+
+[CEHM-Carso](https://www.cehm.org.mx/), Mexico City, Fondo CMXV (Archivo Federico González Garza), **CMXV.18.1770.2-4**.
+The message appears on a Western Union form.
 
 ## What it says
 
-- Go to Julio Peña for the translation.
-- Last night three agents [of Pineda?] left for the north.
-- General Huerta told the writer that a military mutiny against the addressee is feared in the capital, because of Díaz's resignation.
-- The writers advise precautions, "or do not come".
+The senders direct the recipient to Julio Peña for a translation.
+Three agents, possibly Pineda's, left for the north the night before.
 
-Read it: [Spanish](reading.md), [English](translation.md).
+General Huerta has warned one of the writers of a possible military mutiny against "usted" over Díaz's resignation.
+The message advises precautions, "or do not come".
+"Usted" could mean González Garza or Madero, whom he represented.
 
-**Context.** Díaz resigned on 25 May 1911, six days later. Huerta led the coup against Madero in February 1913. The "usted" may mean González Garza, or Madero, for whom González Garza acted. The telegram does not say which.
+Díaz resigned on 25 May 1911, six days after the warning.
+Huerta led the coup against Madero in February 1913.
 
 ## The key
 
-This telegram was read with the archive's own key card, not from the ciphertext alone. The card is headed "Herrera. Moreno." (CMXV.16.1557.1, scan 7), and one signer of the telegram is S. Herrera Moreno.
-
-It is a shifted alphabet that counts ch, ll and ñ as letters. `key.tsv` gives it.
+The key comes from a card headed "Herrera. Moreno." in the same fonds (CMXV.16.1557.1, scan 7).
+One of the senders was S. Herrera Moreno.
+The [shifted alphabet](key.tsv) counts `ch`, `ll` and `ñ` as letters.
+For example, the sequence `x ll t i l p` gives `h u e r t a`.
 
 ## Checks
 
-- **The key is right.** The same card reads a telegram of the next day by the same signers (CMXV.18.1777.5-6). A hand of the time glossed that telegram in pencil. All ten coded words agree with the card, and one of them has one wrong letter.
-- **Three words keep a doubt.** "KINEDA" may be a name, and "Pineda" is a guess that needs one wrong letter. "VENFA" is read as "venga", with one wrong letter. "ono" is read as clear "o no".
+The card also reads a [telegram from the same senders the next day](reading.md#checks), CMXV.18.1777.5-6.
+A contemporary hand supplied the meanings in pencil.
+All ten words match those glosses, with a single letter error in one word.
+
+| Form on 19 May | Reading |
+| --- | --- |
+| `KINEDA` | Possibly a name. "Pineda" requires one letter change. |
+| `VENFA` | "Venga" requires g in place of f. |
+| `ono` | Clear text typed together, "o no". |
 
 ## Earlier work
 
-As far as I checked, nobody has published this reading. That is not proof that nobody has.
+[CypherSolver](https://github.com/dbourdeau/cyphersolver) catalogue 1462 initially listed the telegram as "partly read" on the strength of the archive entry.
+CEHM describes it as "Texto en clave y palabras descifradas" under "Armisticio fue firmado". The description omits Huerta.
+The sheet has no decipherment. The pencil notes leave the coded words untouched.
 
-- **The archive's record** says "Texto en clave y palabras descifradas", with the subject "Armisticio fue firmado". But no decipherment stands on the sheet, and its pencil notes do not touch the coded words. The record does not mention Huerta.
-- **The period decipherments.** The same fonds holds a typed list of period decipherments, January to May 1911 (CMXV.18.1795.1). Its dated run goes from 16 May to 20 May, with no entry for 19 May.
+The fonds includes a typed list of decipherments from January to May 1911 (CMXV.18.1795.1).
+The sequence from 16 to 20 May skips 19 May.
 
-**Checked:**
+I checked the four file records, all 45 images of the list (partly by OCR) and CEHM searches for the signers.
+I found no published reading there. The following sources remain unchecked.
 
-- the four records of the file;
-- all 45 images of the typed list, partly by OCR;
-- CEHM catalogue searches by the signers' names.
-
-**Not checked:**
-
-- the recipients' papers, such as Madero's;
-- González Garza's own printed work;
-- Narváez's 2019 book on Mexican cryptography;
-- Mexican state archives with no online images.
-
-So this telegram may already be in print. Someone with these books should check them.
+- The recipients' papers, including Madero's, and González Garza's publications.
+- Narváez's 2019 book on Mexican cryptography.
+- Mexican state archives without online images.
 
 ## Status
 
-A short text, read in full with the period key. Three words keep a doubt.
-
-The cipher ledger holds a page for this reading, filed as "read with known key" and read in part: https://dbourdeau.github.io/cyphersolver/mexico1911.html
-
-- Its maintainer ran the ten decryptions with my key again, without the scans. All agree with my table.
-- The record of this is issue #330: https://github.com/dbourdeau/cyphersolver/issues/330
+The period key covers the entire telegram. The three readings above remain uncertain.
+[CypherSolver](https://dbourdeau.github.io/cyphersolver/mexico1911.html) lists a partial reading under "read with known key".
+The maintainer reproduced all ten decryptions without the scans in [issue 330](https://github.com/dbourdeau/cyphersolver/issues/330).
 
 ## Files
 
-- `reading.md`: the telegram in Spanish, with the coded words in capitals
-- `translation.md`: the telegram in English
-- `transcription.txt`: the telegram as typed
-- `decryption.txt`: each coded word with its letter-for-letter reading
-- `key.tsv`: the key card's alphabet
+[Spanish](reading.md) · [English](translation.md) · [Telegram as typed](transcription.txt) · [Word-by-word decryption](decryption.txt) · [Key card alphabet](key.tsv)
 
-© 2026 Prabal Gupta. First published here, 7 November 2026. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. First published here on 7 November 2026. Reuse with attribution under CC BY 4.0.
+
+[All collections](../README.md) · [Back to top](#mexico-city-19-may-1911-a-warning-from-general-huerta)

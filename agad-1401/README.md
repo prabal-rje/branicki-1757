@@ -1,92 +1,107 @@
-# AGAD 1401: a Polish letter on Stanisław's abdication, 4 February [?1736]
+<a name="agad-1401-a-polish-letter-on-stanisławs-abdication-4-february-1736"></a>
 
-An unsigned letter in Polish and Latin, written among the Polish exiles in Prussia. France has told them that it can no longer keep King Stanisław Leszczyński on the Polish throne.
+# AGAD 1401, Polish exiles and the abdication of Stanisław Leszczyński
 
-- **Where:** AGAD Warsaw, fonds 338, reference code 1/338/0/1/1401.
-- **Scans:** https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225114
-- **Ledger:** catalogue 1579 at https://github.com/dbourdeau/cyphersolver leaves this letter open. Its 1398, 1399 and 1400 are the French letters in this repo. This letter uses a different cipher.
+On 4 February, probably in 1736, a writer in Prussia reports that France can no longer keep Stanisław on the Polish throne.
+The exiles insist on two conditions for his abdication.
+
+[Read the letter](reading.md) · [English](translation.md) · [Summary](#what-it-says) · [The cipher](#the-cipher) · [Checks](#decipherment) · [Date](#the-date) · [Addressee](#the-addressee) · [Earlier work](#earlier-work) · [Status](#status) · [Files](#files)
+
+Archiwum Główne Akt Dawnych (AGAD), Warsaw, fonds 338, **1/338/0/1/1401**. [Catalogue and scans](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225114).
 
 ## What it says
 
-- France has agreed preliminary articles with Vienna, and an armistice. It says that it cannot keep Stanisław on the Polish throne.
-- A courier, Orlik, brings this as happy news. The exiles receive it in despair.
-- The exiles answer with two conditions. Europe must first recognize Stanisław as lawful King of Poland for life. Then Stanisław must call a Diet, use the royal rights there, and only then abdicate.
-- A second courier leaves Versailles on 11 January. The reply says that Du Theil has gone to Vienna with these articles, and that Stanisław must abdicate at once.
-- Stanisław presses for the abdication. The confederated estates refuse, and they ask for some weeks to deliberate.
-- Two lords leave for Warsaw, with passports from Keyserling, the Russian envoy.
-- The writer asks the addressee what the Turkish power and the Khan plan.
+The courier Orlik brings what he expects will be welcome news.
+France has agreed preliminary articles with Vienna and announced an armistice. The Polish exiles despair.
 
-Read it: [Polish and Latin](reading.md), [English](translation.md).
+They send Orlik back with two conditions.
+
+1. The powers of Europe must recognise Stanisław as the lawfully elected King of Poland and let him keep the title for life.
+2. Stanisław must call a Diet and exercise his royal rights there, including filling vacant offices. Only then can he abdicate and Augustus begin his reign.
+
+A second courier leaves Versailles on 11 January. Du Theil has taken the articles to Vienna, and the French court wants Stanisław to abdicate at once.
+The king presses for consent. The confederated estates refuse and ask for several weeks to consider the matter.
+
+Two lords leave for Warsaw with passports from Keyserling, the Russian envoy.
+The writer asks what the Turkish power and the Khan intend to do.
 
 ## The cipher
 
-One number stands for one letter, with a dash between words. `key.tsv` gives all 30 letter signs. Code groups are written without dots, and they stand for names. This is a different cipher from the French letters, with its own key.
+One number stands for each letter. A dash separates words.
+The [key](key.tsv) gives all 30 letter signs. Undotted groups can stand for names.
+This cipher differs from the one in the [French letters](../letters/README.md).
 
-| Code group | Reading | Evidence |
+| Group | Reading | Evidence |
 | --- | --- | --- |
-| 125 | Stanisław | 12 uses, and every one fits King Stanisław. He abdicated in January 1736. |
-| 455 | August | 2 uses: his reign begins only after the abdication. |
-| 136, 142 | Warszawa | The clear text beside them names Warszawa twice. |
-| 675 | [?Monti] | A guess. The text calls 675 the minister named to the confederated estates. I found no text that names Monti so in 1736. |
+| 125 | Stanisław | All 12 occurrences fit the king, who abdicated in January 1736. |
+| 455 | August | Both uses (2) place the start of his reign after the abdication. |
+| 136, 142 | Warszawa | Adjacent clear text names Warszawa twice. |
+| 675 | [?Monti] | The writer calls him minister to the confederated estates. I found no text that gives Monti this office in 1736. |
 
-Two undotted groups are not code. In the letter key, 435 is 4.3.5, "ham", and 4345 is 4.3.45, "han". Both are the Khan, in the passage on the Tatars. Each splits into key numbers in one way only.
+Two undotted groups spell words in the letter key. Each has only one possible division.
+In the passage about the Tatars, 435 splits into `4.3.5` ("ham") and 4345 into `4.3.45` ("han"). Both refer to the Khan.
 
-These stay unread: 145, 156, 175, 195, 289, 505, 613, 715 and 5455. `../letters/numbers.md` lists what I tried on each.
+The nine unread groups are 145, 156, 175, 195, 289, 505, 613, 715 and 5455.
+The [number tables](../letters/numbers.md) give the evidence and alternatives for each.
 
-## How it was read
+<a name="how-it-was-read"></a>
 
-From the ciphertext alone, with no other letter, key or crib.
+## Decipherment
 
-Bespoke count matching based on Polish next-letter counts deciphered 98.2% of letter tokens, on this letter alone. It misses only rare signs. Reading the numbers against the Polish gives the same values, and settles those signs.
+I matched Polish next-letter counts on this letter alone, without a key, another letter or a known phrase.
+That recovered **98.2% of the letter tokens**. Reading the numbers against the Polish confirmed those values and resolved the rare signs.
 
-- **Transcription:** two passes agree on 99.1% of 2,844 tokens. Each of the 23 differences was settled on the scan. A later check on the scan split one more group: in row p7.19, "5 - 79" is two words, not "5.79".
-- **Score:** the key scores -3.52 per letter under a Polish model. Three shuffled controls score -4.70 to -4.86.
-- **Solver:** a solver on that model agrees with the key on 93.1% of tokens.
-- **Blind read:** a reader with no context named this text as Polish with Latin, and it named three controls as noise. It translated about 85% of the clauses.
+| Check | Result |
+| --- | --- |
+| Two transcriptions | Agreement on 99.1% of 2,844 tokens. I resolved all 23 differences on the scan. |
+| Later inspection | In row `p7.19` the scan gives two words, `5 - 79`, in place of the group `5.79`. |
+| Polish language model | The key scores -3.52 per letter. Three shuffled controls score -4.70 to -4.86. |
+| Search with that model | The resulting key agrees on 93.1% of tokens. |
+| Blind reading | A reader without context recognised Polish and Latin, rejected three controls as noise and translated about 85% of the clauses. |
 
-Limits of these checks:
+The model uses 19th- and 20th-century Polish. This letter includes long passages in Latin.
+The search found a key that scores higher (-3.07) despite wrong values.
 
-- The Polish model comes from 19th-century and 20th-century text, and the letter has long Latin stretches. So a wrong key can outscore the true one: the solver's key scores -3.07.
-- I changed the model once after a first look, because runs of one letter were winning. The margin over the controls was 1.11 before that change and 1.19 after.
-- I ran no held-out half. A short solve on half the text fell into a degenerate key, which says nothing about the split.
+I changed the model once because it favoured long runs of one letter. The margin over the controls rose from 1.11 to 1.19.
+A short search on half the letter collapsed to a poor key. There is no held-out result.
+
+[Back to top](#agad-1401-polish-exiles-and-the-abdication-of-stanisław-leszczyński)
 
 ## The date
 
-The date line reads "D. 4. Feb:", and the year's third digit looks like 2. The contents fix 1736: the preliminaries of Vienna, and a courier sent on 11 January. That year is my inference.
+The dateline reads "D. 4. Feb:". The third digit of the year looks like a 2.
+The Vienna preliminaries and the courier's departure on 11 January point to **1736**. I supply that year in brackets.
 
 ## The addressee
 
-The catalogue card says that the letter is perhaps to Branicka. The text addresses a man, and it asks what the Turkish power plans. So the card looks wrong to me. The signature is a flourish that I cannot read.
+The catalogue suggests Branicka. The writer addresses a man and asks about Turkish plans.
+The recipient remains unidentified. A flourish takes the place of a legible signature.
 
 ## Earlier work
 
-As far as I checked, nobody has read this letter. That is not proof that nobody has.
+On 7 November 2026 I checked the [CypherSolver](https://github.com/dbourdeau/cyphersolver) catalogue, target folders and issues.
+Entry 1579 left this letter open. Its other three letters, 1398, 1399 and 1400, use the French cipher.
 
-**Checked:**
+I found no earlier decipherment or clear copy in the following sources.
 
-- The ledger's catalogue, target folders and issues, live on 7 November 2026.
-- The card and scans of this letter, and the cards of 1397, 1402 and 1403. No clear copy or decipherment of this text turned up.
-- A text comparison with letters 446, 1398, 1399 and 1400. They share only stray phrases.
-- A keyword scan of Konopczyński 1909, and one web search on the names.
+- The unit's card and scans, and the cards for 1397, 1402 and 1403.
+- Letters [446](../reading_446.md), [1398, 1399 and 1400](../letters/README.md), which share only stray phrases with 1401.
+- A keyword search of Konopczyński (1909) and one web search for the names.
 
-**Not checked:**
-
-- The rest of the Branicka fonds, unit by unit.
-- Other archives that hold the exiles' papers of 1736.
-- Printed editions of the 1733-1736 correspondence.
+The search excluded a unit-by-unit survey of the Branicka fonds, other archives with the exiles' papers of 1736 and printed correspondence from 1733 to 1736.
 
 ## Status
 
-The reading marks the cipher in bold. The cipher parts hold 530 words, and 518 read, 97.7%. The 12 holes are nine open code groups, two uses of [?Monti], and "cza[s]", which the writer wrote with 12 for 21.
+The [reading](reading.md) marks cipher passages in bold. **518 of 530 cipher words read (97.7%).**
+The remaining 12 comprise nine unread groups, two instances of [?Monti] and `cza[s]`, where the writer used 12 for 21.
+The clear passages are a working transcription.
 
-The clear parts are a working reading, not an edition. The cipher ledger marks this letter complete (97.7%) and credits the key to me: https://github.com/dbourdeau/cyphersolver/tree/main/targets/exiles1736
+[CypherSolver](https://github.com/dbourdeau/cyphersolver/tree/main/targets/exiles1736) lists the letter as complete at 97.7% and credits me with the key.
 
 ## Files
 
-- `reading.md`: the letter in Polish and Latin
-- `translation.md`: the letter in English
-- `transcription.txt`: the numbers and the clear parts, line by line
-- `decryption.txt`: the decryption, line by line
-- `key.tsv`: the letter key
+[Polish and Latin](reading.md) · [English translation](translation.md) · [Transcription](transcription.txt) · [Line-by-line decryption](decryption.txt) · [Letter key](key.tsv)
 
-© 2026 Prabal Gupta. First published here, 7 November 2026. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. First published here on 7 November 2026. Reuse with attribution under CC BY 4.0.
+
+[All collections](../README.md) · [Back to top](#agad-1401-polish-exiles-and-the-abdication-of-stanisław-leszczyński)

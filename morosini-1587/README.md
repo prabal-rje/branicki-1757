@@ -1,115 +1,160 @@
-# Morosini, 1587 to 1589: cipher despatches of the Vatican's France series
+<a name="morosini-1587-to-1589-cipher-despatches-of-the-vaticans-france-series"></a>
 
-**Read in part, with my own algorithm, from the ciphertext alone, without the key.**
+# Morosini's cipher dispatches from France, 1587 to 1589
 
-**The key is known from print.** A. Meister printed it in 1906, and George Lasry rebuilt it in part on DECODE in 2020. I used the key only for the check, after my read was fixed. No part of the key went into the read.
+What conditions would France put on publishing the decrees of the Council of Trent?
+Three Vatican dispatches return to that question. The [Italian passages and English translations](reading.md) give the wording.
 
-**The check, in short.** My cut of the digits matches some single-letter codes of the published key. On those, 95.1% of my letters are right (80,553 of 84,667). But my cut matches only 74.4% of all codes (91,903 of 123,582). In all, my read recovers 72.7% of the single-letter codes of the published key's decode (80,553 of 110,821).
+[Letters](#what-the-letters-say) · [Correction and scores](#comparison-with-the-published-key) · [Errors](#why-letters-go-missing) · [Method](#how-i-read-the-cipher) · [Tests](#shorter-passages-and-artificial-letters) · [Second search](#a-second-search) · [Limits](#limits-of-the-comparison) · [Files](#files) · [Terms](#terms) · [Credits](#archival-credits)
 
-The same method recovers more on artificial test letters ("twins"). Over the window sizes, the mean recovery on the real text is 49.7% to 72.7%. On twins of the same sizes, it is 81.1% to 96.6%.
+I recovered part of the plaintext from 232,130 digits in 35 DECODE records.
+I used A. Meister's printed key and George Lasry's partial reconstruction only to check the result.
 
-**Correction, 12 November 2026.** A later check found a fault in this read. My rule cuts the digits under the best of 20 first starts. This read cut them under the second-best start. The cause is not known.
+<a name="what-the-read-says"></a>
 
-- The read under the rule gets 95.2% of the matched single-letter codes right (80,251 of 84,284). Its cut matches 74.0% of all codes (91,481 of 123,582). It recovers 72.4% of the single-letter codes (80,251 of 110,821).
-- The two reads show a different value on 25 of their 135 shared code types.
-- The 12 test windows of 10,000 tokens or fewer follow the rule. The 6 larger windows are not checked yet.
-- Every number and file below is still that of the first read. I will rebuild them from the read under the rule.
+## What the letters say
 
-- **Where:** Archivio Apostolico Vaticano, Segreteria di Stato, Francia 22 (records R18 to R58) and Francia 18/3 (record R17).
-- **DECODE:** records R17, R18 to R22, R27 to R49, R51, R52 and R55 to R58, 35 records in all. DECODE is the database of historical ciphers of the DECRYPT project. DECODE's volunteers made the transcriptions.
-- **Use:** research only. I copy no image and no transcription of these records. Each line of `decryption.txt` gives the DECODE record, page and line, so that a reader with access to DECODE can follow it. When you use this material, cite DECODE and the record numbers.
-- **The key:** A. Meister, *Die Geheimschrift im Dienste der päpstlichen Kurie* (Paderborn, 1906), pp. 393 to 394, no. 40. George Lasry's partial reconstruction is attached to DECODE record R18 (October 2020).
-
-## What the read says
-
-These are my readings of the decoded text, made without the key. `reading.md` gives each stretch with its record, page and line, and an English translation. The check compared letters, not these items one by one.
-
-- **The Council of Trent.** Several despatches treat its publication in France (R18, R22, R33): "without any limitation" (R18), "without any condition" (R22).
-- **The Church in France.** "The liberty of the church", perhaps the Gallican church (the Church of France). The nuncio, "monsignor of Rimini", the legate and the Holy See (R18, R19, R22).
-- **The parties.** Guise, the King, Navarre, Épernon and Montmorency, and perhaps the League.
-- **Places.** Paris, the Sorbonne, Chartres, Rome, Lyon, Orléans, Angers and Savoy.
-- **Towns and soldiers (R52, R58).** The castellan of Angers and Monsieur de Brissac. A "martiale", perhaps a marshal, who is "to come back" with "possible speed". A castle, a bridge on a river, and soldiers who are paid.
-- **A closing (R57).** "Most humble and most obedient servant", in June.
-
-## The check, in short
-
-Precision is the share right of the matched single-letter codes that my read shows. Recovery is the share right of all single-letter codes of the published key's decode.
-
-`check.md` gives every number with its count.
-
-| Measure | Value |
+| Subject | Passages |
 | --- | --- |
-| Codes of the published key that my cut matches (same place and length) | 74.4% (91,903 of 123,582) |
-| Precision: letters right, of the matched single-letter codes | 95.1% (80,553 of 84,667) |
-| Letters right, of all my letter codes that match any code | 91.4% (80,553 of 88,127) |
-| Recovery: single-letter codes of the published decode that my read recovers | 72.7% (80,553 of 110,821) |
-| Recovery at each window size (mean of the three windows; all 35 records as one window) | 49.7% to 72.7% |
-| Recovery on twins of the same sizes | 81.1% to 96.6% |
-| Letters equal, line by line, by edit distance (this needs no cut) | 83.2% (98,964 of 118,881) |
-| The same measure against a wrong line | 31.0% (36,533 of 117,814) |
-| Code types right, of the 34 with 3 or more graded letter tokens | 31 of 34 |
-| Windows that ended on a wrong key | 3 of 18 |
+| The Council of Trent | "Without any limitation" in [R18](reading.md#r18-page-1), "without any condition" in [R22](reading.md#r22-page-1). [R33](reading.md#r33-page-1) mentions the lords of Guise in the same discussion. |
+| The Church in France | "The liberty of the church" may refer to the Gallican church. R18, R19 and R22 mention the nuncio, "monsignor of Rimini", the legate and the Holy See. |
+| People and places | [Guise, the King, Navarre, Épernon, Montmorency and possibly the League](reading.md#names-places-and-dates). The dispatches name Paris, the Sorbonne, Chartres, Rome, Lyon, Orléans, Angers and Savoy. |
+| Towns and soldiers | [R52](reading.md#r52-page-1) names the castellan of Angers and Monsieur de Brissac. A *martiale*, perhaps a marshal, has to come back with "possible speed". The passages also mention a castle, a [bridge on a river and soldiers receiving pay](reading.md#r58-page-1). |
+| A June closing | "Most humble and most obedient servant" in [R57](reading.md#r57-page-2-a-closing). |
 
-## What the read gets wrong
+<a name="the-check-in-short"></a>
 
-- **The cut.** The published key has three-digit letter codes with no dot. My form allows three digits only with a dotted middle digit. So all 10,520 of these tokens are cut wrong, 8.5% of all tokens (10,520 of 123,582). This is the largest error.
-- **A frequent letter.** The single digit 2 stands for a. My key reads it as i (3,398 graded tokens). Many decoded words end in "ai" where the sense needs "a".
-- **A letter read as a null.** The single digit 1 stands for r. My key reads it as a null (679 graded tokens).
-- **Nulls read as letters.** The published key makes 8, alone or with any next digit, a null. My key gives these codes letters. All 949 true nulls with a matched code show a letter.
-- **Syllables and words.** Some two-digit codes stand for syllables, such as et (and), con (with) and qu: 4,608 tokens. Others stand for short words, such as che (that), per (for) and non (not): 3,346 tokens. A key with one letter for each code cannot read them.
-- **Three windows on a wrong key.** I also read 18 smaller windows, each by itself. Three of them ended on a wrong key: 1,000 tokens in R17, 10,000 tokens in R35 to R38, and 50,000 tokens in R30 to R44. Their starts agreed, so nothing in the read flagged them.
+## Comparison with the published key
 
-`check.md` gives the counts and the causes.
+**Correction of 12 November 2026.** The files here use the second-best of 20 initial random starts to split the digits into cipher elements.
+The rule specified the best start. The cause of the discrepancy is unknown.
+
+| Measure | First reading, in these files | Reading under the stated rule |
+| --- | ---: | ---: |
+| Same boundaries as the reference | 74.4% (91,903 of 123,582) | 74.0% (91,481 of 123,582) |
+| Precision on matched single-letter codes | 95.1% (80,553 of 84,667) | 95.2% (80,251 of 84,284) |
+| Recovery of all single-letter codes | 72.7% (80,553 of 110,821) | 72.4% (80,251 of 110,821) |
+| Correct code types with at least three matched letters | 31 of 34 | 31 of 34 |
+
+The two readings differ on 25 of 135 shared code types.
+The 12 shorter tests (up to 10,000 tokens) followed the rule. The six longer tests remain unchecked for this discrepancy.
+
+**Why the percentages differ.** Both scores count the same 80,553 correct letters in the first reading.
+Precision counts only the 84,667 single-letter codes whose boundaries match. Recovery includes all 110,821 reference letters, even those the solver split incorrectly.
+
+Of the 88,127 proposed letter codes that match *any* reference code, 91.4% give the right letter.
+A separate [line-by-line comparison](check.md#letter-agreement-by-line) found 83.2% agreement (98,964 of 118,881 aligned pairs).
+Shifting the reference by seven lines gave 31.0% (36,533 of 117,814).
+
+[Back to top](#morosinis-cipher-dispatches-from-france-1587-to-1589)
+
+<a name="what-the-read-gets-wrong"></a>
+
+## Why letters go missing
+
+- **Boundaries.** The printed key uses `212` for *a*. The solver accepts three digits only when the middle one has a dot.
+  It splits `212` into `21` and `2`, giving *ai*. This rule misses all 10,520 undotted three-digit letters, 8.5% of 123,582 tokens.
+- **Letter values.** The solver reads `2` as *i* instead of *a* (3,398 graded tokens).
+  It drops `1`, which stands for *r* (679 tokens).
+- **Nulls.** The printed key drops `8`, alone or with the next digit.
+  The solver prints letters for all 949 reference nulls with matching boundaries.
+- **More than one letter.** The solver assigns at most one letter per code.
+  Some two-digit codes stand for syllables such as *et* (and), *con* (with) and *qu* (4,608 occurrences).
+  Others represent *che* (that), *per* (for), *non* (not) and other short words (3,346 occurrences).
+
+<a name="how-it-was-read"></a>
+
+## How I read the cipher
+
+I combined the 35 DECODE transcriptions, retaining the dots.
+The search used the ciphertext alone, without a key, a known plaintext passage or another cipher.
+
+1. **Identify possible codes.** Allow one or two digits, or three with a dot on the middle digit.
+   A dot changes the code type. Three-digit codes represent words and receive no letter.
+2. **Score the Italian.** Estimate each letter's probability from the preceding four.
+   The order-5 model uses 11.2 million letters from 15th-century Milanese dispatches and ten historical Italian prose texts.
+3. **Search for a key.** Of 100 random starts, 13 reached the best score.
+   Another 16 came within 0.13 nats of it.
+4. **Display a value** for codes seen at least three times when at least 90% of those 29 starts agree.
+   This covers 99.0% of tokens (133,724 of 135,052). Rare codes and word codes account for the gaps.
+
+The key treats 9,870 tokens (7.3%) as nulls. They include `1`, `19`, `56`, `65`, `76` and several dotted codes.
+
+## Shorter passages and artificial letters
+
+I repeated the search on [18 passages](check.md#shorter-passages) of 1,000 to 50,000 tokens.
+Three produced the wrong key despite agreement among random starts.
+
+| Tokens | Records |
+| ---: | --- |
+| 1,000 | R17 |
+| 10,000 | R35 to R38 |
+| 50,000 | R30 to R44 |
+
+Before comparing the reading with Meister's key, I made [artificial letters](check.md#artificial-test-letters) of the same sizes.
+They followed the solver's assumptions, so they could not expose the missing three-digit codes.
+None produced a wrong key.
+
+Mean recovery by size ranged from 49.7% to 72.7% on the real text, including the full collection.
+The artificial letters gave 81.1% to 96.6% recovery. At full length they gave 99.6% to 99.9% precision and 95.4% to 95.8% recovery.
+The artificial recovery measure also counts nulls and word codes in its denominator.
 
 ## A second search
 
-After the check, I planned a second search for the code forms that my form missed. These were two-digit codes missing from my form, three-digit codes without a dot, and codes for words.
+After the comparison, I tested a search for missing two-digit codes, undotted three-digit codes and word codes.
+I hid examples in artificial letters. The search found a frequent pair that meant nothing, classified it as a word and missed the rarer forms.
+I stopped there. This second search has no results for the historical letters.
 
-- Before it could run on the real text, it had to pass a test on twins with such forms hidden in them.
-- It failed that test. It found a frequent hidden null pair, but it named it a word code. It missed the rarer hidden forms.
-- So it did not run on the real text. The read on this page is the first read.
+[Back to top](#morosinis-cipher-dispatches-from-france-1587-to-1589)
 
-## How it was read
+<a name="caveats"></a>
 
-From the ciphertext alone, with no key, no crib and no other cipher.
+## Limits of the comparison
 
-- **The input:** DECODE's transcriptions, as digits, with the dot marks. All 35 records form one text of 232,130 digits.
-- **The form:** codes of one or two digits, or of three digits with a dotted middle digit. A code with a dotted digit is a code type of its own. A three-digit code is a word code and gets no letter.
-- **The letter model:** Italian letter counts. Each letter is scored on the four letters before it (order 5). The counts come from 11.2 million letters: Milanese dispatches of the 15th century and ten historical Italian prose texts.
-- **The fit:** a search for a key that makes the decoded text likely as Italian, from 100 starts. 13 starts reach the best score, and 16 more come within 0.13 nats of it.
-- **The display:** a code shows its value when 90% of those 29 starts agree, and it has 3 or more tokens. This shows a value on 99.0% of the tokens (133,724 of 135,052). The gaps are the word codes and rare codes.
-- **Nulls:** my key makes 7.3% of the tokens nulls (9,870 of 135,052). These are the single 1 and the codes 19, 56, 65 and 76, with some dotted codes.
-
-## Caveats
-
-- **The truth is a decode.** It is the published key applied to DECODE's transcription. By an earlier estimate, it has letter slips of about 1 to 3%. So a perfect read would score a little below 100%.
-- **The truth's cut.** Where the digits allow two cuts, the truth holds one. The match of my cut depends on it.
-- **41 tokens** of the truth have no place that my read can match. They count against my read.
-- **Artificial test letters.** I made twins of the same sizes and form before I saw the check, and read them by the same method. At the size of all 35 records, 99.6% to 99.9% of their shown letters are right, and their recovery is 95.4% to 95.8%. They used my own form, so they could not show the error of the cut. No twin ended on a wrong key. The real numbers are lower.
-- **One count known early.** Before the read, I knew one number of the published decode: its count of code tokens, 123,582. The method did not use it, and I tuned nothing to it.
-- **Double letters** are often single in the decode ("dela", "tuto"). This can be the scribe's spelling. I do not count it as an error.
-- **The years** do not read. I did not test which codes stand for numbers.
-- **The language.** Most records are in Italian. By earlier readings of these records, R35 is a Spanish memorandum. My read used an Italian letter model for all of them. R35 has the lowest precision of the 35 records.
-
-## Words used here
-
-- **Crib:** a piece of the plain text that the solver knows in advance.
-- **Start:** one run of the search, from its own random key.
-- **Nuncio:** the Pope's ambassador.
-- **Twin:** an artificial test letter, made with a known key and read by the same method.
-- **Nat:** a unit of log likelihood. A larger value is a better fit.
-
-- **Code:** a group of one to three digits that stands for a letter, a syllable, a word or nothing.
-- **Cut:** the division of the digit stream into codes.
-- **Null:** a code that stands for nothing.
-- **Nomenclator:** the part of a key with codes for whole words and names.
-- **Token:** one code at one place in the text.
-- **Window:** a run of the text that the algorithm reads by itself.
+- **Reference text.** Applying the printed key to DECODE's transcriptions gives an estimated 1% to 3% letter error rate.
+  The reference selects one set of boundaries where several are possible. It includes 41 tokens that cannot match.
+- **Prior information.** Before the search I knew the reference contained 123,582 tokens. I did not use this count to fit or tune the model.
+- **Spelling and dates.** Single consonants in *dela* and *tuto* may reflect the scribe's spelling. I did not count them as errors.
+  The years remain unread. I did not test which codes represent numbers.
+- **Language.** I used Italian throughout. Earlier readings identify R35 as a Spanish memorandum. It has the lowest precision of the 35 records.
+- **Interpretation.** The comparison scores letters. It does not verify each name or English translation.
 
 ## Files
 
-- `reading.md`: the stretches that read, with English translations
-- `check.md`: the comparison with the published key
-- `decryption.txt`: the full decode, line by line, with gap marks
-- `key.tsv`: my key, one row for each code
-- `key_check.tsv`: each code's value beside the published key, where the check graded it
+| File | Contents |
+| --- | --- |
+| [Selected readings](reading.md) | Italian quotations with record, page, line and English translation |
+| [Decryption](decryption.txt) | All 3,572 lines, including gaps |
+| [Recovered key](key.tsv) | One row per code type |
+| [Key comparison](key_check.tsv) | Values and counts beside the published reading |
+| [Checks](check.md) | Counts, shorter passages, controls and the corrected result |
+| [R31 transcription guide](TRANSCRIPTION.md) | My separate transcription of six pages, distinct from the DECODE transcriptions used above |
+
+<a name="words-used-here"></a>
+
+## Terms
+
+| Term | Meaning |
+| --- | --- |
+| Code or cipher element | One to three digits representing a letter, syllable, word or nothing |
+| Boundaries or cut | Where one code ends and the next begins |
+| Token | One occurrence of a code |
+| Null | A code with no plaintext value |
+| Nomenclator | The part of a key for words and names |
+| Crib | A known piece of plaintext |
+| Random start | One search from a randomly chosen key |
+| Window | A passage read independently |
+| Twin | An artificial test letter with a known key |
+| Nat | A unit of log likelihood. A higher score indicates a better fit. |
+| Nuncio | The Pope's ambassador |
+
+## Archival credits
+
+Archivio Apostolico Vaticano, Segreteria di Stato, **Francia 18/3** ([R17](https://de-crypt.org/decrypt-web/RecordsView/17)) and **Francia 22** (R18 to R22, R27 to R49, R51, R52 and R55 to R58).
+Volunteers transcribed the records for **[DECODE](https://de-crypt.org/)** (DECRYPT). Cite DECODE and the record numbers.
+The images and volunteer transcriptions are for research only and do not appear here.
+
+A. Meister, *Die Geheimschrift im Dienste der päpstlichen Kurie* (Paderborn, 1906), pp. 393 to 394, no. 40.
+George Lasry's partial reconstruction accompanies [R18](https://de-crypt.org/decrypt-web/RecordsView/18) (October 2020).
+
+[All collections](../README.md) · [Back to top](#morosinis-cipher-dispatches-from-france-1587-to-1589)

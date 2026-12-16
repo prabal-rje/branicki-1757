@@ -1,179 +1,289 @@
-# DECODE record 5463, second read: what supports the read, and what does not
+<a name="decode-record-5463-second-read-what-supports-the-read-and-what-does-not"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE record 5463. One page. Italian, in cipher.
+# R5463. A second reading from a separate transcription
 
-**This is a partial read from the ciphertext alone, not checked against a key. Twins of this size read .87 of the shown letters right (twin).** No key sheet and no clear text checks it. Nobody has checked a decoded word against the ink.
+The two readings agree at 94.9% of the 976 aligned positions where both display a letter.
+Both recover passages about practice and experience in writing in cipher.
 
-Words on this page:
+[Results](#results) · [Signs](#signs-and-transcription) · [Key](#recovering-the-key) · [Display rule](#the-key-and-displayed-letters) · [Simulations](#simulated-letters) · [Controls](#controls) · [Two transcriptions](#comparing-the-transcriptions) · [Blind readings](#blind-readings) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
 
-- A **sign token** is one written sign of the cipher text, as our transcription gives it. A **label** (for example `G023`) names one sign shape.
-- A **shown letter** is a letter that the decode shows under the display rule of section 4. A shown letter is not a letter read.
-- A **twin** is an artificial letter: real Italian, enciphered with a key of the same shape, then read by a simulated sign reader. On a twin we know the true letters, so we can count how many shown letters are right.
-- Each number says "(real)" when it comes from the record, and "(twin)" when it comes from twins.
+[Italian and English](reading.md) · [First reading](../reading.md) · [First set of tests](../check.md) · [Plaintext rows](decryption.txt)
 
-This is our second read of record 5463. The earlier read, in `../check.md`, used another transcription. Section 7 puts the two side by side.
+<a name="1-in-short"></a>
 
-## 1. In short
+## Results
 
-| Measure | Value |
+The second reading uses my transcription of one page of Italian ciphertext.
+Coverage measures how often a letter appears. Only the simulations have a known plaintext for measuring accuracy.
+
+| Measure | Result |
 | --- | --- |
-| Sign tokens decoded | 1,137 (real), in 37 rows on one page; 37 labels |
-| Sign tokens that show a letter | .976, 1,110 of 1,137 (real) |
-| Fresh starts that end on the best hill | 94 of 100 (real) |
-| Twins of this size: shown letters right | .843 to .900, mean .87 (twin, five twins at our declared reader noise) |
-| The same steps on a pair-keeping shuffle of this record | 25 of 100 starts on the best hill; .581 of tokens show a letter (real tokens, shuffled; section 6) |
-| The key letter equals the shown letter | .972 of the shown letters (real) |
-| The cross-check on the other transcription | the two reads agree on .920 of 984 places where both show a letter (real) |
-| The earlier read's decode | the two decodes agree on .949 of 976 places where both show a letter (real; section 7) |
-| Two blind readers | reads as sentences by the declared rule; shares about 87% and about 72% of the shown letters (real; section 8) |
+| Signs and labels | 1,137 signs in 37 rows, 37 labels |
+| Displayed letters | 1,110 of 1,137 signs (97.6%) |
+| Starts in the leading group | 94 of 100 |
+| Displayed letters matching the key | 1,079 of 1,110 (97.2%) |
+| Shuffled signs with original pair counts | 25 of 100 starts in the leading group, 58.1% coverage |
+| Agreement with the new method on the first transcription | 92.0% of 984 positions |
+| Agreement with the first reading | 94.9% of 976 positions |
+| Blind estimates of letters that made sense | About 87% and 72% of displayed letters. Both readers found sentences. |
+| Accuracy on five simulated letters of this size | 84.3% to 90.0% of displayed letters, mean 87% |
 
-**The shown share proves nothing by itself.** The shuffle of this record still shows a letter on .581 of its tokens (real tokens, shuffled).
+<a name="2-the-signs-our-transcription"></a>
 
-- **The starts carry the read:** 94 of 100 starts end on the best hill, against 25 of 100 for the shuffle (real).
-- The twins, the stretches that read and the blind readers support it.
-- The text check agrees but does not confirm (section 6).
+## Signs and transcription
 
-## 2. The signs: our transcription
+A sign is one occurrence of a written symbol. A label such as `G023` names its shape.
+I used the same labels across all nine records in the box. Errors can split a shape across labels or group different shapes together.
 
-- The signs are my own transcription of the DECODE images, in `../../transcription/`.
-- A label is a name for a sign shape. It is not a letter. No image and no crop of an image is in this repository.
-- One machine reader read each page. A second model checked some places only. Most of the page has no second reading.
-- The labels are joined across the nine records of the box, so one label names the same shape on every page.
-- **A hidden test of the transcription.** The two halves of this page went to the readers again as separate pages, with new names. The two halves share 26 labels. The joining gave 16 of them the same sign (.62, real). So our labels have errors: some signs are split or joined wrongly.
-- **Marks.** A token with two options (for example `G009|G023`) is read as its first option. A token that ends in `?` is doubtful; we read it as its sign. Joined ink (`[...~...]`), an unclassed sign (`[?]`), a gap (`[gap]`) and clear text (`[cleartext]`) break the text. This page has 3 breaks, all joined ink (real).
+I made [this transcription](../../transcription/R5463_p_signs.txt) from the DECODE image.
+One machine reader covered the page. A second model checked selected positions only.
 
-## 3. How we found the key
+For a blind test I presented the two halves again as separate pages under new names.
+They shared 26 labels. The matching procedure assigned the same sign to 16 of them (62%).
 
-- **The letter model:** an order-4 letter model of the printed dispatches of the Milanese ambassadors of the 1460s and 1470s (Mandrot; Gingins-La Sarra), five volumes, 1.32 million letters.
-- **The starts:** 100 fresh starts, each annealed for 600,000 moves on the letter model: 10 keys from the sign counts and 90 random keys.
-- **No key from outside.** No start used an older key, the earlier read's key, the ledger's key or a key sheet.
-- **The hills.** A start is on the best hill when its key gives the same letter as the best key on at least .9 of the tokens. 94 of the 100 starts end on the best hill (real). The starts form 5 hills; the others hold 3, 1, 1 and 1 starts (real).
-- **Firm labels.** A label is firm when at least 18 of the 20 best keys give it the best key's letter. All 37 labels are firm (real).
-- **Two options.** On two twins, the first option and a mixture of both options gave the same error within .005, so the read uses the first option. The starts use the first option in both cases. The read stage ran after this choice.
+Where two labels are possible (`G009|G023`), I used the first.
+A final `?` marks a doubtful sign that I retained.
+Joined ink (`[...~...]`), an unclassified sign (`[?]`), a gap (`[gap]`) and clear text (`[cleartext]`) interrupt the sequence.
+All three breaks on this page are joined ink.
 
-## 4. The decode, the display rule and the key
+<a name="3-how-we-found-the-key"></a>
 
-- **The fitted table.** From the key of the best hill, an EM fit gives a table of P(sign | letter), with nulls and missed letters. The fitted null rate is .005 (real), and the miss rate is .03 (a fixed setting). `channel.tsv` gives the table, one row for each label and each letter (or the null):
-  - `weight`: the fitted P(sign | letter). For each letter, the full table's weights sum to 1 over all labels of the box, before the filter and the rounding. A label's weights do not sum to 1.
-  - `share_of_label`: the decode's mean probability of that letter over the label's tokens. For each label, these shares sum to 1.
-  - A row is kept when either value is .01 or more. The table is our own fit output; it holds no DECODE material.
-- **The decode** takes the most probable letter at each sign token, under the table and the order-4 letter model. So one label can take other letters in context.
-- **The key and the decode.** `key.tsv` gives each label with its key letter, its token count, the letter that the fitted table gives it most (`table_letter`), its shown tokens (`shown`) and the share of those that take the key letter (`shown_as_key`). The key letter equals the shown letter on 1,079 of the 1,110 shown letters: **.972 (real)**. So `key.tsv` alone does not give `decryption.txt`.
-- **The display rule.** A token shows its letter only when all three tests pass:
-  - its label is firm;
-  - the decodes from the distinct keys of the best hill agree on it (here the hill has one key, so this test removes nothing);
-  - the decode's probability for that letter is at least .7.
-- The table's form and the value .7 were chosen before any real result, on twins.
-- The decode takes 1 token as a null (real). It shows as `·`, like every token with no shown letter.
-- **An exact rebuild** of `decryption.txt` needs the letter model and our code. We do not publish them here. We reran our own read stage from the saved starts, and it gave the same decode on every token.
+## Recovering the key
 
-## 5. Twins of this size
+The order-4 letter model uses 1.32 million letters from five printed volumes of Milanese diplomatic dispatches of the 1460s and 1470s (Mandrot and Gingins-La Sarra).
+Each of 100 starts ran for 600,000 simulated annealing moves.
+Ten starting keys came from sign counts. The other 90 were random.
+None used an earlier solution, a key from CypherSolver or a manuscript key sheet.
 
-Each twin is real Italian, enciphered and then read by a simulated sign reader.
+A key belongs to the leading group if it agrees with the top key at 90% or more of sign positions.
+A label is *firm* if at least 18 of the 20 best keys give it the top key's letter.
 
-- **The text:** a printed Milanese dispatch, from a volume that the letter model of the twins leaves out (the twins' letter model uses the other four volumes).
-- **The key:** its shape (the number of signs for each letter, signs for words, doubled letters and nulls) comes from one key sheet of the same box, cartella 1597 no. 14. That choice dates from 7 November 2026, before we adopted the rule of reading from the ciphertext alone. We read no key sheet for this read.
-- **The reader:** it clusters the signs of each page and joins them across pages, with errors. Three reader settings each give about the same disagreement as the hidden test of section 2. We declared five twins at one setting, and one twin at each of the two others.
-- **The size:** the real page's token count and row lengths.
-- **Right:** a shown letter counts as right only when the true sign is that single letter. A word sign, a null or a damaged sign counts as wrong.
+The leading group attracted 94 of the 100 starts. Four other groups had 3, 1, 1 and 1.
+All 37 labels met the test for a firm value.
 
-| Twin | Reader setting | Starts on the best hill (twin) | Share shown (twin) | Shown letters right (twin) |
+On two simulations I compared using the first label with mixing both alternatives.
+The starts used the first label in both cases. The error rates differed by at most 0.005.
+I selected the first label before decoding.
+
+[Back to top](#r5463-a-second-reading-from-a-separate-transcription)
+
+<a name="4-the-decode-the-display-rule-and-the-key"></a>
+
+## The key and displayed letters
+
+I fitted the probability table from the one key in the leading group using expectation maximisation (EM).
+The model allows nulls and missed letters. It estimated a null rate of 0.005. I fixed the miss rate at 0.03.
+
+Each row of [channel.tsv](channel.tsv) pairs a sign label with a letter or null.
+
+| Column | Meaning |
+| --- | --- |
+| `weight` | Probability of the sign given the letter. For each letter, the full set of weights across all labels in the box sums to 1. |
+| `share_of_label` | Mean probability of the letter across occurrences of this sign. For each label, the full set of shares sums to 1. |
+
+These sums apply before rounding and filtering. I kept a row if either value reached 0.01.
+The table contains fitted probabilities only.
+
+At each sign the order-4 model and fitted table select the most probable letter in context.
+The [key table](key.tsv) gives the key letter and occurrence count for each label.
+
+| Column | Meaning |
+| --- | --- |
+| `table_letter` | Letter most favoured by the fitted table |
+| `shown` | Number of occurrences with a displayed letter |
+| `shown_as_key` | Fraction of displayed letters that match the key letter |
+
+The key alone gives 1,079 of the 1,110 displayed letters (97.2%).
+The other 31 depend on context.
+
+A displayed letter must meet three conditions.
+
+1. Its label is firm.
+2. The readings from all distinct keys in the leading group agree. This group had only one key.
+3. The probability of the letter is at least 0.7.
+
+I chose the table structure and threshold on simulated letters before seeing any manuscript result.
+A middle dot (`·`) marks a withheld letter or the one null.
+
+An exact reconstruction of [decryption.txt](decryption.txt) requires the language model and decoding code, which are separate from this collection.
+Repeating the decoding from the saved starts reproduced the result at every position.
+
+<a name="5-twins-of-this-size"></a>
+
+## Simulated letters
+
+In each simulation, I enciphered a printed Milanese dispatch from one volume and trained the test model on the other four.
+The structure came from key sheet no. 14 in cartella 1597.
+It specified the numbers of signs per letter, signs for words and doubled letters, and nulls.
+
+I chose that structure on 7 November 2026, before deciding to work from ciphertext alone.
+I consulted no key sheet for this reading.
+
+A simulated reader grouped signs on each page and matched the groups across pages, introducing errors.
+Three settings produced roughly the disagreement seen in the hidden transcription test.
+I specified five trials at one setting and one at each of the other two.
+
+A displayed letter counted as correct only if the original sign represented that single letter. Words, nulls and damaged signs counted as errors.
+
+Each test matched the page's sign count and row lengths.
+The table gives fractions. For example, 0.866 means 86.6% of the displayed letters were correct.
+
+| Test | Reader setting | Starts in leading group | Coverage | Accuracy of displayed letters |
 | --- | --- | ---: | ---: | ---: |
-| 1 | declared | 99 of 100 | .807 | .866 |
-| 2 | declared | 95 of 100 | .808 | .900 |
-| 3 | declared | 78 of 100 | .789 | .884 |
-| 4 | declared | 70 of 100 | .734 | .843 |
-| 5 | declared | 20 of 100 | .828 | .866 |
-| 6 | cleaner | 99 of 100 | .872 | .903 |
-| 7 | noisier | 31 of 100 | .632 | .847 |
-| Record 5463 | unknown | 94 of 100 (real) | .976 (real) | not measured |
+| 1 | primary | 99 of 100 | 0.807 | 0.866 |
+| 2 | primary | 95 of 100 | 0.808 | 0.900 |
+| 3 | primary | 78 of 100 | 0.789 | 0.884 |
+| 4 | primary | 70 of 100 | 0.734 | 0.843 |
+| 5 | primary | 20 of 100 | 0.828 | 0.866 |
+| 6 | cleaner | 99 of 100 | 0.872 | 0.903 |
+| 7 | noisier | 31 of 100 | 0.632 | 0.847 |
+| R5463 | unknown | 94 of 100 | 0.976 | not measured |
 
-- The label ".87" is the mean of the five declared twins.
-- **Two more twins failed.** They have the size of the ledger maintainer's transcription (1,372 tokens) and a noisier simulated reader. Each had 1 of 100 starts on its best hill (twin). They showed .582 and .254 of their tokens, and .845 and .879 of those letters were right (twin).
-- The real record shows a larger share than any twin of the table (.976 real, against .632 to .872 twin). We do not know why. One possible cause: the real transcription has fewer and cleaner labels than the twins' simulated reader. A larger shown share does not mean more right letters.
-- The real record has 94 of 100 starts on its best hill. The twins of the table have 20 to 99 (twin).
-- **Limits of the twins.** Every twin has one writer. Its key shape comes from one key sheet of the same box. On tests of sameness, the halves of the real pages look more alike than the halves of the twins, so the twins may not copy our transcription well.
-- We do not know which reader setting fits the real transcription.
+The five primary tests averaged 87% accuracy. Across all seven, 20 to 99 starts reached the leading group, compared with 94 for R5463.
+The manuscript has higher coverage than any simulation (97.6% against 63.2% to 87.2%).
+One possible explanation is that the transcription has fewer, more consistent labels. The cause remains open.
 
-## 6. Controls
+**Two further tests failed to converge.** They matched Bourdeau's longer transcription (1,372 signs) and used a noisier reader.
+In each case only one of 100 starts reached the leading group.
+Coverage was 58.2% and 25.4%. Accuracy among displayed letters was 84.5% and 87.9%, respectively.
 
-- **The pair-keeping shuffle.** This control shuffles the tokens of the record. It keeps the pair counts of the joined text: all runs of the page joined into one stream. Run ends are .0026 of those pairs (real), so at most that share of pairs moves across a run end. The shuffle goes through the same steps. 25 of 100 starts end on its best hill, and .581 of its tokens show a letter (real tokens, shuffled).
-- **No held-out page.** The record has one page, so no page can be held out.
-- **The text check.** After the read, we looked for the longest stretch of the best-letter decode that occurs in the letter model's text. For this record it is 19 letters, `perintenderepiucose` (real). The seven twins of the table give 14 to 21 letters (twin). The two failed twins give 16 and 20 letters (twin). The shuffle gives 12 letters (real tokens, shuffled). So the check agrees with the read but does not confirm it.
-- **Names.** The decode shows "Zohane Antonio da Pavia" (row L33). "zohaneantonio" and "antoniodapauia" occur 0 times in the letter model's text (real). So the letter model did not copy this name.
+Every simulation assumes one writer and one key structure.
+The halves of manuscript pages look more alike in the comparison tests than halves of the simulations.
+No setting has an established match to the manuscript.
 
-## 7. The earlier read and the second read, side by side
+<a name="6-controls"></a>
 
-The two reads use two transcriptions of the same DECODE images. We never merge them.
+## Controls
 
-| | Earlier read (`../`) | Cross-check | Second read (this folder) |
+**Adjacent pairs.** I joined all uninterrupted runs on the page into one sequence, shuffled it and repeated the analysis.
+The shuffle preserved each adjacent pair count. At most 0.0026 of pairs could cross a boundary between runs.
+The leading group attracted 25 of 100 starts. The reading still displayed letters at 58.1% of signs.
+
+**Held-out page.** R5463 has only one page, so this test was unavailable.
+
+**Training text.** The longest passage shared with the training text was `perintenderepiucose` (19 letters).
+The seven simulations yielded 14 to 21 letters, the two failed searches 16 and 20, and the shuffle 12.
+A match of 19 letters does not establish that the reading is correct.
+
+**A name.** Row L33 gives "Zohane Antonio da Pavia".
+Neither `zohaneantonio` nor `antoniodapauia` occurs in the training text.
+
+[Back to top](#r5463-a-second-reading-from-a-separate-transcription)
+
+<a name="7-the-earlier-read-and-the-second-read-side-by-side"></a>
+
+## Comparing the transcriptions
+
+The [first reading](../check.md) and the cross-check both use Daniel Bourdeau's transcription.
+The cross-check runs the new method on that transcription.
+I kept the two transcriptions of the same DECODE image separate.
+
+| Measure | First reading | Cross-check | Second reading |
 | --- | --- | --- | --- |
-| Transcription | the ledger maintainer's | the ledger maintainer's | ours |
-| Method | 50 fresh starts and 50 starts from the best fresh key | the method of this page: 100 fresh starts | the method of this page: 100 fresh starts |
-| Sign tokens (real) | 1,372 | 1,372 | 1,137 |
-| Share shown (real) | .780 | .777 | .976 |
-| Starts on the best hill (real) | 16 of 50 fresh starts; a rival hill held 17 | 20 of 100 | 94 of 100 |
-| Twins: shown letters right (twin) | .86 to .90 in four of five; one wrong key | the two failed twins of section 5, at this size | .843 to .900, mean .87 |
+| Transcription | Bourdeau | Bourdeau | Mine |
+| Starts | 50 initial, 50 from the best initial key | 100 independent | 100 independent |
+| Signs | 1,372 | 1,372 | 1,137 |
+| Coverage | 78.0% | 77.7% | 97.6% |
+| Starts in the leading group | 16 of 50 initial, 17 in the competing group | 20 of 100 | 94 of 100 |
+| Simulated letter accuracy | 86% to 90% in four of five tests. One wrong key. | Two failed searches at this size | 84.3% to 90.0%, mean 87% |
 
-- **The cross-check** is a separate run of this page's method on the ledger maintainer's transcription. It is not the earlier read.
-- **Agreement.** We aligned the cross-check and the second read letter by letter (an edit-distance alignment of the two best-letter decodes, nulls left out). Where both show a letter, they agree on .920 of 984 places (real).
-- **Against the earlier read's decode.** We also aligned the second read with the earlier read's `../decryption.txt`. A global alignment pairs the two shown decodes letter by letter, and a `·` there matches any letter. Where both show a letter, they agree on .949 of 976 places (real).
-- **Two controls** use the same alignment (real). The second read with its letters shuffled gives .391. Four pairs of different pages of records 5463 to 5465 give .487 to .689. So this alignment gives about .4 to .7 for text that is not the same.
-- **By eye.** The earlier read's reading page shows "Antonio da Pa·ia", "che spero receuere", "solum per long·· exercitatione et perientia" and "honesto modo per intendere piu". The second read shows the same stretches, with small differences.
-- The second read has far more starts on its best hill (94 of 100 against 16 of 50 and 20 of 100, real).
+Two alignments measure agreement where both readings display letters.
 
-## 8. Two blind readers
+- **Cross-check.** I removed nulls and aligned the two most probable letter sequences by edit distance. They agree at 92.0% of 984 positions.
+- **First reading.** A global alignment with the [first plaintext](../decryption.txt) lets `·` match any letter. The readings agree at 94.9% of 976 positions.
 
-- **The readers:** two large language models (not named here), Reader 1 and Reader 2. Each read once, on 12 November 2026, in a fresh session.
-- **What they saw:** three texts in a random order, with no spaces, and no name, date, archive, key or note:
-  - our decode, with the agreed null left out and each break shown as `…`;
-  - control W: the words of our decode, shuffled over the whole text, then cut into lines of the same lengths;
-  - control L: our decode with the letters shuffled inside each word; the gaps keep their places.
-- **The words** for the controls come from one unigram split over the vocabulary of the Milanese dispatches.
-- **A calibration case:** the same test on a twin of records 5464 and 5465, in the layout of record 5465. Its shown letters are .942 right (twin). The readers did not know that it was a twin.
-- **Declared in advance.** We fixed the cases, the seeds, the prompt and the rule for a word before any reader ran.
-- **The share** is each reader's own estimate of the letters that make sense. It is an estimate, not a count. Where a reader counted the gaps (`·`) too, we divide its share by the shown fraction of the text: 1,110 shown letters of 1,136 letters and gaps (real), and 4,771 of 5,305 for the twin (twin). So every converted share below is a share of the shown letters. The reader's own figure follows in brackets. "As given" marks a share whose basis the reader did not state.
+With the second alignment, shuffling the letters gives 39.1% agreement.
+Four pairs of different pages from R5463 to R5465 give 48.7% to 68.9%.
+Unrelated passages can therefore agree at roughly 40% to 70% of positions under this test.
 
-| Text | Reader 1: share | Reader 2: share | Rank by both |
-| --- | ---: | ---: | --- |
-| Our decode (real) | about 87% (85% of letters and gaps) | about 72% (70% of letters and gaps) | first |
-| Control W (real, words shuffled) | about 46% (45%) | about 31% (30%) | second |
-| Control L (real, letters shuffled) | about 2% (2%) | about 5% (5%) | third |
-| The twin's decode, in its own case (twin) | about 67% (60% of letters and gaps) | about 60% (as given) | first |
+The [earlier passages](../reading.md) include "Antonio da Pa·ia", "che spero receuere", "solum per long·· exercitatione et perientia" and "honesto modo per intendere piu".
+All four recur with small differences.
 
-- Both readers name Italian. Reader 1: "It reads substantially as connected sentences in a letter concerning instruction and writing in cipher." Reader 2: "It reads as sentences for most of its length."
-- **The word, by the declared rule: reads as sentences.** Both readers rank our decode first, name one language and say that it reads as sentences. The twin case gets the same word, so the rule is not too strict for these texts.
-- **Against the twin.** Both readers give our decode a larger share (real) than the twin's decode (twin). The twin's shown letters are .942 right (twin). We do not turn a reader's share into a share of right letters.
-- **Control W keeps real words.** So the gap between our decode and control W is the evidence for sentences. It is about 41 points for each reader (real). For the twin it is about 56 points (reader 1) and 35 points (reader 2, from shares as given) (twin).
-- **The quotes.** A script checked each quoted stretch against the text that the reader saw. All 13 quotes of reader 1 stand. Of the 19 quotes of reader 2, 17 stand. In the other two, the reader changed a letter: "amicitia" for `amicicia`, and "tanti" for `tenti` (across rows L11 to L12).
-- **The twin's quotes.** All 14 quotes of reader 1 on the twin's decode stand. Of the 13 quotes of reader 2, 6 stand as quoted, 1 stands when the gap marks are ignored, 3 stand only when split at the reader's own ellipses or brackets, and 3 do not stand.
-- Reader 1 quotes "zohane antonio da pauia" (rows L32 to L35). Reader 2 names "Messer Zohane Antonio" from row L01. Both quote the stretch on long practice and experience (L27 to L28).
-- **The earlier read of this record**, on the other transcription, got about 70% to 75% and about 65% from the same two models (`../check.md`, section 8).
+<a name="8-two-blind-readers"></a>
 
-## 9. What does not support the read
+## Blind readings
 
-- No key sheet and no clear text. Nobody has checked a decoded word against the ink.
-- The transcription is a machine reading, not verified. A hidden test gave the same sign to only .62 of the labels that the two halves of this page share (real).
-- The twins have one writer, and they take their key shape from one key sheet of the same box. The real pages look more alike than the twins do.
-- Two noisier twins failed: 1 of 100 starts on the best hill (twin).
-- The real page shows a larger share than any twin, and we do not know why.
-- The shown share proves nothing by itself: the shuffle still shows .581 of its tokens (real tokens, shuffled).
-- The text check does not confirm the read: failed twins also gave stretches of 16 and 20 letters (twin).
-- The display rule alone does not catch a wrong key. In the tests of the earlier read, one twin at that read's size (1,372 tokens) ended on a wrong key and still showed 66% of its signs (twin).
-- The blind readers give estimates, not counts. They are language models, not historians.
-- The letter model can write a word or a phrase that is common in the dispatches. So a single word proves little. Repeated words, names and long stretches are stronger.
-- The readings in `reading.md` are ours. They supply letters and mark doubts.
+On 12 November 2026 two large language models judged each case separately.
+I fixed the cases, random seeds, instructions and decision rule in advance.
+Each reader saw three unspaced texts in random order, without source names, dates, archive details, keys or notes.
 
-## 10. The files
+- The plaintext reading omitted agreed nulls and marked breaks with `…`.
+- Control W shuffled whole words and restored the original line lengths.
+- Control L shuffled letters within each word, leaving gaps in place.
 
-- `reading.md`: the stretches that read, with an English translation.
-- `decryption.txt`: our decode, row by row, one character for each token of our transcription.
-- `key.tsv`: our key, one row for each label.
-- `channel.tsv`: the fitted table.
-- `check.md`: this page.
-- `decryption.txt` has a short header with its source. `key.tsv` and `channel.tsv` have no header of their own. This page gives their source and credits.
+A unigram model split words using the vocabulary of the Milanese dispatches.
+A text counted as connected sentences if both readers ranked it first, identified the same language and judged it to contain sentences.
 
-## 11. Credits
+For calibration I repeated the test on a simulation of R5464 and R5465 in the layout of R5465.
+The readers did not know it was simulated. The key gave 94.2% correct letters among those displayed.
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: record 5463. The document is in the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE's images are for research use only. No DECODE image is in this repository.
-- **The cipher ledger's maintainer** (https://github.com/dbourdeau/cyphersolver) made the transcription that the earlier read and the cross-check of section 7 use. His notes give fragments of this record: "desideroso", "sperare" and "perche".
+When a reader included gaps, I divided its estimate by the fraction of positions showing letters.
+This fraction was 1,110 of 1,136 for R5463 and 4,771 of 5,305 for the simulation.
+Parentheses give the original estimates. "As given" means the reader did not specify a denominator.
+
+| Text | Reader 1 | Reader 2 | Both ranked it |
+| --- | --- | --- | --- |
+| R5463 | About 87% (85% with gaps) | About 72% (70% with gaps) | First |
+| W, words shuffled | About 46% (45%) | About 31% (30%) | Second |
+| L, letters shuffled | About 2% (2%) | About 5% (5%) | Third |
+| Simulation, separate case | About 67% (60% with gaps) | About 60% (as given) | First |
+
+Both readers identified Italian and judged R5463 and the simulation to contain sentences.
+
+- Reader 1 wrote, "It reads substantially as connected sentences in a letter concerning instruction and writing in cipher."
+- Reader 2 wrote, "It reads as sentences for most of its length."
+
+The manuscript led control W by about 41 percentage points for each reader.
+The simulation led W by about 56 points for Reader 1 and 35 for Reader 2, using the latter's original estimates.
+Both readers preferred the manuscript even though its accuracy is unknown.
+The same models gave the [first reading](../check.md#blind-readings) about 70% to 75% and 65%.
+
+### Checking the quotations
+
+I compared each quotation with the text the reader saw.
+All 13 from Reader 1 and 17 of 19 from Reader 2 matched.
+Reader 2 wrote "amicitia" for `amicicia` and "tanti" for `tenti` across L11 to L12.
+
+Reader 1 cited "zohane antonio da pauia" in L32 to L35. Reader 2 identified "Messer Zohane Antonio" in L01.
+Both cited the passage about long practice and experience in L27 to L28.
+
+For the simulation, all 14 quotations by Reader 1 matched exactly.
+Of Reader 2's 13 quotations, six matched exactly, one matched after dropping gap marks and three matched only as separate fragments.
+The other three did not match.
+
+[Back to top](#r5463-a-second-reading-from-a-separate-transcription)
+
+<a name="9-what-does-not-support-the-read"></a>
+
+## Limits
+
+No key sheet or clear text verifies the reading. The machine transcription and the proposed words still need comparison with the manuscript.
+The first reading's simulations include a wrong key that still displayed letters at 66% of 1,372 signs.
+
+The model can produce familiar phrases from the dispatches.
+Repeated passages and names absent from the training text carry more weight.
+Blind estimates measure readability. They cannot establish how many letters are correct.
+
+<a name="10-the-files"></a>
+
+## Files
+
+| File | Contents |
+| --- | --- |
+| [reading.md](reading.md) | Italian passages, supplied letters, doubts and English translations |
+| [decryption.txt](decryption.txt) | Plaintext rows with one character per sign and a source note |
+| [key.tsv](key.tsv) | One row per label |
+| [channel.tsv](channel.tsv) | Fitted probabilities |
+| [check.md](check.md) | Method, results and source credits for both TSV files |
+
+<a name="11-credits"></a>
+
+## Credits
+
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597.
+[DECODE R5463](https://de-crypt.org/decrypt-web/RecordsView/5463) (DECRYPT) supplied the image for research only. No image or crop appears here.
+
+Daniel Bourdeau made the [CypherSolver](https://github.com/dbourdeau/cyphersolver) transcription for the first reading and cross-check.
+His notes identify "desideroso", "sperare" and "perche".
+
+[Sforza letters](../../README.md) · [Back to top](#r5463-a-second-reading-from-a-separate-transcription)

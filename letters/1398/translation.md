@@ -1,6 +1,10 @@
-# AGAD 1/338/0/1/1398: English translation
+# AGAD 1/338/0/1/1398, English translation
 
-This follows the French reading, with the same holes. `[795]` is an unread code group, `[?word]` is a doubtful reading, and a letter in square brackets is supplied.
+Jaswojnie, 24 July 1757. Matusewic describes the Russian army on the Prussian frontier and the cost of supplying it.
+
+[French reading](reading.md) · [Page 1](#page-1) · [Pages 2 to 4](#pages-2-to-4)
+
+`[795]` marks an unread code group. `[?word]` indicates a doubtful reading. Other brackets supply missing letters.
 
 ## Page 1
 
@@ -16,7 +20,9 @@ Great provisions are carried continually from the general magazines of Kowno, of
 
 Men are b[ea]ten, and it is very hard to get satisfaction for the damage done by the Cossacks and Kalmyks.
 
-## Page 2
+<a name="page-2"></a>
+
+## Pages 2 to 4
 
 At this moment, as I write this letter, news has come that Count Apraxin is to come to Wierzbołów and camp there, half a league from the limits of Prussia.
 
@@ -39,3 +45,5 @@ I also heard that [?it is] from Petersburg that word has come not to speak ill o
 The twenty-fourth of July, from Jaswojnie.
 
 The memorial that I sent you from Wilno, of the Castellan of Brest, which His Excellency [296] sends on to Petersburg, he recommends to His Excellency the Count de L'Hôpital [?...] of France.
+
+[Transcription](transcription_all.txt) · [Decryption](decryption_all.txt) · [Three French letters](../README.md) · [Back to top](#agad-1338011398-english-translation)

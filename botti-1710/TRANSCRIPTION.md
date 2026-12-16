@@ -1,37 +1,77 @@
-# The Botti letters: the transcription of the cipher rows
+<a name="the-botti-letters-the-transcription-of-the-cipher-rows"></a>
 
-The files in `transcription/` are my own transcription of the DECODE images. They hold the cipher rows of each page, one line for each row.
+# Reading the Botti transcriptions
 
-## Credit
+Each [page file](transcription/) gives my transcription of a DECODE image.
+Use the page and row labels to compare the cipher with the [plaintext readings](README.md#letter-index).
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: records R8468 to R8470, R8617, R8618 and R8659 to R8718. Record pages: https://de-crypt.org/decrypt-web/RecordsView/ followed by the record number, for example https://de-crypt.org/decrypt-web/RecordsView/8659.
-- **The archive:** British Library, Add MS 20443 (papers of Cardinal F. A. Gualterio).
-- **The database:** Héder and Megyesi (2022), "The DECODE Database of Historical Ciphers and Keys: Version 2", HistoCrypt, https://doi.org/10.3384/ecp188397.
-- No DECODE image is published.
+[Files](#the-files) · [Page counts](#page-counts) · [Notation](#the-marks) · [Uncertain readings](#doubts) · [Credit](#credit)
 
 ## The files
 
-- 191 files, one for each page that holds cipher digits. They hold 2,568 rows of 51 records.
-- File name: `<record>_<page>_digits.txt`. The page label (`T001` and so on) follows the order of the images in DECODE's record. It is not a folio.
-- Four header lines start with `#`. Then each row is one line: its label (`C01`, `C02`, ...) and the row.
-- Clear words of the page are not copied. `[not copied]` stands in their place.
-- The record pages in `records/` give the rows as read, page by page.
+The 191 files contain 2,568 labelled rows from 51 records.
+The file name follows the pattern `<record>_<page>_digits.txt`.
+For example, [R8660 T003](transcription/R8660_T003_digits.txt) is the third image in DECODE's R8660.
+The number gives image order, independent of the manuscript foliation.
+
+The first four lines start with `#` and describe the source and notation.
+The rows start with `C01`, `C02` and so on. Compare them with lines `001`, `002` and so on in the [record](records/r8660.md#page-t003).
+
+### Page counts
+
+The [inventory](README.md#the-numbers) counts 189 cipher pages. The transcription files and the individual record pages give a separate count.
+
+| What the record pages show | Files |
+| --- | ---: |
+| Plaintext rows, including fragments | 147 |
+| Fewer than 100 digits | 37 |
+| Almost no cipher digits ([R8667 T004](transcription/R8667_T004_digits.txt)) | 1 |
+| Unread ([R8618 T002](transcription/R8618_T002_digits.txt)) | 1 |
+| Clipped margin ([R8662 T003](transcription/R8662_T003_digits.txt)) | 1 |
+| Other notes and unresolved traces | 4 |
+| **Total files** | **191** |
+
+Four files document traces or gaps without a continuous cipher sequence.
+They cover [R8663 T012](transcription/R8663_T012_digits.txt), [R8693 T003](transcription/R8693_T003_digits.txt),
+[R8703 T004](transcription/R8703_T004_digits.txt) and [R8707 T003](transcription/R8707_T003_digits.txt).
+The inventory does not identify which files make up its 40 short pages.
 
 ## The marks
 
 | Mark | Meaning |
 | --- | --- |
-| a digit, `.` | a cipher digit; a dot of the page after a code |
-| a space | a space of the page |
-| `a`, `u` | a letter-like sign among the codes |
-| `ω`, `g`, `β` and other labels | on some pages without dots, a sign that my transcription labels; a label holds for its own page only |
-| `[a\|b?]`, `⟦a\|b?⟧` | one sign with two or more readings; the leading reading stands before the bar |
-| `[d?]`, `[?]` | a doubtful sign |
-| `⟨...⟩` | a sign that my transcription describes |
-| `[not copied]` | clear words of the page |
-| other `[...]` or `⟦...⟧` | a note on the page: a stretch not read, damage or a mark |
+| Digit, `.` | Cipher digit or a dot after a code |
+| Space | Space in the manuscript |
+| `a`, `u` | Letter-like sign among the codes |
+| `ω`, `g`, `β` and similar labels | Sign on a page without dots. Its value applies only to that page. See the [sign table](key-page-signs.tsv). |
+| `[a\|b?]`, `⟦a\|b?⟧` | Alternative readings of one sign, most likely first |
+| `[d?]`, `[?]` | Uncertain sign |
+| `⟨...⟩` | Description of a sign |
+| `[not copied]` | Omitted words in clear |
+| Other `[...]` or `⟦...⟧` | Note on an unread passage, damage or a mark |
 
 ## Doubts
 
-- My transcription may read the sign for u as the code 10. I did not check this.
-- On six pages, the line numbers of the record pages do not always follow the row labels here. The pages are R8668 T003, R8671 T007, R8680 T006, R8683 T002, R8691 T002 and R8707 T001.
+Some instances of `10` may represent the sign for *u*. I have not checked this against the images.
+
+On six pages the line numbers in the reading do not always match the transcription labels.
+Compare the neighbouring rows on these pages.
+
+| Record | Cipher | Reading |
+| --- | --- | --- |
+| R8668 | [T003](transcription/R8668_T003_digits.txt) | [Page T003](records/r8668.md#page-t003) |
+| R8671 | [T007](transcription/R8671_T007_digits.txt) | [Page T007](records/r8671.md#page-t007) |
+| R8680 | [T006](transcription/R8680_T006_digits.txt) | [Page T006](records/r8680.md#page-t006) |
+| R8683 | [T002](transcription/R8683_T002_digits.txt) | [Page T002](records/r8683.md#page-t002) |
+| R8691 | [T002](transcription/R8691_T002_digits.txt) | [Page T002](records/r8691.md#page-t002) |
+| R8707 | [T001](transcription/R8707_T001_digits.txt) | [Page T001](records/r8707.md#page-t001) |
+
+## Credit
+
+British Library, Add MS 20443, papers of Cardinal F. A. Gualterio.
+[DECODE](https://de-crypt.org/decrypt-web/RecordsView/) (DECRYPT) supplied the images of R8468 to R8470, R8617, R8618 and the letters from R8659 to R8718.
+See [R8659](https://de-crypt.org/decrypt-web/RecordsView/8659) for an example. The images do not appear here.
+
+Mihály Héder and Beáta Megyesi, ["The DECODE Database of Historical Ciphers and Keys: Version 2"](https://doi.org/10.3384/ecp188397), HistoCrypt 2022.
+
+[Botti letters](README.md) · [Back to top](#reading-the-botti-transcriptions)

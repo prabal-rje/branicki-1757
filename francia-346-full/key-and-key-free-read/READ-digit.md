@@ -1,28 +1,44 @@
-# Francia 346, the later digit records: a read with our frozen key
+<a name="francia-346-the-later-digit-records-a-read-with-our-frozen-key"></a>
 
-> Paths and working labels removed on 13 November 2026; no number and no rule changed.
+# Francia 346. First reading of the 22 later digit records
 
-**A read with our frozen key, found from the ciphertext alone; not yet checked against the published key.** Every number here is real unless it says "twin".
+The key inferred from ciphertext displayed a letter for 91.1% of 12,896 pairs on 35 pages.
+This figure measures coverage. The [later comparison](../check.md) measures accuracy.
 
-Written on 12 November 2026, from 16:29 (UTC−3). Reviewed before the freeze; final at 17:00.
+[Method](#method-and-scope) · [Coverage](#coverage-by-record) · [Pages](#page-tests-and-masked-passages) · [Code counts](#do-the-records-share-a-key) · [Transcriptions](#comparing-the-two-transcriptions) · [Names](#names-places-and-dates) · [Translations](#italian-passages-and-english-translations) · [Limits](#limits) · [Prior knowledge](#prior-knowledge) · [Files](#files) · [Credit](#credit) · [Rows by record](#the-decoded-text-by-record-page-and-row)
 
-**Credit.** DECODE, records R5625, R5626, R5635 to R5637, R5640, R5642, R5643, R5645 to R5659. The archive is the Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346. DECODE is the database of historical ciphers of the DECRYPT project. Use is for research only. Nobody may publish or redistribute the DECODE images. This read opened no image.
+I wrote this report between 16:29 and 17:00 (UTC−3) on 12 November 2026.
+This public edition of 13 November preserves the figures, rules and deciphered rows.
+The tests below use historical ciphertext unless a result refers to an artificial control ("twin").
 
-**The transcription.** It is a machine transcription of the DECODE images, made in my pipeline: a draft, a source check and a reconciliation for each page. Nobody verified it.
+<a name="what-this-is"></a>
 
-## What this is
+## Method and scope
 
-- **The key:** the earlier key-free work's frozen key (frozen at 01:27 on 12 November), pool "one2", column "shown". 69 of 80 codes show a letter. 11 codes show `·`.
-- **The cut:** H6. A lone 6 is a word space. A lone 2 is a null and is dropped. The other digits form 80 pair codes.
-- **The parse:** the earlier key-free work's unit model of the cut, rebuilt from its pool "one2" input. It gives the earlier key-free work's saved parse exactly. Here it runs by Viterbi only.
-- **No fit.** No start, no EM step and no change of key, cut, role or rule.
-- **The pages:** all 35 pages with cipher rows, in 22 records. R5625 has no cipher row.
-- **The declaration:** `DECLARE.md`, written at 16:12 before any count on a new page.
-- **The display:** `·` marks an escape, a mask or a code that the key hides. `|` marks a cleartext break. `/` marks a page end.
+I applied the [key inferred from 13 records](../../francia-346-leaves/key.tsv), fixed at 01:27 on 12 November.
+The [test plan](DECLARE.md) dates to 16:12, before any count on the new pages.
+I kept the key and model fixed throughout.
 
-## The numbers (real)
+| Feature | Rule |
+| --- | --- |
+| Key | Use the `shown` column for group `one2`. Of 80 pairs, 69 display a letter and 11 leave a gap. |
+| Boundaries (`H6`) | A lone `6` separates words. Drop a lone `2` as a null. Group the other digits in pairs. |
+| Viterbi decoding | The model rebuilt from `one2` exactly reproduces the earlier segmentation. No new random starts or EM steps. |
+| Material | All 35 pages with cipher rows, in 22 records. R5625 has no cipher rows. |
+| Marks | `·` for an escape, mask or hidden code. `\|` for clear text. `/` for a page end. |
 
-| Record | Cipher pages (gate fails) | Pair tokens | Share shown | Hidden | Escapes | Masks | P5 runs | Odd runs | P5 | One-key reading A | Reading B |
+The input was a machine transcription of DECODE images, with a draft, source check and reconciliation for each page.
+It lacked independent verification. I used no images in this test.
+
+<a name="the-numbers-real"></a>
+
+## Coverage by record
+
+The table includes every page. Parentheses in the second column count pages excluded from the shared-key test.
+An escape is an unpaired digit other than `6` or `2`. Masks cover unread or doubtful positions.
+Tests A and B compare [code frequencies](#do-the-records-share-a-key).
+
+| Record | Pages (excluded) | Pair tokens | Share shown | Hidden | Escapes | Masks | P5 runs | Odd runs | P5 | Test A | Test B |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | R5626 | 1 (0) | 723 | 0.923 | 56 | 27 | 189 | 13 | 4 | 0.308 | fits | fits |
 | R5635 | 1 (0) | 474 | 0.928 | 34 | 10 | 11 | 18 | 3 | 0.167 | fits | fits |
@@ -42,31 +58,43 @@ Written on 12 November 2026, from 16:29 (UTC−3). Reviewed before the freeze; f
 | R5653 | 1 (0) | 188 | 0.926 | 14 | 3 | 4 | 11 | 2 | 0.182 | fits | fits |
 | R5654 | 1 (0) | 249 | 0.924 | 19 | 4 | 1 | 6 | 3 | 0.500 | differs | fits |
 | R5655 | 2 (1) | 645 | 0.927 | 47 | 14 | 97 | 15 | 2 | 0.133 | fits | fits |
-| R5656 | 1 (1) | 395 | 0.835 | 65 | 13 | 69 | 34 | 19 | 0.559 | out (gate) | out (gate) |
-| R5657 | 2 (2) | 681 | 0.874 | 86 | 37 | 32 | 110 | 64 | 0.582 | out (gate) | out (gate) |
-| R5658 | 3 (1) | 116 | 0.922 | 9 | 5 | 58 | 12 | 7 | 0.583 | out (gate) | out (gate) |
-| R5659 | 1 (1) | 27 | 0.815 | 5 | 3 | 22 | 4 | 2 | 0.500 | out (gate) | out (gate) |
+| R5656 | 1 (1) | 395 | 0.835 | 65 | 13 | 69 | 34 | 19 | 0.559 | excluded | excluded |
+| R5657 | 2 (2) | 681 | 0.874 | 86 | 37 | 32 | 110 | 64 | 0.582 | excluded | excluded |
+| R5658 | 3 (1) | 116 | 0.922 | 9 | 5 | 58 | 12 | 7 | 0.583 | excluded | excluded |
+| R5659 | 1 (1) | 27 | 0.815 | 5 | 3 | 22 | 4 | 2 | 0.500 | excluded | excluded |
 | **All** | **35 (8)** | **12,896** | **0.911** | **1153** | **355** | **827** | **560** | **220** | **0.393** | | |
 
-- Records that fit (reading A), pooled: share shown 0.918 on 8,072 pair tokens (12 records).
+The share shown ranges from 0.815 to 0.948, with 0.911 overall.
+The gaps include 1,153 tokens of the 11 hidden codes, 355 escapes and 827 masks.
+The key covers all 80 possible pair types, so the count outside the key is zero.
 
-- **Share shown:** 0.911 of 12,896 pair tokens. On each record, it is 0.815 to 0.948.
-- **The .80 rule:** on the 12 records that fit, pooled, the share shown is 0.918 of 8,072 pair tokens. This is above .80, so I propose no new fit.
-  - That pool holds all pages of those records, with the failed pages 033 and 089.
-  - On their pages that pass the gate only, the share is also 0.918 (6,861 of 7,474).
-- **Tokens that the key does not show:** 1,153 hidden tokens (the 11 hidden codes), 355 escapes and 827 masks.
-- **Pair types outside the key:** 0. The key holds all 80 pair codes of the cut, so this is a check only.
-- **Three-digit codes:** the frozen cut has none, by construction. The key-free proxy is the earlier key-free work's P5 (the odd share of the runs between two 6 signs that hold no 2):
-  - all 35 pages: 0.393 on 560 runs;
-  - the 27 pages that pass the gate: 0.267 on 329 runs;
-  - the earlier key-free work, earlier split: 0.258 on 260 runs; the pilot: 0.130;
-  - the three pages with the mark of the 8-to-6 misreading (020, 094 and 098) give 0.549 to 0.573;
-  - the other pages that fail the gate give 0.500 to 0.714 on 4 to 20 runs, or have no run;
-  - so P5 cannot tell three-digit codes from lone digits or misread digits.
+**The 0.80 rule.** On the twelve records that fit in test A, coverage is 0.918 over 8,072 pairs.
+This includes pages 033 and 089. Excluding those pages gives the same rounded share, 0.918 (6,861 of 7,474).
+Both exceed 0.80, so I retained the original fit.
 
-## The page gate and the suspect rules (real)
+### Odd-length runs
 
-| Page | Digits | Share of 6 | Share of 8 | P5 runs | P5 | Gate |
+The model allows no three-digit codes.
+P5 is the fraction of odd-length runs between consecutive sixes, counting only runs without a two.
+Odd lengths can reflect three-digit codes, lone digits or transcription errors.
+
+| Pages | P5 | Runs |
+| --- | ---: | ---: |
+| All 35 | 0.393 | 560 |
+| 27 meeting the page criteria | 0.267 | 329 |
+| Earlier split | 0.258 | 260 |
+| Pilot | 0.130 | |
+| 020, 094, 098 | 0.549 to 0.573 | |
+| Other excluded pages | 0.500 to 0.714 where measurable | 4 to 20, or none |
+
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
+
+## Page tests and masked passages
+
+Each page had to contain at most 10% sixes.
+On pages with at least 20 eligible runs, P5 also had to be at most 0.30.
+
+| Page | Digits | Share of 6 | Share of 8 | P5 runs | P5 | Result |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 006_154r_R5626_P5 | 1,573 | 0.055 | 0.099 | 13 | 0.308 | passes |
 | 008_205r_R5635_P1 | 1,077 | 0.074 | 0.121 | 18 | 0.167 | passes |
@@ -104,7 +132,17 @@ Written on 12 November 2026, from 16:29 (UTC−3). Reviewed before the freeze; f
 | 104_345r_R5658_P3 | 284 | 0.102 | 0.063 | 12 | 0.583 | **fails** |
 | 110_351r_R5659_P7 | 69 | 0.174 | 0.087 | 4 | 0.500 | **fails** |
 
-The suspect rules (the earlier key-free work) masked these stretches:
+Eight pages fail. The [row listings](#the-decoded-text-by-record-page-and-row) include them all.
+
+- **020, 094 and 098** have many sixes and few eights, as in the pilot's misreading of eights as sixes.
+- **033** has P5 of 0.600 on exactly 20 runs. It passed in the earlier split.
+- **089, 099, 104 and 110** are short and have a share of sixes above 0.10.
+
+Four records have no qualifying page with a legible digit. Every page fails in R5656, R5657 and R5659.
+In R5658, pages 102 and 103 pass but contain no legible digits, and page 104 fails.
+Page 024 also contains cipher rows without any legible signs.
+
+The [two masking rules](DECLARE.md#fixed-key-and-model) affect seven passages.
 
 | Record | Rule | Page | Row |
 | --- | ---: | --- | --- |
@@ -116,22 +154,21 @@ The suspect rules (the earlier key-free work) masked these stretches:
 | R5656 | 2 | 094_337r_R5656_P5 | C06 |
 | R5658 | 1 | 104_345r_R5658_P3 | C05 |
 
-- **8 pages fail the earlier key-free work's gate.** They are read below, but read them with care.
-  - Pages 020, 094 and 098 have a high share of 6 and a low share of 8. This is the pilot's 8-to-6 misreading.
-  - Page 033 has P5 0.600 on exactly 20 runs. It passed in the earlier split.
-  - Pages 089, 099, 104 and 110 are small, and their share of 6 is above 0.10.
-- **So four records have no page that passes with a read digit.**
-  - R5656, R5657 and R5659 have no page that passes.
-  - R5658's pages 102 and 103 pass, but they hold no read digit. Its page 104 fails.
-  - The read of these four records is the least sure.
-- Pages 024, 102 and 103 hold cipher rows, but the source reads no sign in them.
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
 
-## The one-key check (real code counts; twins as the control)
+<a name="the-one-key-check-real-code-counts-twins-as-the-control"></a>
 
-### declared
+## Do the records share a key?
 
-- Records without tokens: R5658.
-- Twin slots with p below 0.05 (twin): test A 1 of 108; test B 7 of 108.
+Test A compares each record with the pilot. Test B compares it with the other new records.
+The twin envelope is the largest excess score at the same record position across six artificial controls.
+See the [decision rules](DECLARE.md#decisions-and-power).
+
+### Declared
+
+Eighteen records have usable tokens on qualifying pages.
+R5658 has no tokens on its two qualifying pages.
+Among the twins, *p* falls below 0.05 in 1 of 108 positions for test A and 7 of 108 for test B.
 
 | Record | Tokens | A excess | A p | Twin envelope (A) | Reading A | B excess | B p | Twin envelope (B) | Reading B | Power, a quarter relabelled |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | --- | ---: |
@@ -154,10 +191,10 @@ The suspect rules (the earlier key-free work) masked these stretches:
 | R5654 | 284 | +0.150 | 0.020 | +0.086 | differs | +0.112 | 0.063 | +0.128 | fits | 0.97 |
 | R5655 | 730 | +0.021 | 0.343 | +0.007 | fits | +0.022 | 0.320 | +0.073 | fits | 0.88 |
 
-### all pages
+### All pages
 
-- Records without tokens: none.
-- Twin slots with p below 0.05 (twin): test A 4 of 132; test B 7 of 132.
+Including every page gives tokens for every record.
+Among the twins, *p* falls below 0.05 in 4 of 132 positions for test A and 7 of 132 for test B.
 
 | Record | Tokens | A excess | A p | Twin envelope (A) | Reading A | B excess | B p | Twin envelope (B) | Reading B |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | --- |
@@ -184,10 +221,10 @@ The suspect rules (the earlier key-free work) masked these stretches:
 | R5658 | 158 | -0.283 | 0.999 | +0.084 | fits | -0.442 | 1.000 | +0.135 | fits |
 | R5659 | 39 | -0.301 | 0.922 | +0.222 | fits | -0.317 | 0.941 | +0.279 | fits |
 
-### old split
+### Old split
 
-- Records without tokens: none.
-- Twin slots with p below 0.05 (twin): test A 2 of 84; test B 5 of 84.
+Every record in the earlier split has tokens.
+Among the twins, *p* falls below 0.05 in 2 of 84 positions for test A and 5 of 84 for test B.
 
 | Record | Tokens | A excess | A p | Twin envelope (A) | Reading A | B excess | B p | Twin envelope (B) | Reading B |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: | --- |
@@ -208,32 +245,57 @@ The suspect rules (the earlier key-free work) masked these stretches:
 
 ### What the check says
 
-- **Declared set (the pages that pass the gate): 18 records.**
-  - 12 fit the pilot's code counts: R5626, R5635, R5636, R5637, R5640, R5643, R5646, R5647, R5648, R5650, R5653 and R5655.
-  - 6 differ: R5642, R5645, R5649, R5651, R5652 and R5654.
-  - R5656, R5657, R5658 and R5659 are out, because no page of theirs passes the gate with tokens.
-- **The differences are small.** The six show 0.059 to 0.277 bits per token over the null.
-  - In the earlier key-free work's report, a full change of key gave 0.86 to 1.00 on the records of the earlier split.
-  - In the same report, 5% to 10% token noise gave about 0.05 to 0.13. R5642 (0.277) and R5645 (0.229) lie above that.
-  - One key with transcription noise stays possible. These tests do not show it: the control twins carry masks but no misread digits.
-  - A second key with a similar frequency profile is not excluded.
-- **Reading B** (each record against the other new records) agrees on 15 of 18 records. R5654 fits there. R5647 and R5651 are "not decided".
-- **Near the bar:** R5651 differs by 0.059 over an envelope of 0.002. R5626 fits with p 0.061. A small change in the text or in the random draws can move these.
-- **Power:** with a quarter of a record's code types changed, test A gives p below 0.05 in 36% (R5635) to 100% of draws. Seven records are under 0.80: R5635, R5636, R5637, R5640, R5643, R5647 and R5653. "Fits" means "not shown to differ".
-- **The limits of that power (a reviewer's point):**
-  - it counts only p below 0.05, not the twin envelope of the full reading;
-  - the change can merge code types, and it can touch the lone 6 and lone 2;
-  - so it is one count experiment, not the measured power of the reading rule.
-- **A limit of the twin control (a reviewer's point):** the frozen unit model was fitted on text that holds eight of these records in their earlier form. In the twins, the new slots get fresh text that the twin's unit model did not see. So the envelopes match sizes, masks and breaks, but not that overlap.
-- **All pages, as a report:** with the gate ignored, the four gate-only records fit (negative excess).
-  - R5646 then differs, because its page 033 enters.
-  - R5626 then differs with the same tokens: its p moves from 0.061 to 0.044 with other random draws, and its twin envelope changes. So R5626 sits on the bar.
-- **The old split, as a report:** with the frozen parse, the earlier split gives the earlier key-free work's reading A exactly. Six differ: R5642, R5645, R5646, R5649, R5650 and R5651.
-- **What the newer text changes:** R5646 now fits, because only its page 034 passes the gate. R5650 now fits: p 0.165, where the earlier split gave 0.033. R5652 and R5654 are new records, and both differ.
+Of the 18 records in the declared test, twelve fit the pilot's code counts and six differ.
+"Fits" means the test found no difference large enough to meet both criteria.
 
-## How the newer text changes the earlier key-free work's read (records R5626 to R5651)
+| Test A | Records |
+| --- | --- |
+| Fits | R5626, R5635, R5636, R5637, R5640, R5643, R5646, R5647, R5648, R5650, R5653, R5655 |
+| Differs | R5642, R5645, R5649, R5651, R5652, R5654 |
+| Excluded | R5656, R5657, R5658, R5659 |
 
-| Record | Key in the earlier key-free work read | Pair tokens (old / new) | Share shown (old / new) | Old letters matched by alignment |
+The six excess scores range from 0.059 to 0.277 bits per token above the null.
+In the earlier study, a complete change of key gave 0.86 to 1.00.
+Noise on 5% to 10% of tokens gave about 0.05 to 0.13. R5642 (0.277) and R5645 (0.229) exceed that range.
+
+One key with transcription errors remains possible.
+The twins have masks but no misread digits, so they cannot test that explanation.
+A second key with similar frequencies also fits the evidence.
+
+**Test B** agrees with A on 15 of 18 records. It classifies R5654 as fitting and leaves R5647 and R5651 undecided.
+
+**Sensitivity.** R5651 differs by 0.059 against a twin envelope of 0.002. R5626 fits at *p* = 0.061.
+Small changes in the text or random draws can change these decisions.
+
+When a quarter of the code types change, test A gives *p* below 0.05 in 36% (R5635) to 100% of draws.
+Seven records fall below 0.80 on this measure, R5635, R5636, R5637, R5640, R5643, R5647 and R5653.
+
+This experiment measures sensitivity to one change in counts.
+It uses only the *p* threshold, omitting the twin criterion.
+Changing code types may merge them or affect lone sixes and twos.
+The model also saw earlier versions of eight real records during fitting.
+The twins match sizes, masks and breaks but use fresh text in the new positions.
+
+**Including all pages** brings the four excluded records into the "fits" group, with negative excess.
+R5646 differs when page 033 enters.
+R5626 differs with unchanged tokens. New random draws move *p* from 0.061 to 0.044, and the twin envelope changes.
+
+**The earlier split** reproduces the previous test A exactly.
+R5642, R5645, R5646, R5649, R5650 and R5651 differ.
+In the new selection R5646 fits because only page 034 qualifies.
+R5650 now fits at *p* = 0.165, up from 0.033. Both new records R5652 and R5654 differ.
+
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
+
+<a name="how-the-newer-text-changes-the-earlier-key-free-works-read-records-r5626-to-r5651"></a>
+
+## Comparing the two transcriptions
+
+The table compares the earlier and later text of R5626 to R5651 under the same `one2` key.
+The earlier appendix used the `all` key for R5642, R5645, R5646, R5649, R5650 and R5651.
+The second column records that distinction.
+
+| Record | Key in earlier publication | Pair tokens (old / new) | Share shown (old / new) | Old letters matched by alignment |
 | --- | --- | --- | --- | ---: |
 | R5626 | pool one2 | 716 / 723 | 0.923 / 0.923 | 0.991 (655 of 661) |
 | R5635 | pool one2 | 442 / 474 | 0.932 / 0.928 | 0.971 (400 of 412) |
@@ -250,20 +312,21 @@ The suspect rules (the earlier key-free work) masked these stretches:
 | R5650 | pool all (appendix) | 858 / 874 | 0.915 / 0.919 | 0.969 (761 of 785) |
 | R5651 | pool all (appendix) | 635 / 1,208 | 0.910 / 0.922 | 0.938 (542 of 578) |
 
-- The old text under the frozen pipeline equals the earlier key-free work's frozen lines on 8 of 8 main records.
-- The earlier key-free work's named pieces that still read in the same row: 39 of 39.
-- Not in the old row under the pool "one2" key, but in the new row: 055_288v_R5650_P6 C09 "benau".
+The earlier text reproduces all eight main records exactly.
+After alignment, the new text matches 0.938 to 1.000 of the earlier letters on corresponding rows.
+The largest changes are in R5651 (0.938), R5646 (0.956) and R5650 (0.969), where the most digits changed.
 
-- **The read stays.** On the same rows, an edit-distance alignment matches 0.938 to 1.000 of the earlier key-free work's decoded letters.
-- **Named pieces:** all 39 of the earlier key-free work's named pieces read in the same row of the new text. 38 of them also read in the old text under the "one2" key.
-- **The largest changes:** R5651 (0.938), R5646 (0.956) and R5650 (0.969). These pages had the most changed digits.
-- **New text:** pages 063 (R5651) and 068 and 069 (R5652) are new to this split. Page 024 has cipher rows but no read sign.
-- **The earlier key-free work's appendix records** (R5642, R5645, R5646, R5649, R5650 and R5651) used the pool "all" key there. Here they use the pool "one2" key. The table compares old and new text under the "one2" key only.
-- **One gain:** "benau" now reads in 055 C09, where the old text did not show it under the "one2" key.
+All 39 named fragments remain in their original rows.
+The `one2` key gave 38 of them on the old text.
+The additional fragment is "benau" in `055_288v_R5650_P6 C09`.
+
+This split adds pages 063 (R5651), 068 and 069 (R5652).
+Page 024 has cipher rows with no legible sign.
 
 ## Names, places and dates
 
-Each item gives the record, the page and the row. The reading of a name is mine, from the decoded letters only.
+These identifications come from the decoded letters alone.
+The last column gives the record, page and row.
 
 | Item | Decoded | Record, page and row |
 | --- | --- | --- |
@@ -292,12 +355,15 @@ Each item gives the record, the page and the row. The reading of a name is mine,
 | The first of last month (?) | "ilprimo ilpasato" | R5636 011 C01 |
 | February | "febraro" | R5636 011 C03 |
 
-## English translation of stretches that read
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
 
-- The "Decoded" column quotes the decoded text exactly, with its gap marks. `/` joins two rows.
-- The "Restored" column is my conjecture. Square brackets mark every letter or word that I add. A `·` stays a gap.
-- The "English" column gives the sense of the restored text.
-- Most of these stretches come from pages new to this read, or from rows that the newer text changed.
+<a name="english-translation-of-stretches-that-read"></a>
+
+## Italian passages and English translations
+
+The literal column preserves gaps (`·`). A slash joins two rows.
+My proposed restorations put additions in brackets. The English follows the restored text.
+Most examples come from new pages or changed rows.
 
 | Record, page and row | Decoded (literal) | Restored (conjecture) | English |
 | --- | --- | --- | --- |
@@ -333,18 +399,51 @@ Each item gives the record, the page and the row. The reading of a name is mine,
 | R5655 088 C17 to C18 | "sosp / enione" | sospen[s]ione | a suspension |
 | R5655 088 C19 | "liscorsooe meco" | [d]iscorso … meco | the discourse … with me |
 
-## How far to trust it
+<a name="how-far-to-trust-it"></a>
 
-- **The key is the earlier key-free work's.** On twins of its size, the rule's shown values were right on 0.993 to 0.998 of the tokens (twin). That calibration is optimistic: the twins had only letter codes and no misread digits.
-- **The public page of the first leaves names limits of this key:** syllable codes, nulls, false pairs and three-digit codes. This read uses the same key and cut, so it has the same limits. I used none of these facts to change a reading.
-- **Short words and syllables:** expect wrong "l", "d" and "i" in short stretches, such as "ili", "ll" and "dl" (the earlier key-free work's note).
-- **Double letters** are single in the decode ("sarebe", "ocorendo"). This can be the clerk's spelling or a fault of the read.
-- **Pages that fail the gate** (020, 033, 089, 094, 098, 099, 104 and 110) read worse. Page 020 is mostly not Italian.
-- **The six records that differ** have shares shown like the others (0.855 to 0.948). "Benavides" stands in four of them (R5645, R5651, R5652 and R5654).
+## Limits
+
+The earlier artificial controls gave 0.993 to 0.998 correct among the displayed tokens.
+They used only letter codes, with no misread digits.
+The [first study](../../francia-346-leaves/README.md) identified the main sources of error in historical text, including syllables, nulls, false pairs and three-digit codes.
+
+Expect errors in short sequences such as "ili", "ll" and "dl", especially in the values *l*, *d* and *i*.
+Single consonants in "sarebe" and "ocorendo" may reflect the clerk's spelling or the reading.
+
+Pages 020, 033, 089, 094, 098, 099, 104 and 110 give poorer results.
+Little Italian is legible on page 020.
+The six records that differ have similar coverage to the others (0.855 to 0.948).
+"Benavides" appears in four of them, R5645, R5651, R5652 and R5654.
+
+<a name="exposure"></a>
+
+## Prior knowledge
+
+I knew the earlier plan, reading, key and implementation.
+I had also read the public [comparison with the published key](../../francia-346-leaves/README.md).
+The [declaration](DECLARE.md#prior-knowledge) lists those findings.
+
+The key came from ciphertext alone, but I knew those facts when interpreting the text.
+I used none of them to change the readings. I did not consult the published key file, grading files, plaintext, images or separate decryption.
+
+## Files
+
+The [declaration](DECLARE.md) specifies the tests. The [key and reading guide](README.md) links to the underlying tables.
+This folder omits the original programs and separate result files.
+
+## Credit
+
+Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346.
+[DECODE](https://de-crypt.org/decrypt-web/RecordsList) (DECRYPT), R5625, R5626, R5635 to R5637, R5640, R5642, R5643 and R5645 to R5659.
+The images are for research only. Publication or redistribution requires the archive's permission.
+
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
 
 ## The decoded text, by record, page and row
 
-The rows follow the page and row labels of the transcription. A token sits in the row where it starts.
+Each token appears in the row where it begins. The labels follow the original transcription.
+
+[R5626](#r5626) · [R5635](#r5635) · [R5636](#r5636) · [R5637](#r5637) · [R5640](#r5640) · [R5642](#r5642) · [R5643](#r5643) · [R5645](#r5645) · [R5646](#r5646) · [R5647](#r5647) · [R5648](#r5648) · [R5649](#r5649) · [R5650](#r5650) · [R5651](#r5651) · [R5652](#r5652) · [R5653](#r5653) · [R5654](#r5654) · [R5655](#r5655) · [R5656](#r5656) · [R5657](#r5657) · [R5658](#r5658) · [R5659](#r5659)
 
 ## R5626
 
@@ -521,6 +620,8 @@ The rows follow the page and row labels of the transcription. A token sits in th
 - `021_246v_R5642_P3 C03`: ll··e·i ··le··bi·i ·i· iu·il·· lpldfis·aa
 - `021_246v_R5642_P3 C04`: elecludere |
 
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
+
 ## R5643
 
 - `024_249r_R5643_P1 C01`: | ·
@@ -673,6 +774,8 @@ The rows follow the page and row labels of the transcription. A token sits in th
 - `046_281r_R5649_P1 C16`: uandoh·ellab·l·i··ato ilpunto·ii preced
 - `046_281r_R5649_P1 C17`: enza
 
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
+
 ## R5650
 
 - `054_288r_R5650_P2 C01`: | ilrag·na·eltra lon ilbenauidesleaa·
@@ -823,6 +926,8 @@ The rows follow the page and row labels of the transcription. A token sits in th
 - `088_323r_R5655_P5 C21`: rte iia resalpur uiuo·i peniero iln
 - `089_323v_R5655_P6 C01`: / i ·iz···················galare·ur·i·eli in |
 
+[Back to top](#francia-346-first-reading-of-the-22-later-digit-records)
+
 ## R5656
 
 - `094_337r_R5656_P5 C01`: i·uoum lidoeaole r· b i·p· rauap
@@ -951,15 +1056,4 @@ The rows follow the page and row labels of the transcription. A token sits in th
 - `110_351r_R5659_P7 C21`: ·
 - `110_351r_R5659_P7 C22`: ·
 
-## Exposure
-
-- I read the brief, and the plan, the frozen read, the key and the code of the earlier key-free work.
-- The brief sent me to the public `francia-346-leaves/README.md`, and I read it.
-- That README states results of a check against the published key, as `DECLARE.md` section 7 lists. I used none of them to change a reading.
-- So the key is frozen and comes from the ciphertext alone. But the analyst saw those outside facts before writing the text above (a reviewer's point).
-- I opened no key file, no grade file, no clear text, no image and nothing in the sealed decode folder.
-
-## Files
-
-- `DECLARE.md`: the declaration.
-- The code and the result files of the read stay in local files. They are not in this folder.
+[Key and first reading](README.md) · [Back to top](#francia-346-first-reading-of-the-22-later-digit-records)

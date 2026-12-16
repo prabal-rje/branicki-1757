@@ -1,6 +1,12 @@
 # Cardinal Alessandro Farnese to Giovanni Poggio, 1542: Italian reading
 
-Partial reading from [decryption.txt](decryption.txt), read from the ciphertext alone on the public 2016 transcription of DECODE record R92. `[...]` marks broken or open stretches; bracketed letters supply slips where the sense is clear.
+These Italian passages come from [the line-by-line decryption](decryption.txt) of DECODE R92.
+Folio and line numbers follow DECODE's public transcription of 2016.
+
+[English](translation.md) · [70r](#f-70r-l01l04) · [70v](#f-70v-l01l21) · [71r](#f-71r-l01l21) · [71v](#f-71v-l01l21) · [72r](#f-72r-l01l22) · [72v to 73r](#ff-72v73r-l03l16)
+
+The partial reading uses ciphertext alone. `[...]` marks missing or unreadable text.
+Letters in brackets supply omissions or correct slips where the sense is clear.
 
 ## f. 70r (L01–L04)
 
@@ -35,3 +41,5 @@ Partial reading from [decryption.txt](decryption.txt), read from the ciphertext 
 > **f. 72v, L03–L08.** [...] il Signor [Ri]dolfo Gonzaga, fiolo del Signor Giovan Francesco [...] ha preso [...] la forte[zza] di [...] castelo nel Mantovano del Signor [...] fratello con [...] de fanti, con dimostratione di voler far de li altri [...] per li preparamenti che [...]
 >
 > **f. 73r, L03–L11.** [...] nel ter[r]itorio di quelli [...] ha cominciato a fortificar, seguitando pure di [...] del detto Ridolfo [...] la fortification de li castelo [...]
+
+[Farnese to Poggio](README.md) · [Decryption](decryption.txt) · [Back to top](#cardinal-alessandro-farnese-to-giovanni-poggio-1542-italian-reading)

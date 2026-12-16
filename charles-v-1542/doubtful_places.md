@@ -1,12 +1,19 @@
-# Charles V to Ferrante Gonzaga, 11 August 1542: every place where the reading leaves the key
+<a name="charles-v-to-ferrante-gonzaga-11-august-1542-every-place-where-the-reading-leaves-the-key"></a>
 
-Checked on 7 November 2026 on the Estense scans at full size (3,000 by 4,200 pixels), enlarged two to four times.
+# Charles V to Ferrante Gonzaga, evidence for the Spanish readings
 
-Each row gives the place, what the signs give under `key.tsv`, what was tried, and the result. The letter model is an order-5 letter model built from *Don Quijote*. It scores the letters around the place, and it knows nothing of grammar. So it is a weak test, and the rows say when it disagrees with the sense.
+Six cipher words remain doubtful in the letter of 11 August 1542.
+I checked the Estense scans on 7 November 2026 at full size (3,000 by 4,200 pixels) and at two to four times that size.
+
+[Read from the key](#read-from-the-key) · [Doubtful words](#still-marked-in-the-reading) · [Counts](#counts)
+
+The tables compare the [sign labels](transcription.txt), the [key](key.tsv), the [literal output](decryption.txt) and the [reading](reading.md).
+An order-5 letter model trained on *Don Quijote* scores nearby letters. It cannot judge grammar.
+The reading follows context where the two disagree.
 
 ## Read from the key
 
-These places read without a mark. The key gives them, or the scan settled them.
+The key or the scan resolves the following passages. The reading leaves them unmarked.
 
 | Place | Signs | Key gives | Reading | What settled it |
 | --- | --- | --- | --- | --- |
@@ -34,6 +41,10 @@ These places read without a mark. The key gives them, or the scan settled them.
 
 ## Counts
 
-The cipher passages hold 246 words. Six are marked: [g]randes, [?allí], t[a]n, e[x]pedientes, [?screbir] and amena[ça]van. So 240 of 246 words read, 97.6%.
+Six of 246 cipher words carry a mark. They are [g]randes, [?allí], t[a]n, e[x]pedientes, [?screbir] and amena[ça]van.
+That leaves **240 of 246 (97.6%)**. The uncertain day on the duplicate is in clear.
 
-The value g with 6 = "ha" is an inference from its uses. Without it, the four "haver" would be marked as well. Then 236 of 246 words read, 95.9%.
+All four occurrences of "haver" depend on interpreting `g` with 6 as "ha".
+Counting those as doubtful too would leave **236 of 246 (95.9%)**.
+
+[Collection guide](README.md) · [Back to top](#charles-v-to-ferrante-gonzaga-evidence-for-the-spanish-readings)

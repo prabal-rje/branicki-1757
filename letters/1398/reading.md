@@ -1,6 +1,17 @@
-# AGAD 1/338/0/1/1398: lecture
+<a name="agad-1338011398-lecture"></a>
 
-The whole letter is in cipher. Code groups are read where `../numbers.md` gives a value. `[795]` is a code group that stays open, `[?word]` is a doubtful reading, and a letter in square brackets is supplied. The writer often puts the other sign of a pair, such as u for p or s for d, and the reading corrects these single slips. Numbers that act as punctuation or nulls are left out, and the decryption keeps them.
+# AGAD 1/338/0/1/1398, French reading
+
+Jaswojnie, 24 July 1757. Matusewic describes the Russian army on the Prussian frontier and the cost of supplying it.
+
+[English translation](translation.md) · [Page 1](#page-1) · [Pages 2 to 4](#pages-2-to-4)
+
+The [number table](../numbers.md) gives the evidence for the code groups.
+`[795]` remains unread. `[?word]` marks a doubtful reading.
+The [decryption](decryption_all.txt) retains punctuation numbers and nulls omitted here.
+
+The entire letter is in cipher. The writer often swaps paired signs, for example `u` for `p` or `s` for `d`.
+I correct these isolated slips and put supplied letters in brackets.
 
 ## Page 1
 
@@ -16,7 +27,9 @@ On transporte continuellement les grandes provisions de magazins généraux de K
 
 On b[a]tte les hommes, et il est très difficile d'obtenir la satisfaction pour les dommages faites par les cosaques et les calmoucs.
 
-## Page 2
+<a name="page-2"></a>
+
+## Pages 2 to 4
 
 Dans ce moment que j'écris cette lettre, les nouvelles sont venues que le comte d'Apraxin doit venir à Wirzbolowy, pour y camper une demi-lieue des limites de la Prusse.
 
@@ -37,3 +50,5 @@ J'ai entendu aussi que si [?c'est] de Pétersbourg est venue de ne parler mal du
 Vingt-quatre de juillet, de Jaswoinie.
 
 Le mémoire que je vous envoyai de Wilna, monsieur le Castellan de Bresc, que son Excellence [296] renvoit à Pétersbourg, recommande à son Excellence le comte de Lopital [?...] de la France.
+
+[Transcription](transcription_all.txt) · [Decryption](decryption_all.txt) · [Three French letters](../README.md) · [Back to top](#agad-1338011398-french-reading)

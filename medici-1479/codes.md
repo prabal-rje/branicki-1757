@@ -1,7 +1,15 @@
-# Unresolved nonalphabetic groups
+<a name="unresolved-nonalphabetic-groups"></a>
 
-Every occurrence is in decryption.txt. No person, place, or other value is assigned.
-Question marks qualify observed digits. X denotes an ink blot, not a name.
+# Unresolved groups in the Toledo letter
+
+The [word-by-word decryption](decryption.txt) records each occurrence. None has a secure reading as a person, place or other term.
+
+[Italian](reading.md) · [English](translation.md) · [Positions](#positions)
+
+## Positions
+
+The 60 code occurrences comprise 35 numbers and 25 symbols. The final row lists two separate ink blots (`X`).
+A question mark qualifies a digit. In `L04.1`, the first number identifies the line and the second the item.
 
 | Group | Occurrences | Positions |
 | --- | ---: | --- |
@@ -43,3 +51,5 @@ Question marks qualify observed digits. X denotes an ink blot, not a name.
 | Q | 4 | L02.7, L06.3, L23.3, L32.3 |
 | QR | 1 | L13.3 |
 | X | 2 | L12.2, L13.2 |
+
+[Collection guide](README.md) · [Back to top](#unresolved-groups-in-the-toledo-letter)

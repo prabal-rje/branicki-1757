@@ -1,6 +1,13 @@
 # English translation: Willem Lodewijk of Nassau, Leeuwarden, 5 April 1594
 
-Koninklijk Huisarchief, The Hague, A23-311, scan 027 (`targets/casimir1618`). Translations of the 9 cipher runs appear in **bold**; surrounding clear text appears in roman type.
+Koninklijk Huisarchief, The Hague, A23-311, scan 027 (`targets/casimir1618`).
+**Bold** marks the 9 cipher passages. Plain type gives the surrounding clear text.
+
+[Dutch](reading.md) · [The nine runs](#the-nine-runs) · [Notes](#notes)
+
+The numbers match the [Dutch reading](reading.md).
+
+## The nine runs
 
 1. ...that you **can make do until the last of June,** which suits us all the better...
 
@@ -22,10 +29,14 @@ Koninklijk Huisarchief, The Hague, A23-311, scan 027 (`targets/casimir1618`). Tr
 
 ## Notes
 
-- Run 1 (`v behelpen kont`): "can make do / manage"; `v` is the Early Modern Dutch pronoun `u` ("you").
-- Run 2 (`vochtigen weders halven`): "on account of the wet weather"; `dat velt ... gebruiken` means "take / keep the field".
-- Run 3 (`der heeren [Staten] kriegsvolck voor maio nit verdich is`): "the Lords States' army is not ready before May". Willem Lodewijk writes in a Frisian chancery mix of Early Modern Dutch and German forms (`biß`/`bis`, `kriegsvolck`, `versterckung`, `woe`, `die olde`).
-- Run 5 (`[soldaat][soldaat]`): doubled word sign `S32 S32` for plural `soldaten` ("soldiers").
-- Run 6 (`[abvr]`): `S21 S12 S10 S22` sits on the overwritten `S33` spot noted in `recheck_027.md` on unseen Run 6. In `weten [abvr] te brengen`, it is likely `aver`/`over` ("over") or `daer` ("there") on the original scan.
-- Run 8 (`wtgestelt`): Early Modern Dutch `uitgesteld` ("postponed").
-- Run 9 (`woe ende wes weges`): standard Dutch / Low German doublet meaning "how and by what way / means".
+- **Run 1.** `v behelpen kont` means "can make do" or "manage". The Early Modern Dutch pronoun `v` stands for `u` ("you").
+- **Run 2.** `vochtigen weders halven` means "on account of the wet weather". `dat velt ... gebruiken` means "take" or "keep the field".
+- **Run 3.** `der heeren [Staten] kriegsvolck voor maio nit verdich is` puts the readiness of the Lords States' army in May at the earliest.
+  The Frisian chancery mixes Dutch and German forms, including `biß`, `bis`, `kriegsvolck`, `versterckung`, `woe` and `die olde`.
+- **Run 5.** The repeated sign `S32 S32` gives `[soldaat][soldaat]`, the plural *soldaten* ("soldiers").
+- **Run 6.** In `weten [abvr] te brengen`, the four signs `S21 S12 S10 S22` include an overwritten `S33` mentioned in `recheck_027.md`.
+  The word could be *aver* or *over* ("over") or *daer* ("there"). The public crops omit this run.
+- **Run 8.** `wtgestelt` corresponds to *uitgesteld* ("postponed").
+- **Run 9.** The Dutch and Low German doublet `woe ende wes weges` means "how and by what way" or "by what means".
+
+[Willem Lodewijk](README.md) · [Decoded signs](decryption.txt) · [Back to top](#english-translation-willem-lodewijk-of-nassau-leeuwarden-5-april-1594)

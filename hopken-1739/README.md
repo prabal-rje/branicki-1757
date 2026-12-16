@@ -1,28 +1,56 @@
-# Hopken and Carlson, Constantinople, December 1739 (11 bare pages)
+<a name="hopken-and-carlson-constantinople-december-1739-11-bare-pages"></a>
 
-Riksarkivet (Stockholm), Diplomatica Turcica `SE/RA/2119/2119.1/I/9/21`, IIIF series `R0003582` (568 images), images `p114R`, `p115L`, `p115R`, `p116L`, `p116R`, `p117L`, `p117R`, `p118L`, `p118R`, `p120L`, and `p120R` (`1,610` four-digit Code-1 cipher groups across 11 completely bare, unglossed pages).
+# Höpken and Carlson in Constantinople, December 1739
 
-- **State:** from key (Tier 1 frozen gloss-only key of `245` groups from `dbourdeau/cyphersolver/targets/hopken1739/key.tsv` plus Swedish chancery glosses read from `R0003582` images 18, 34, and 50; plus `48` bare-inferred Swedish syllables strictly tagged `bare_inferred` in `key.tsv`).
-- **Prior work credited:** WAINUT (`LcCompany`) and Daniel Bourdeau (`dbourdeau/cyphersolver`, `targets/hopken1739`, catalogue item `1771`) reconstructed the French-glossed portion of this Code-1 key from images `255` to `257` and `260`, and decoded one short bare postscript (`263`, "decoded, not read"), noting that no bare despatch had yet been broken out of the volume. (`targets/hopken1740` covers a different key, Code 2, images `321` to `342`.)
-- **Zero-leakage mechanical coverage across all 11 bare pages:**
-  - **Tier 1 frozen gloss-only key (zero bare-page leakage):** **`1516` of `1610` groups (`94.2%`)**, ranging from `90.9%` to `97.5%` on every single page.
-  - **Tier 1+2 expanded key (`+48` bare-inferred Swedish syllables):** **`1604` of `1610` groups (`99.6%`)**, with 7 pages at `100.0%` and only 6 single-occurrence tokens left bracketed (`1113, 1475, 1195, 1492, 1186, 1726`).
+The Swedish envoys want an answer to the King's letter. The Grand Vizier keeps them waiting.
+
+[Read the dispatch](reading.md) · [Coverage](#coverage) · [Files](#files) · [Historical note](#limits-and-historical-note) · [Credit](#credit)
+
+Carl Fredrik von Höpken and Edvard Carlson report on talks at the Ottoman court, troop levies and the risks of sending news home.
+The eleven pages contain 1,610 four-digit groups in Code 1. No contemporary clerk wrote the plaintext above them.
+
+## Coverage
+
+| Key | Groups with a value | Share |
+| --- | ---: | ---: |
+| Values from glosses on other pages | 1,516 of 1,610 | 94.2% |
+| With values inferred from the eleven pages | 1,604 of 1,610 | 99.6% |
+
+The first key has 245 entries. It combines the French glosses in `dbourdeau/cyphersolver/targets/hopken1739/key.tsv` with Swedish chancery glosses on images 18, 34 and 50.
+On the eleven held-out pages, coverage ranges from 90.9% to 97.5%.
+
+The expanded key has 293 entries. Of the 50 marked `bare_inferred`, 48 fill gaps and two revise earlier values.
+Group `1462` changes from `rince` to `nce` and `1601` from `s` to `stra`.
+For instance, the latter gives `straf` on p117L, line 10.
+
+Seven pages now have a value for every group.
+Six groups occur once each and remain open, `1113`, `1475`, `1195`, `1492`, `1186` and `1726`.
+Coverage counts assignments. It cannot tell us whether every assignment is correct.
 
 ## Files
 
-- `key.tsv`: provenance-tagged Code-1 key (`hopken1739`, `swedish_gloss`, and `bare_inferred`).
-- `transcription.txt`: line-by-line transcription of all 11 bare pages (`p114R` to `p118R`, `p120L` to `p120R`).
-- `decryption_frozen.txt`: unedited mechanical decode using only the Tier-1 frozen gloss key (`94.2%`).
-- `decryption_expanded.txt`: unedited mechanical decode using the Tier 1+2 key (`99.6%`).
-- `reading.md`: Swedish reading and English translation across all 11 bare pages.
+| File | Contents |
+| --- | --- |
+| [Swedish and English](reading.md) | Page summaries, parallel passages and counts |
+| [Transcription](transcription.txt) | Lines from p114R, p115L, p115R, p116L, p116R, p117L, p117R, p118L, p118R, p120L and p120R |
+| [Key](key.tsv) | Each group's value and source, labelled `hopken1739`, `swedish_gloss` or `bare_inferred` |
+| [First decryption](decryption_frozen.txt) | Direct output from the glosses alone |
+| [Expanded decryption](decryption_expanded.txt) | Direct output with the 50 inferences |
 
 ## Limits and historical note
 
-- Six single-occurrence groups (`1113, 1475, 1195, 1492, 1186, 1726`) remain open and stay bracketed.
-- Sweden and the Ottoman Empire signed their *Defensivallians* on 24 December 1739; historians studying Swedish-Ottoman diplomacy in Riksarkivet *Diplomatica Turcica* (including work on the 1739 alliance at Umea University) may hold archival notes not online. No published edition or decipherment of `R0003582` images `114R` to `120R` was found online.
-- No Riksarkivet scan image is redistributed here.
+Sweden and the Ottoman Empire signed their *Defensivallians* on 24 December 1739.
+I found no online edition or published decipherment of these pages in series R0003582.
+Research on the alliance at Umeå University and other work on *Diplomatica Turcica* may provide further archival evidence.
 
 ## Credit
 
-- **Archive:** Riksarkivet (Stockholm), Diplomatica Turcica `SE/RA/2119/2119.1/I/9/21` (`https://lbiiif.riksarkivet.se/arkis!R0003582/manifest`).
-- **Prior key work credited:** WAINUT (`LcCompany`) and `dbourdeau/cyphersolver` (`targets/hopken1739`, catalogue item `1771`).
+Riksarkivet, Stockholm, holds *Diplomatica Turcica*, `SE/RA/2119/2119.1/I/9/21`.
+The [IIIF manifest for R0003582](https://lbiiif.riksarkivet.se/arkis!R0003582/manifest) lists 568 images. The archive retains the scans.
+
+WAINUT (`LcCompany`) and Daniel Bourdeau reconstructed the French part of the key in [CypherSolver](https://github.com/dbourdeau/cyphersolver), `targets/hopken1739`, catalogue 1771.
+They used images 255 to 257 and 260 and decoded a short unglossed postscript on image 263, classified as "decoded, not read".
+They reported no full dispatch from the unglossed pages.
+The separate `targets/hopken1740` entry covers Code 2 on images 321 to 342.
+
+[All collections](../README.md) · [Back to top](#höpken-and-carlson-in-constantinople-december-1739)

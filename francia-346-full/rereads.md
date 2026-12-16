@@ -1,33 +1,54 @@
-# Francia 346: ten pages read again
+<a name="francia-346-ten-pages-read-again"></a>
 
-My pipeline read ten cipher pages again on 12 and 13 November 2026. These pages read badly, or not at all, in the first transcription. This page decodes the new transcription with the published key, in the same way as the record pages. Every number here is real.
+# Francia 346. Second readings of ten difficult pages
 
-- **The source:** a machine transcription in three model stages (a draft, a check and a reconciliation). Nobody verified it.
-- **The record pages keep the first transcription.** Their numbers and the totals of README.md do not include this page.
-- **Credits:** DECODE records R5642, R5643, R5656, R5657, R5658 and R5659 (DECRYPT project); Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346; the key: G. Lasry, B. Megyesi and N. Kopal (2020); the ledger values: the cipher ledger, https://github.com/dbourdeau/cyphersolver.
+A second transcription of R5643 f. 249r brings out Benavides' offer to sign if the French agree to reasonable terms.
+The writer fears that "reasonable" means restitution.
 
-## The numbers
+[Benavides](#passages-recovered) · [Results](#reading-scores) · [Notation](#plaintext-by-row) · [R5642](#r5642) · [R5643](#r5643) · [R5656](#r5656) · [R5657](#r5657) · [R5658](#r5658) · [R5659](#r5659) · [Credits](#credits)
 
-| Record | Pages read again | Code tokens | With a value (first pass) | Three-digit, ledger value (first pass) | Three-digit, no value (first pass) | Bits per letter | First transcription: code tokens, bits |
+<a name="what-reads"></a>
+
+## Passages recovered
+
+On f. 249r, rows C14 to C18 give the following passage.
+
+`che fail {bene}auides chese i[831 ?francesi] uoglionoue nir allecose ragioneuoli eglida un[470 ?hor] adun [734]trusotoscriuera dubito {~pero} che perle coset{~monsieur}gioneuoli intenda[983] resti⟨t⟩⟨u⟩tion·`
+
+The timing remains unclear. Codes `734` and `983` have no value.
+Codes `831` and `470` are conjectures. Code `938` (*monsieur*) breaks up *ragionevoli*, a sign of misplaced boundaries.
+
+Only fragments of [R5643 f. 249v](#f-249v-decode-page-3) and [R5659 f. 351r](#r5659) read clearly.
+R5642 f. 246r, R5656, R5657 and R5658 score 5.07 to 5.59 bits per letter.
+Only short stretches are legible, so I give no summary for those pages.
+
+<a name="the-numbers"></a>
+
+## Reading scores
+
+On 12 and 13 November 2026 I repeated the transcription of ten pages and applied the same published key.
+The new machine transcription combined a draft, a check and a reconciliation. It lacks independent verification.
+
+The table gives first-pass values for the new transcription and the earlier counts for comparison.
+The [collection totals](README.md#the-numbers) and the individual records retain the first transcription.
+
+| Record | Pages read again | Code tokens | With a value | Triples read | Triples open | Bits per letter | Original tokens, bits |
 | --- | --- | ---: | --- | ---: | ---: | ---: | --- |
-| R5642 | f. 246r | 457 | 85.6% (391) | 14 | 66 | 5.07 | 586, 5.77 (whole record) |
-| R5643 | f. 249r, f. 249v | 605 | 91.6% (554) | 19 | 50 | 4.73 | 38, 5.54 |
-| R5656 | f. 337r | 281 | 87.2% (245) | 5 | 36 | 5.22 | 325, 5.29 |
-| R5657 | f. 342r, f. 342v | 585 | 91.5% (535) | 23 | 50 | 5.59 | 546, 5.57 |
-| R5658 | f. 344r, f. 344v, f. 345r | 979 | 88.8% (869) | 30 | 107 | 5.15 | 107, 4.76 |
-| R5659 | f. 351r | 404 | 88.9% (359) | 10 | 43 | 4.85 | 23, 5.64 |
+| [R5642](r5642.md) | f. 246r | 457 | 85.6% (391) | 14 | 66 | 5.07 | 586, 5.77 (whole record) |
+| [R5643](r5643.md) | f. 249r, f. 249v | 605 | 91.6% (554) | 19 | 50 | 4.73 | 38, 5.54 |
+| [R5656](r5656.md) | f. 337r | 281 | 87.2% (245) | 5 | 36 | 5.22 | 325, 5.29 |
+| [R5657](r5657.md) | f. 342r, f. 342v | 585 | 91.5% (535) | 23 | 50 | 5.59 | 546, 5.57 |
+| [R5658](r5658.md) | f. 344r, f. 344v, f. 345r | 979 | 88.8% (869) | 30 | 107 | 5.15 | 107, 4.76 |
+| [R5659](r5659.md) | f. 351r | 404 | 88.9% (359) | 10 | 43 | 4.85 | 23, 5.64 |
 
-## What reads
+[Back to top](#francia-346-second-readings-of-ten-difficult-pages)
 
-- **R5643, f. 249r, reads in part.** Benavides says that he will sign, if the French come to reasonable terms. The words of time stay unread. The writer fears that by "reasonable" they mean a restitution.
-  - Decode, f. 249r C14 to C18: `che fail {bene}auides chese i[831 ?francesi] uoglionoue nir allecose ragioneuoli eglida un[470 ?hor] adun [734]trusotoscriuera dubito {~pero} che perle coset{~monsieur}gioneuoli intenda[983] resti⟨t⟩⟨u⟩tion·`
-  - Open codes: 734 and 983. Codes 831 and 470 are conjectures. Code 938 ("monsieur") inside "ragionevoli" shows a fault of the cut.
-- **R5643 f. 249v and R5659 f. 351r** read in fragments only.
-- **R5642 f. 246r, R5656, R5657 and R5658** give 5.07 to 5.59 bits per letter. They read in short stretches. I did not read them for content.
+<a name="the-decode-row-by-row"></a>
 
-## The decode, row by row
+## Plaintext by row
 
-The marks are explained in [README.md](README.md#how-to-read-the-decode).
+See [README.md](README.md#how-to-read-the-decode) for the marks.
+The rows below preserve the direct output, including unresolved codes.
 
 ## R5642
 
@@ -236,3 +257,12 @@ The marks are explained in [README.md](README.md#how-to-read-the-decode).
 - R5659, f. 351r, C19: `chegiu is rarib · · · [970] miper il ⟨per⟩[445 ?tanto]che`
 - R5659, f. 351r, C20: `si· reten· e · · · ma nose le· uesug· ri`
 - R5659, f. 351r, C21: `r d · · antagio`
+
+## Credits
+
+Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346.
+[DECODE](https://de-crypt.org/decrypt-web/RecordsList) (DECRYPT), R5642, R5643, R5656, R5657, R5658 and R5659.
+The key is by G. Lasry, B. Megyesi and N. Kopal (2020).
+[CypherSolver](https://github.com/dbourdeau/cyphersolver) supplied additional values.
+
+[Francia 346](README.md) · [Back to top](#francia-346-second-readings-of-ten-difficult-pages)

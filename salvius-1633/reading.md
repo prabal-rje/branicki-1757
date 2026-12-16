@@ -1,6 +1,31 @@
-# Reading: Johan Adler Salvius to Axel Oxenstierna (Lubeck, 27 June 1633 OS, DECODE R4339)
+<a name="reading-johan-adler-salvius-to-axel-oxenstierna-lubeck-27-june-1633-os-decode-r4339"></a>
 
-## All 15 decoded two-digit cipher runs in unglossed R4339
+# Johan Adler Salvius to Axel Oxenstierna, Lübeck, 27 June 1633
+
+The letter dates from seven months after Lützen. The Swedish text and Latin postscript both use a two-digit cipher.
+The date follows the Old Style calendar (OS). DECODE R4339 has no interlinear gloss.
+
+[English summary](#seven-months-after-lützen) · [Swedish and Latin](#the-15-cipher-passages-in-r4339)
+
+<a name="historical-content-seven-months-after-lutzen"></a>
+
+## Seven months after Lützen
+
+**Page 3, Latin postscript.** Salvius reports a proposal from the Saxon envoy Friedrich Lebzelter to break with Sweden.
+
+> Lebzelter arrived here today from Hamburg. The son-in-law (`gener`) of this better [official `828`] whispered in my ear (`in aurem`)
+> that he is demanding money and urging a total separation from Sweden (`totalem af Swerige separationem`) or at least [`2523`m].
+
+**Page 1, point 4.** A source tells Salvius that Lübeck's leaders privately debated whether to offer him condolences (*condolera*) on Gustavus Adolphus's death.
+They voted against it for fear of compromising or blackening themselves (*denigrera sigh*) with `[2066 1/2]`.
+
+**Page 1, point 3.** Salvius describes a plan to bring Holstein (`1917`) and `[880, 881]` into a *balance* against Sweden (`3143`).
+Local leaders seek delay (*dilation*) and remain ambiguous (*ambiguum*).
+The letter urges `[2320]` to forestall (*prevenire*) `[Oo. och O.]`.
+
+<a name="all-15-decoded-two-digit-cipher-runs-in-unglossed-r4339"></a>
+
+## The 15 cipher passages in R4339
 
 | Folio and line | Cipher sequence | Decoded | Context |
 | --- | --- | --- | --- |
@@ -20,8 +45,4 @@
 | P3 l. 10 | `73.62.32.26.19` *(+ `20.18` open)* | **AUREM** | "...i **aurem** mihi dixit..." |
 | P3 l. 11 | `16.26.56.73.30.74.95.81.51.64.87.80.24.20.88` | **SEPARATIONEM** | "...petere pecuniam, suadere totalem af Swerige **separationem** vel saltem [2523]m." |
 
-## Historical content (seven months after Lutzen)
-
-1. **Saxon envoy Friedrich Lebzelter's defection overture (P3 Latin postscript):** "Lebzelter arrived here today from Hamburg; the **son-in-law** (`gener`) of this better [official `828`] whispered **in my ear** (`in aurem`) that he is demanding money and urging a **total separation from Sweden** (`totalem af Swerige separationem`) or at least [`2523`m]."
-2. **Lubeck's refusal to send condolences on Gustavus Adolphus's death (P1, point 4):** Salvius reports an insider tip that Lubeck's leaders privately debated whether to **condole** (`condolera`) with Salvius on the king's death and voted no so as not to **compromise/blacken themselves** (`denigrera` sigh) with `[2066 1/2]`.
-3. **Anti-Swedish counterweight coalition (P1, point 3):** Salvius reports a plan to draw Holstein (`1917`) and `[880, 881]` into a **balance** against Sweden (`3143`), while local leaders seek **delay** (`dilation`) and remain **ambiguous** (`ambiguum`), urging `[2320]` to **forestall** (`prevenire`) `[Oo. och O.]`.
+[Salvius to Oxenstierna](README.md) · [Key](key.tsv) · [Checks](check.md) · [Back to top](#johan-adler-salvius-to-axel-oxenstierna-lübeck-27-june-1633)

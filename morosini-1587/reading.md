@@ -1,21 +1,30 @@
-# Morosini, 1587 to 1589: the stretches that read
+<a name="morosini-1587-to-1589-the-stretches-that-read"></a>
 
-DECODE, 35 records between R17 and R58 (Archivio Apostolico Vaticano, Segreteria di Stato, Francia 22 and Francia 18/3). In cipher. The stretches below are Italian. By earlier readings, record R35 is a Spanish memorandum.
+# Morosini, 1587 to 1589. Italian passages and English translations
 
-Read from the ciphertext alone. I made these readings from my decode, without the key or its decode. The check graded letters, not these readings one by one. `check.md` gives the check.
+R18, R22 and R33 discuss the Council of Trent. R52 and R58 turn to Angers, a castle and soldiers' pay.
+R57 preserves a formal closing.
 
-**Marks.**
+[Notation](#reading-the-tables) · [R18](#r18-page-1) · [R22](#r22-page-1) · [R33](#r33-page-1) · [R52](#r52-page-1) · [R58](#r58-page-1) · [R57](#r57-page-2-a-closing) · [R17](#r17-page-1) · [Names, places and dates](#names-places-and-dates) · [Source](#source)
 
-- Each row gives the DECODE record, page (p) and line (l).
-- The middle column quotes the decode exactly, in the spelling of `decryption.txt`. ` / ` is a line end. `…` leaves out letters that do not read.
-- The cipher does not mark word ends, so the words run together. A space stands where the transcriber saw a gap.
-- `[165]`, `[166]` and `[167]` are word codes. My read gives them no value.
-- The English is my reading of the decode. In the English, a word in square brackets is my addition. It is not in the letters. A `?` marks a doubtful reading.
-- The decode often writes "ai" or "i" where Italian has "a". My key reads the digit 2 as i; the published key has a (`check.md`, section 5).
+I read these passages from the [first decryption](decryption.txt), before consulting the printed key or its plaintext.
+The [comparison](check.md) scores letters. The English readings are my interpretations.
+
+## Reading the tables
+
+- `p` and `l` give the page and line in the DECODE record.
+  Each middle column quotes the output exactly. ` / ` marks a line break and `…` an omission.
+- The cipher has no word boundaries. Spaces show gaps in the transcription.
+  `[165]`, `[166]` and `[167]` are word codes with unknown values.
+- In English, brackets mark words I supplied. A question mark indicates doubt.
+- Expect *i* or *ai* for *a*. My key reads `2` as *i* where the printed key gives *a*.
+  See the [comparison by code](check.md#comparison-by-code).
 
 ## R18, page 1
 
-| Lines | The decode | English |
+[DECODE R18](https://de-crypt.org/decrypt-web/RecordsView/18)
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l02 to l03 | "publicationedeleciliodi / trenti" | the publication of the Council of Trent |
 | l03 | "homancato" … "difaretutil" | I have failed … to do all |
@@ -34,7 +43,9 @@ Read from the ciphertext alone. I made these readings from my decode, without th
 
 ## R22, page 1
 
-| Lines | The decode | English |
+[DECODE R22](https://de-crypt.org/decrypt-web/RecordsView/22)
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l02 | "ilfogliodi" … "uenuto" | the sheet of … has come |
 | l03 to l04 | "publicat / ione del tieilioditrenti" | the publication of the Council of Trent |
@@ -47,7 +58,9 @@ Read from the ciphertext alone. I made these readings from my decode, without th
 
 ## R33, page 1
 
-| Lines | The decode | English |
+[DECODE R33](https://de-crypt.org/decrypt-web/RecordsView/33)
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l02 to l03 | "ip / ublicatinore delciliodi trento" | the publication of the Council of Trent |
 | l04 | "lesecutionedi[165]" | the execution of [165] |
@@ -58,9 +71,13 @@ Read from the ciphertext alone. I made these readings from my decode, without th
 | l14 | "ailsuo regno" | to his kingdom |
 | l15 | "buoni iformai" | a good form |
 
+[Back to top](#morosini-1587-to-1589-italian-passages-and-english-translations)
+
 ## R52, page 1
 
-| Lines | The decode | English |
+[DECODE R52](https://de-crypt.org/decrypt-web/RecordsView/52)
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l02 | "ilcaselanodeangiers" | the castellan of Angers |
 | l03 | "delai citi" … "monsdebrisac" | of the city … Monsieur de Brissac |
@@ -77,7 +94,9 @@ Read from the ciphertext alone. I made these readings from my decode, without th
 
 ## R58, page 1
 
-| Lines | The decode | English |
+[DECODE R58](https://de-crypt.org/decrypt-web/RecordsView/58)
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l03 | "bentomotai dificoti sipuo" … "ueritai" | although very difficult, one can … the truth |
 | l04 | "ognunoparli sedilsuosenso" | each one speaks according to his own sense |
@@ -95,7 +114,9 @@ Read from the ciphertext alone. I made these readings from my decode, without th
 
 ## R57, page 2 (a closing)
 
-| Lines | The decode | English |
+[DECODE R57](https://de-crypt.org/decrypt-web/RecordsView/57)
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l04 | "giugno" | June |
 | l04 to l05 | "humilisimo / eobedienti simo seruitore" | most humble and most obedient servant |
@@ -104,11 +125,15 @@ Read from the ciphertext alone. I made these readings from my decode, without th
 | l07 | "dhogi" … "giugno" | of today … June |
 | l08 to l09 | "el reenel suo siglioriuato" | the King and his [privy?] council |
 
+[Back to top](#morosini-1587-to-1589-italian-passages-and-english-translations)
+
 ## R17, page 1
 
-R17 reads less well than the other records. It has a sign `%` that the other records lack.
+[DECODE R17](https://de-crypt.org/decrypt-web/RecordsView/17)
 
-| Lines | The decode | English |
+R17 is harder to read. It contains 371 instances of `%`, a sign absent from the other records.
+
+| Lines | Literal output | English reading |
 | --- | --- | --- |
 | l09 | "laiutoritai" | the authority |
 | l11 | "regnoi" | the kingdom |
@@ -116,27 +141,52 @@ R17 reads less well than the other records. It has a sign `%` that the other rec
 
 ## Names, places and dates
 
-Each item gives my reading and some of its places. Where I give a count, it counts the lines of `decryption.txt` that hold the quoted letters, with spaces left out. A count can include a few lines where the letters belong to another word, for example "eseguise" in R29 p2 l04.
+The index uses ordinary spelling and word breaks. Small differences such as *i* for *a* are common.
+I quote the output where the spelling differs more.
 
-- **The Council of Trent:** "cilio … di trento" and similar. 10 lines hold "trent". For example R18 p1 l02 to l03, R19 p1 l04, R22 p1 l04, R33 p1 l03.
-- **Guise:** "di guisa", "mons. de guisa", "signori di guisa". 67 lines hold "guis". For example R17 p2 l03, R18 p6 l03, R20 p5 l01, R33 p1 l06.
-- **Navarre:** "il nauaro" (the Navarrese), R20 p4 l05, R21 p5 l22, R45 p2 l06.
-- **Épernon:** "mons. de epernone", R21 p5 l12; "epernon", R17 p2 l09, R22 p8 l06.
-- **Montmorency:** "montmoransi", R21 p5 l22.
-- **Paris:** "in parigi", "de parigi". 17 lines hold "parig". For example R18 p2 l10, R19 p1 l02, R20 p3 l04.
-- **The Sorbonne and Chartres:** "la sorbona", R18 p2 l11; "sciartres", R18 p2 l12.
-- **Rome:** "a roma", for example R19 p6 l06.
-- **Lyon:** "soccorso a lione" (help to Lyon), R43 p1 l02.
-- **Orléans:** "governatore de orliens" (governor of Orléans), R34 p5 l21; "d'orliens", R51 p1 l17; R58 p1 l09.
-- **Savoy:** "sauoia", R32 p1 l04.
-- **The League (?):** "delai legad", R18 p3 l07; "deli legaeli", R33 p6 l24. These can be lega (league) or legato (legate). I am not sure.
-- **The King:** "il re", for example R58 p1 l04 and R57 p2 l09; "re … henrico" (King Henri), R57 p2 l16.
-- **The nuncio and the legate:** "nuntio", R18 p1 l18, R29 p3 l13. "legato", "legatione", "vicelegato" (legate, legation, vice-legate): 15 lines hold "legat". For example R19 p5 l06, R22 p7 l03.
-- **Dates:**
-  - "di giugno" (of June), R57 p2 l04 and l07;
-  - "di nouembre" (of November), R46 p3 l15;
-  - "ilsabatoeil giornodi pascie" (the Saturday and the day of Easter?), R52 p4 l30;
-  - "mercordi pasato" (last Wednesday), R58 p3 l05;
-  - "lunedirosimo" (next Monday?), R34 p5 l03.
+The counts give lines of [decryption.txt](decryption.txt) that contain the specified letters after spaces disappear.
+For example, `guis` occurs on 67 lines. One match, `eseguise` in R29 p2 l04, may belong to another word.
 
-Most items above are in normal spelling, with word breaks. The decode at these places can differ by a letter, for example "i" for "a". Where it differs more, I quote the decode.
+### People and institutions
+
+| Reading | Wording and counts | Examples |
+| --- | --- | --- |
+| Council of Trent | "cilio … di trento" and variants. `trent` occurs on 10 lines. | R18 p1 l02 to l03, R19 p1 l04, R22 p1 l04, R33 p1 l03 |
+| Guise | "di guisa", "mons. de guisa", "signori di guisa" | R17 p2 l03, R18 p6 l03, R20 p5 l01, R33 p1 l06 |
+| Navarre | "il nauaro" (the Navarrese) | R20 p4 l05, R21 p5 l22, R45 p2 l06 |
+| Épernon | "mons. de epernone", "epernon" | R21 p5 l12, R17 p2 l09, R22 p8 l06 |
+| Montmorency | "montmoransi" | R21 p5 l22 |
+| The League? | "delai legad" and "deli legaeli" could mean *lega* (league) or *legato* (legate). | R18 p3 l07, R33 p6 l24 |
+| The King | "il re" and "re … henrico" (King Henri) | R58 p1 l04, R57 p2 l09 and l16 |
+| Nuncio | "nuntio" | R18 p1 l18, R29 p3 l13 |
+| Papal legate | "legato", "legatione", "vicelegato" (legate, legation, vice-legate). `legat` occurs on 15 lines. | R19 p5 l06, R22 p7 l03 |
+
+### Places
+
+| Place | Wording and counts | Examples |
+| --- | --- | --- |
+| Paris | "in parigi", "de parigi". `parig` occurs on 17 lines. | R18 p2 l10, R19 p1 l02, R20 p3 l04 |
+| The Sorbonne | "la sorbona" | R18 p2 l11 |
+| Chartres | "sciartres" | R18 p2 l12 |
+| Rome | "a roma" | R19 p6 l06 |
+| Lyon | "soccorso a lione" (help to Lyon) | R43 p1 l02 |
+| Orléans | "governatore de orliens" (governor of Orléans), "d'orliens" | R34 p5 l21, R51 p1 l17, R58 p1 l09 |
+| Savoy | "sauoia" | R32 p1 l04 |
+
+### Dates
+
+| Wording | English | Location |
+| --- | --- | --- |
+| "di giugno" | of June | R57 p2 l04 and l07 |
+| "di nouembre" | of November | R46 p3 l15 |
+| "ilsabatoeil giornodi pascie" | the Saturday and the day of Easter? | R52 p4 l30 |
+| "mercordi pasato" | last Wednesday | R58 p3 l05 |
+| "lunedirosimo" | next Monday? | R34 p5 l03 |
+
+## Source
+
+Archivio Apostolico Vaticano, Segreteria di Stato, Francia 22 and Francia 18/3.
+These Italian passages come from [35 DECODE records](README.md#archival-credits) between R17 and R58.
+Earlier readings identify R35 as a Spanish memorandum.
+
+[Morosini](README.md) · [Back to top](#morosini-1587-to-1589-italian-passages-and-english-translations)

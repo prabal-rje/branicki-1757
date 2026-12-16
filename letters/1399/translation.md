@@ -1,6 +1,12 @@
-# AGAD 1/338/0/1/1399: English translation
+# AGAD 1/338/0/1/1399, English translation
 
-From `reading.md`, with the same holes. `[195]` is an unread code group, and `[?word]` is a doubtful reading. Clear passages and cipher passages run on together here. The transcription marks which is which.
+Before August 1756. An insider describes how five lords plan to spend 146,000 francs on the Lithuanian election assemblies.
+
+[French reading](reading.md) · [Letter](#letter) · [Journey to Iwie](#iwie) · [Mitau](#mitau) · [Election fund](#election-fund)
+
+`[195]` marks an unread code group. `[?word]` indicates a doubtful reading. The [transcription](transcription_all.txt) distinguishes the clear text from the cipher.
+
+## Letter
 
 Sir,
 
@@ -9,6 +15,8 @@ I have received yours of the 6th of this month. I would very gladly have answere
 I have however made up for this by having my master do what I would have done myself, if time had allowed: I got him to send you a copy of the letter from Mr [195], dated the 30th of last month, which was not answered by this post. When it is, I will not fail to have a copy sent to you.
 
 If the reply holds anything of interest, I will also be very exact in telling you whatever deserves it, so far as my reports do not go against what I owe to God, my master, my conscience and my honour.
+
+<a name="iwie"></a>
 
 We left Grodno on the 4th of this month and arrived on the 6th at Zdzięcioł, at the home of the Dowager Princess Palatine of Nowogród, a worthy daughter of our province, who hardly consoled us on the sad state of our present affairs.
 
@@ -24,6 +32,8 @@ The next day, the twelfth, there arrived Mr the Palatine of Trok with Mr the Str
 
 Since arriving, these gentlemen have already held several conferences, both at the home of Mr the Grand Marshal and at the Bernardines' of Iwie. So far I do not know the result, but it will surely reach me, and I will not fail to inform you.
 
+<a name="mitau"></a>
+
 By this post I am setting up a new correspondence at Mitau, to be told exactly what is happening in Russia, and especially on the frontiers of [?Livonia] and [?Courland]. I will take care to let you know in time, so that you can pass it on where we agreed.
 
 But, Sir, subject to your better judgment, when I discover some event of importance whose nature absolutely requires that it be known quickly, would it not be better, to avoid all delay, for me to go directly to the minister of France? For I will find the means to write to him and to receive his orders without arousing the least suspicion in anyone.
@@ -31,6 +41,8 @@ But, Sir, subject to your better judgment, when I discover some event of importa
 It is not that I wish, God forbid, to hide my discoveries from you, and I will always inform you of them with the utmost exactness. It is to cut short such circumstances where the case may require it. Please tell me frankly what you think.
 
 Just before our departure from Iwie, I learned the result of the conferences, and I do not fail to send it to you in this letter too. I do not believe I betray my master by letting you know, since I see that he has no secrets from his Excellency the Grand General of the Crown, and he may tell him the result himself.
+
+<a name="election-fund"></a>
 
 So it was agreed to deposit at Koydanow, with Mr the General Major Grabowski, the sum of one hundred and forty-six thousand francs, to be shared out across all the palatinates and districts of Lithuania, to secure in our favour the success of the coming dietines, both for electing the deputies to the Diet and the deputies to the Tribunal of 1757.
 
@@ -45,3 +57,5 @@ Five lords have undertaken to provide their shares by the 1st of next August, to
 - and Mr Sottohub, General of Artillery, eight thousand.
 
 A plan of the deputies of this Grand Duchy was also drawn up for the coming Diet, and it was resolved in certain palatinates and districts rather to have the dietines broken up [...]
+
+[Transcription](transcription_all.txt) · [Decryption](decryption_all.txt) · [Three French letters](../README.md) · [Back to top](#agad-1338011399-english-translation)

@@ -1,31 +1,62 @@
 # Cardinal Alessandro Farnese to Giovanni Poggio, 1542
 
-**Read in part from the ciphertext alone, without any published key or corrected transcription.**
+Farnese writes about preparations against the Turk, a fleet of galleys and the defence of Lombardy.
+On the last cipher folios he describes Ridolfo Gonzaga's seizure of a fortress.
 
-- **DECODE:** record R92 (ff. 70r to 73v), https://de-crypt.org/decrypt-web/RecordsView/92.
-- **Source transcription:** DECODE's public transcription of 2016 (made before the solution). The cipher part holds 6,532 digits across 113 cipher lines on ff. 70r to 73r; f. 73v is in clear.
-- **Use:** research only. I copy no DECODE image and no DECODE transcription file. Each line of [decryption.txt](decryption.txt) gives the folio and cipher-line number of DECODE record R92, so that a reader with access to DECODE can follow it. When you use this material, cite DECODE and record R92.
-- **State:** from ciphertext; partial read. Simon Klee published a solution and key for DECODE R92 on 16 September 2026 (https://simonklee.dk/farnese-letter; reviewed in `cyphersolver` as `targets/vatican5`). Neither his key nor any corrected transcription was opened or used before this key and read were fixed on 22 November 2026.
+[Italian](reading.md) · [English](translation.md) · [Summary](#what-the-letter-says) · [The cipher](#the-cipher) · [Key comparison](#comparison-with-the-published-key) · [Files](#files) · [Credit](#credit)
+
+Archivio Apostolico Vaticano, Segreteria di Stato, [Spagna 1A, ff. 70r to 73v](https://simonklee.dk/farnese-letter/fig/SOURCES.md).
+[DECODE R92](https://de-crypt.org/decrypt-web/RecordsView/92) provides the 2016 transcription used for this partial reading.
+
+<a name="what-the-read-says"></a>
+
+## What the letter says
+
+**Ff. 70r to 71r.** After a departure, the writer reports talks involving a marquis and a prince.
+The phrases "del Turco" and "modo di preparazione" introduce plans for action "per tera o per mare", by land or sea.
+The fleet is an "armata composta di galere".
+
+**Ff. 71r to 72r.** Troops in the Papal States ("nel Stato Ecclesiastico di molti soldati") appear alongside preparations "per la difesa dal Turco".
+The letter mentions the Apostolic See ("a la Sede Apostolica") and the guard of Lombardy ("per la guardia de le terre di Lombardia").
+
+**Ff. 72v to 73r.** Ridolfo Gonzaga, son of Giovan Francesco, has taken his brother's castle in Mantuan territory with infantry.
+He has begun to fortify it.
+
+> il Signor [Ri]dolfo Gonzaga fiolo del Signor Giovan Francesco ... ha preso ... la forte[zza] di ... castelo nel Mantovano ... ha cominciato a fortificar ... la fortification de li castelo
 
 ## The cipher
 
-Single digits stand for the frequent letters (`8=e`, `5=a`, `4=o`, `6=i`, `2=r`, `7=n`, `0=s`, `1=u`, `3=m`), `9` is a null, and two-digit groups stand for the other consonants (`80=t`, `03=l`, `27=c`, `57=p`, `73=d`, `75=g`, `37=f`) and letter-plus-null pairs (`49=o`, `89=e`, `29=r`, `69=i`, `79=n`, `90=s`). The transcription also marks raised dots and commas over digits; this read uses the undotted digits alone.
+The [decryption](decryption.txt) follows 6,532 digits across 113 cipher lines on ff. 70r to 73r. Folio 73v is in clear.
+The transcription includes raised dots and commas. This reading uses only the digits.
 
-Checked afterwards against `targets/vatican5/key.md`, all nine single-digit letters, the null `9`, and seven of the nine undotted two-digit letter codes (`03=l`, `73=d`, `80=t`, `57=p`, `27=c`, `37=f`, `75=g`) agree exactly. Because this read uses the undotted digits only, the rare undotted codes that collide with dotted pairs (`72=b`, `07=z`, `81=et`) and the nine dotted syllable and title codes stay open. [key.tsv](key.tsv) and [decryption.txt](decryption.txt) are unchanged from the blind run.
+| Element | Values |
+| --- | --- |
+| Frequent letters | `8=e`, `5=a`, `4=o`, `6=i`, `2=r`, `7=n`, `0=s`, `1=u`, `3=m` |
+| Null | `9` |
+| Consonants | `80=t`, `03=l`, `27=c`, `57=p`, `73=d`, `75=g`, `37=f` |
+| Letter and null in one pair | `49=o`, `89=e`, `29=r`, `69=i`, `79=n`, `90=s` |
 
-[key.tsv](key.tsv) gives each recovered code, its value, its count and its grade.
+## Comparison with the published key
 
-## What the read says
+[Simon Klee](https://simonklee.dk/farnese-letter) published a solution and key on 16 September 2026.
+[CypherSolver](https://github.com/dbourdeau/cyphersolver) covers it under `targets/vatican5`.
+I completed this independent reading on 22 November 2026 using the 2016 transcription, before consulting Klee's key or any corrected transcription.
 
-Read the firm stretches in [Italian](reading.md) and [English](translation.md).
+The comparison with `targets/vatican5/key.md` confirms all nine single-digit letters, the null `9` and seven of nine undotted two-digit letters.
+Those seven are the consonants in the table.
 
-- **Preparations against the Turk.** After a departure, the writer reports conferences involving a marquis and a prince on arming and preparing against the Turk ("del Turco", "modo di preparazione", "per tera o per mare", "armata composta di galere").
-- **Defense of the Papal States and Lombardy.** Troops in the Papal States ("nel Stato Ecclesiastico di molti soldati"), defense against the Turk ("per la difesa dal Turco"), the Apostolic See ("a la Sede Apostolica"), and the guard of the lands of Lombardy ("per la guardia de le terre di Lombardia").
-- **Ridolfo Gonzaga in the Mantuan territory (ff. 72v–73r).** Signor Ridolfo Gonzaga, son of Signor Giovan Francesco, has seized a fortress/castle in the Mantuan territory belonging to his brother, with infantry, and has begun to fortify it ("il Signor [Ri]dolfo Gonzaga fiolo del Signor Giovan Francesco ... ha preso ... la forte[zza] di ... castelo nel Mantovano ... ha cominciato a fortificar ... la fortification de li castelo").
+Ignoring raised marks leaves `72=b`, `07=z` and `81=et` ambiguous where undotted and dotted pairs coincide.
+Nine dotted syllable and title codes also remain open. The key and decryption below preserve the results from ciphertext alone.
 
 ## Files
 
-- [key.tsv](key.tsv): the recovered one- and two-digit key table from ciphertext alone.
-- [decryption.txt](decryption.txt): all 113 cipher lines decoded, indexed by folio (`70r` to `73r`) and line number.
-- [reading.md](reading.md): readable Italian stretches from `decryption.txt`.
-- [translation.md](translation.md): English translation of the readable stretches.
+- [Key](key.tsv) gives each recovered one- or two-digit code, value, count and confidence grade.
+- [Decryption](decryption.txt) indexes all 113 lines by folio and cipher-line number in R92.
+- [Italian reading](reading.md) and [English translation](translation.md) follow the same folios.
+
+## Credit
+
+Please cite **DECODE** (DECRYPT), record **R92**, and the Archivio Apostolico Vaticano.
+DECODE material is for research use only. The images and source transcription remain with DECODE.
+
+[All collections](../README.md) · [Back to top](#cardinal-alessandro-farnese-to-giovanni-poggio-1542)

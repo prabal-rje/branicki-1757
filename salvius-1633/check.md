@@ -1,7 +1,29 @@
-# Blind statistical check: Salvius 1633 (DECODE R4339)
+<a name="blind-statistical-check-salvius-1633-decode-r4339"></a>
 
-Evaluated with an independent classical Latin character 4-gram language model trained on 526,617 characters (Caesar, Tacitus, Cicero; zero overlap with 17th-century diplomatic Swedish) against 1,000 exact letter-permutation nulls preserving homophone-group and null-block structure.
+# Salvius, 1633. A held-out test on DECODE R4339
 
-- **Direct blind coverage from `R4338 + R4340` glosses alone (zero `R4339` input):** `93` of `137` two-digit tokens (`67.9%`).
-- **Auto-blind rule (`+/-2` contiguous-block completion from `R4338 + R4340` glosses only, zero tuning on `R4339`):** real Latin LM `-2.1539` (`64` 4-grams) vs. 1,000 nulls `-4.4871 +/- 0.4188` (max `-2.8897`), `Z = +5.57` sigma (1,000 of 1,000 nulls beaten).
-- **Full 1633 key (all 15 two-digit runs in `R4339`):** real Latin LM `-2.1322` (`73` 4-grams) vs. 1,000 nulls `-4.4783 +/- 0.3944` (max `-2.9123`), `Z = +5.95` sigma (1,000 of 1,000 nulls beaten).
+Two related letters provide direct readings for 93 of 137 two-digit tokens (67.9%).
+The test measures how well the resulting passages fit a separate model of classical Latin.
+
+[Reading](reading.md) · [Method](#method) · [Results](#results)
+
+## Method
+
+I used only the glosses from R4338 and R4340 to set the initial values.
+The automatic rule extends those values within contiguous blocks by up to two positions (`+/-2`), without fitting the rule on R4339.
+
+A character 4-gram model scores sequences of four letters.
+Its training text contains 526,617 characters from Caesar, Tacitus and Cicero, with no overlap with the 17th-century Swedish correspondence.
+For each test, 1,000 letter permutations preserve the groups of signs for each letter and the null block.
+
+## Results
+
+| Key | 4-grams | Latin score | Shuffled mean ± SD | Best shuffled | Z |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Automatic completion | 64 | -2.1539 | -4.4871 ± 0.4188 | -2.8897 | +5.57 |
+| Full 1633 key, all 15 runs | 73 | -2.1322 | -4.4783 ± 0.3944 | -2.9123 | +5.95 |
+
+Both scores exceed all 1,000 controls. A Z score of +5.57 puts the automatic result 5.57 standard deviations above its shuffled mean.
+The comparison concerns the two-digit alphabet. The rare number codes remain unresolved.
+
+[Salvius to Oxenstierna](README.md) · [Key](key.tsv) · [Back to top](#salvius-1633-a-held-out-test-on-decode-r4339)

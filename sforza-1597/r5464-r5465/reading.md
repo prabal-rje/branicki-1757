@@ -1,36 +1,35 @@
-# DECODE records 5464 and 5465, second read: the stretches that read
+<a name="decode-records-5464-and-5465-second-read-the-stretches-that-read"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE records 5464 and 5465. Record 5464 has two pages. Record 5465 has three pages in DECODE's count. Its second image shows two of them side by side; we transcribe them as two faces of page 2, left and right. Italian, in cipher. No date is read.
+# R5464 and R5465, a defensive league and a plea for pardon
 
-**This is a partial read from the ciphertext alone, not checked against a key. Twins of this size read .94 of the shown letters right (twin).** A twin is an artificial letter: real Italian, enciphered with a key of the same shape, then read by a simulated sign reader. No key sheet and no clear text checks this read. `check.md` gives what supports it and what does not.
+The first letter describes a league and the troops each side must supply. The second asks for pardon, help and advice.
+This reading uses one key for both letters.
 
-This second read reads the two records as one text with one key. A declared test could not tell them from one key at this size. `check.md`, section 4, gives the test and its limits.
+[Marks](#marks) · [Record 5464](#record-5464) · [Record 5465](#record-5465) · [Notes](#notes) · [Credits](#credits)
 
-This second read uses my own transcription of the DECODE images, in `../transcription/`. The earlier reads, in `../r5464/` and `../r5465/`, used the sign transcription of the cipher ledger's maintainer.
+No surviving key or contemporary clear text confirms this partial reading from ciphertext.
+A [test of the two records](check.md#4-one-key-for-two-records-the-test-and-its-limits) could not distinguish them from a single key at this length.
+On simulated letters of similar size, 94% of displayed letters were correct. The simulations used real Italian, a similar key structure and a simulated sign reader.
 
-The partial reading of record 5464 by the ledger's maintainer, of 7 November 2026, gave for example "sempre desiderat amici" and "facto stamatina tornare".
+I used [my transcriptions](../transcription/) of the DECODE images.
+The first readings of [R5464](../r5464/reading.md) and [R5465](../r5465/check.md) used Daniel Bourdeau's transcriptions.
 
 ## Marks
 
-- The shown form quotes `decryption.txt` exactly. A `·` is a sign with no shown letter, and `…` is a break in the transcription.
-- The Italian is our reading of the shown form. The word division is ours. It writes "v" where the decode has "u".
-- Letters in [brackets] are letters that we supply.
-- […] marks a gap: one or more signs with no shown letter, or a break.
-- [?word] marks a doubtful word. Where we change a shown letter, the shown form follows, for example (shown `napole`).
-- In the shown form, `...` leaves out letters that do not read, and ` / ` is a row end.
-- "R5464 P1, L12" is record 5464, page 1, row L12 in `decryption.txt` and in our transcription.
+- The first text column quotes [the decoded rows](decryption.txt). `·` marks a sign without a letter and `…` a break in the transcription.
+- A slash ends a row. Three points (`...`) omit text from the quotation.
+- I added word spaces in the Italian and use `v` for some instances of `u`.
+- Brackets enclose letters I supply. `[…]` marks a gap and `[?word]` a doubtful reading. Corrections retain the original form in parentheses.
+- For example, `R5464 P1, L12` means record 5464, page 1, row L12 in both files. One original form is `napole`.
 
 ## Record 5464
 
-The two lists of topics below are our reading of the stretches, not a checked summary of the letters.
-
 ### What the stretches speak of
 
-- friendship, goodwill and an alliance by marriage, and a hindrance to the good will of the two sides;
-- a league for the [?defence] of the states, in which the Pope takes part, and the troops of each side, bound to serve the other;
-- the secrecy of the league and of the writings;
-- the will of the king;
-- a man named Piero [?F]elice, and a return to Milan from [?Naples].
+The two Italian pages discuss friendship, a marriage alliance and a setback to goodwill on both sides.
+The Pope takes part in a league for the [?defence] of the states. Each side must send troops to serve the other.
+
+The writer stresses the secrecy of the league and its papers. He mentions the king's wishes, Piero [?F]elice and a return to Milan from [?Naples].
 
 ### The stretches
 
@@ -72,24 +71,29 @@ The two lists of topics below are our reading of the stretches, not a checked su
 
 ### Names and places
 
-- el papa (the Pope): page 1, L20.
-- el re (the king): page 1, L34; page 2, L06, L10 to L11, L20, L23 and L30.
-- Milano: page 2, L25 to L26 and L28. [?Napoli] (Naples): page 2, L26, shown `napole`.
-- la liga (the league): page 1, L43.
-- Piero [?F]elice: page 1, L02; page 2, L21 to L22.
-- No date is read.
+| Reading | Page 1 | Page 2 |
+| --- | --- | --- |
+| el papa (the Pope) | L20 | |
+| el re (the king) | L34 | L06, L10 to L11, L20, L23, L30 |
+| Milano | | L25 to L26, L28 |
+| [?Napoli] (Naples), shown `napole` | | L26 |
+| la liga (the league) | L43 | |
+| Piero [?F]elice | L02 | L21 to L22 |
+
+[Back to top](#r5464-and-r5465-a-defensive-league-and-a-plea-for-pardon)
 
 ## Record 5465
 
 ### What the stretches speak of
 
-- a letter in Latin and Italian to a lord addressed as "Your Highness" (celsitudine vostra) and "Your Most Illustrious Lordship";
-- Naples, and "the noble Antonio da Trezo, ambassador of Your Highness";
-- men named Pierantonio and messer Iacomo dal Borgo, and "the aforesaid lord duke";
-- the writer's anger at a man who insulted him, and his loyalty to the lord;
-- a contagion from one of the writer's soldiers, the men-at-arms and the winter;
-- an agreement to give aid and shelter, and a man sent to Venice to visit the [?new doge];
-- a plea for pardon, and for the lord's help, advice and command.
+DECODE counts three pages. The second image shows two faces side by side, here called page 2 left and page 2 right.
+
+The writer uses Latin and Italian. He addresses "Your Highness" (*celsitudine vostra*) and "Your Most Illustrious Lordship".
+He reports an insult, expresses his anger and affirms his loyalty. He asks for pardon and for the lord's help, advice and command.
+
+The letter mentions Naples, "the noble Antonio da Trezo, ambassador of Your Highness", Pierantonio, messer Iacomo dal Borgo and "the aforesaid lord duke".
+It also discusses a contagion from a soldier, men-at-arms, winter and an agreement to give aid and shelter.
+A man goes to Venice to visit the [?new doge].
 
 ### The stretches
 
@@ -151,23 +155,35 @@ The two lists of topics below are our reading of the stretches, not a checked su
 
 ### Names and places
 
-- Napoli (Naples): page 1, L02, L22 and L26; page 2 left, L21 (shown `an·poli`).
-- Antonio da Trezo, "ambassador of Your Highness": page 1, L03 to L04; page 2 left, L36 to L37 (shown `antoio` / `datre·o`).
-- Pierantonio: page 1, L23 to L24 and L39; page 2 left, L45; page 2 right, L15 (shown `pierantani`) and L38 (shown `pieraq…nio`).
-- Messer Iacomo dal Borgo: page 1, L27 and L29.
-- "the aforesaid lord duke": page 1, L28.
-- Venetia (Venice) and "the [?new doge]": page 2 right, L36 to L37 (shown `duhe`).
-- el Turco (the Turk): page 2 left, L18 to L19.
-- These names do not occur in the text of our letter model: "antoniodatrezo", "pierantonio", "iacomodalborgo", "pierofelice" and "ducenouo" occur 0 times (real). "trezo" occurs once and "felice" 8 times. "uenetia" (Venice) stands 84 times in that text as a string, often inside "uenetiani", so that name alone proves little.
-- No date is read.
+| Reading | Page 1 | Page 2 left | Page 2 right |
+| --- | --- | --- | --- |
+| Napoli (Naples) | L02, L22, L26 | L21 (`an·poli`) | |
+| Antonio da Trezo | L03 to L04 | L36 to L37 (`antoio` / `datre·o`) | |
+| Pierantonio | L23 to L24, L39 | L45 | L15 (`pierantani`), L38 (`pieraq…nio`) |
+| Messer Iacomo dal Borgo | L27, L29 | | |
+| "the aforesaid lord duke" | L28 | | |
+| Venetia (Venice) and "the [?new doge]" | | | L36 to L37 (`duhe`) |
+| el Turco (the Turk) | | L18 to L19 | |
+
+Neither letter gives a secure date.
 
 ## Notes
 
-- **The earlier reads and the second read.** The earlier read of record 5464 (`../r5464/reading.md`) showed, for example, the alliance by marriage, the league for the defence of the states with the Pope, the secret writings, the king and the return to Milan. The second read shows the same stretches, on another transcription and from fresh starts. The earlier read of record 5465 read in patches only and had no reading page.
-- Margin and interlinear rows of record 5465 (`(margin)`, `(interlinear)` in `decryption.txt`) read in short pieces only.
-- The letter model can write a word or a phrase that is common in the dispatches, such as "celsitudine vostra". So a single word proves little. Repeated words, names and long stretches are stronger.
+The [first R5464 reading](../r5464/reading.md) also gives the marriage alliance, the defensive league with the Pope, secret writings, the king and the return to Milan.
+New random starts on a second transcription recovered the same passages.
+The first R5465 reading yielded fragments only. It has no separate reading page.
+Marginal and interlinear rows (`(margin)`, `(interlinear)`) still yield only short passages.
+
+The training text has 0 occurrences of `antoniodatrezo`, `pierantonio`, `iacomodalborgo`, `pierofelice` and `ducenouo`.
+It has one occurrence of `trezo` and 8 of `felice`. The string `uenetia` occurs 84 times, often within `uenetiani`.
+The model can supply common phrases such as "celsitudine vostra". Longer passages and repeated names carry more weight.
 
 ## Credits
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: records 5464 and 5465. The documents are in the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE's images are for research use only. No DECODE image is in this repository.
-- **The cipher ledger's maintainer** (https://github.com/dbourdeau/cyphersolver) made the transcription that the earlier reads use, and read part of record 5464 in his partial reading of 7 November 2026.
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE (DECRYPT), [R5464](https://de-crypt.org/decrypt-web/RecordsView/5464), [R5465](https://de-crypt.org/decrypt-web/RecordsView/5465).
+The DECODE images are for research use only and do not appear here.
+
+[Daniel Bourdeau](https://github.com/dbourdeau/cyphersolver) transcribed the signs for the first readings.
+On 7 November 2026 he read parts of R5464, including "sempre desiderat amici" and "facto stamatina tornare".
+
+[Key](key.tsv) · [Checks](check.md) · [Nine Sforza letters](../README.md) · [Back to top](#r5464-and-r5465-a-defensive-league-and-a-plea-for-pardon)

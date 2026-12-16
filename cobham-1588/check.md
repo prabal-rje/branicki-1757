@@ -1,12 +1,25 @@
-# Blind statistical check: Cobham 1588
+<a name="blind-statistical-check-cobham-1588"></a>
 
-Two held-out evaluations were run with an English 5-gram character language model (`en_lm5.bin`, 49,426,520 bytes) and a polyphonic Viterbi beam decoder using the frozen `f. 75r + f. 89r` glossed-only key (zero tokens from `R8490`, `R8492`, `R8495`, or `R8496` used to fit the key).
+# Testing the Cobham cipher key on four held-out letters
 
-## Test A: zero-touch test on Brice Dudout's untouched 13 November 2026 TSVs
+The corrected key scores higher on each of Brice Dudout's four transcriptions.
+I fitted it from contemporary glosses on ff. 75r and 89r alone.
 
-Applying only the three `f. 89r`-attested key corrections (`Y = m`, `T = e`, `L = {l, p}`) to Brice Dudout's untouched sign transcriptions (`762` 5-grams across all four letters, taking his first sign choice whenever an entry gave `{a|b}`):
+[Original tables](#test-a-dudouts-sign-tables) · [Scan checks](#test-b-rows-checked-against-the-scans) · [Counting note](#counting-note)
 
-| Record | 5-grams | Prior CypherSolver key (`Y=r/y, T=t, L=l`) | Frozen `f. 75 + f. 89` key (`Y=m, T=e, L={l,p}`) | Gain (log-prob/char) |
+Both tests use an English character 5-gram model (`en_lm5.bin`, 49,426,520 bytes).
+Viterbi decoding with a beam search compares alternative readings for signs with several values.
+The Monte Carlo test uses 1,000 control keys. Each shuffles the alphabet while preserving how many values each sign can take.
+
+<a name="test-a-zero-touch-test-on-brice-dudouts-untouched-13-november-2026-tsvs"></a>
+
+## Test A. Dudout's sign tables
+
+I applied the three changes from f. 89r to the original TSVs of 13 November 2026.
+When Dudout gave two choices such as `{a|b}`, I kept his first choice.
+The gain is the change in log probability per character. Higher scores indicate more likely English.
+
+| Record | 5-grams | CypherSolver key (`Y=r/y, T=t, L=l`) | Gloss key (`Y=m, T=e, L={l,p}`) | Gain |
 | --- | ---: | ---: | ---: | ---: |
 | `R8490` (5 May 1588) | 193 | `-2.9277` | `-2.9232` | `+0.0045` |
 | `R8492` (1588) | 272 | `-3.5964` | `-3.4436` | `+0.1528` |
@@ -14,14 +27,31 @@ Applying only the three `f. 89r`-attested key corrections (`Y = m`, `T = e`, `L 
 | `R8496` (9 June 1588) | 116 | `-4.1812` | `-3.6194` | `+0.5617` |
 | **Pooled (all 4 letters)** | **762** | **`-3.6851`** | **`-3.4292`** | **`+0.2560`** |
 
-- **1,000-null Monte Carlo** (polyphony-matched alphabet permutations on the untouched Dudout TSVs): null mean `-7.2403 +/- 0.6698`, max null `-5.4767`, `Z = +5.69` sigma (1,000 of 1,000 nulls beaten).
+The corrected key outscored all 1,000 controls. The mean control score was -7.2403 with a standard deviation of 0.6698.
+The best scored -5.4767. The pooled result sits 5.69 standard deviations above the mean (`Z = +5.69`).
 
-## Test B: blind evaluation on native-scan-verified rows (`705` 5-grams)
+<a name="test-b-blind-evaluation-on-native-scan-verified-rows-705-5-grams"></a>
 
-Applying the same frozen `f. 75 + f. 89` glossed-only key to our native-scan-verified cipher rows:
+## Test B. Rows checked against the scans
 
-- `R8490`: `-2.5817` (`164` 5-grams)
-- `R8492`: `-2.4534` (`183` 5-grams)
-- `R8495`: `-2.8710` (`197` 5-grams)
-- `R8496`: `-2.4294` (`149` 5-grams)
-- **Pooled:** `-2.6072` against 1,000 polyphony-matched alphabet-permutation nulls (`-7.2070 +/- 0.6196`, max `-5.4480`), `Z = +7.42` sigma (1,000 of 1,000 nulls beaten).
+I applied the same key to rows verified on the full-resolution images.
+
+| Record | 5-grams | Score |
+| --- | ---: | ---: |
+| R8490 | 164 | -2.5817 |
+| R8492 | 183 | -2.4534 |
+| R8495 | 197 | -2.8710 |
+| R8496 | 149 | -2.4294 |
+| **Pooled** | **705** | **-2.6072** |
+
+The corrected key again outscored all 1,000 controls.
+Their mean was -7.2070 with a standard deviation of 0.6196. The best scored -5.4480 (`Z = +7.42` for the corrected key).
+
+## Counting note
+
+The individual letter counts sum to 750 in Test A and 693 in Test B.
+The reported pooled counts are 762 and 705, respectively.
+The difference of 12 in each test is consistent with counting four extra 5-grams across each of three joins.
+The figures alone cannot establish how the tests handled those joins.
+
+[Cobham to Walsingham](README.md) · [Key](key.tsv) · [Letters](reading.md) · [Back to top](#testing-the-cobham-cipher-key-on-four-held-out-letters)

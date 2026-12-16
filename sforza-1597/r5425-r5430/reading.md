@@ -1,35 +1,39 @@
-# DECODE records 5425 to 5430: the stretches that read
+<a name="decode-records-5425-to-5430-the-stretches-that-read"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE records 5425 to 5430. Six letters, which we read together with one key. Italian, in cipher. No sender, addressee or year is read.
+# R5425 to R5430, six Italian dispatches on a league and the lordship of Milan
 
-**A partial read from the ciphertext alone, not checked against a key; twins of this size read .95 of the shown letters right (twin).** No key sheet and no clear text checks this read. `check.md` gives what supports it and what does not.
+The six letters appear to be reports from an envoy to a lord.
+They discuss the Swiss, proposals for a league and the investiture of Milan.
 
-The signs are our own machine transcription of the DECODE images, not verified.
+[Summary](#summary) · [R5425](#record-5425-r5425-p1) · [R5426](#record-5426-r5426-p1) · [R5427](#record-5427-r5427-p) · [R5428](#record-5428-r5428-p) · [R5429](#record-5429-r5429-p) · [R5430](#record-5430-r5430-p) · [Notes](#notes)
 
-**Marks.**
+One key recovered from ciphertext gives partial readings for all six.
+No reference key or contemporary clear text verifies them. The [machine transcription](../TRANSCRIPTION.md) also needs a check against the images.
 
-- The shown form quotes the decode of `decryption.txt` exactly. A `/` is a row end. `...` leaves out letters between two quoted parts of one row.
-- The word division is ours. It can write "v" where the decode shows "u".
-- `[a]` is a letter that we supply. One supplied letter can stand for one or two signs that show no letter (`·`).
-- `[?word]` is a doubtful word, or the word that we think the decode means.
-- `[…]` is a gap: letters that do not read.
-- A row is a row of our transcription: R5425-P1 L08 is record 5425, page 1, row 8.
+In [tests on simulated letters](check.md) of this size, 95% of the displayed letters were correct.
+That figure measures performance on the simulations. The manuscripts give no secure sender, addressee or year.
 
-## What the stretches speak of
+<a name="what-the-stretches-speak-of"></a>
 
-The stretches read as the reports of an envoy to a lord. As we read them, they speak of these things. The tables mark our doubts.
+## Summary
 
-- the Swiss ("Sui·eri", read as "Suizeri" or "Suiceri"), the men of Bern, Bern itself and "la confederatione";
-- a league, and proposals with their first and second points;
-- the investiture of the lordship of Milan, and a great sum of ducats (`·randilima`, read as "grandissima");
-- his Majesty and his Holiness, a cardinal, a protonotary and an ambassador;
-- the king of France and the wars in France, Genoa, Venice, the Turk, Germany and Hungary;
-- the death of a duke;
-- secrecy, couriers, replies and letters.
+- **The Swiss.** The rows give "Sui·eri", perhaps "Suizeri" or "Suiceri". They mention Bern, the men of Bern and "la confederatione".
+- **Terms.** The writer lists a first and second point, discusses a league and mentions a large sum of ducats (`·randilima`, possibly "grandissima").
+- **Correspondents.** His Majesty, His Holiness, a cardinal, a protonotary and an ambassador all appear. The writer discusses secrecy, couriers, letters and replies.
+- **News.** The reports concern the king of France and the wars there, Genoa, Venice, the Turk, Germany, Hungary and the death of a duke.
 
-The letter model learned from printed Milanese dispatches of the 1460s and 1470s. Those dispatches name many of these places and people. The notes at the end give this limit.
+### Reading the tables
+
+The first text column quotes [the decoded rows](decryption.txt). A slash ends a row and `...` omits text within one row.
+For example, `R5425-P1 L08` means record 5425, page 1, row 8.
+
+I added word spaces and sometimes write `v` for `u`. One supplied letter such as `[a]` can stand for one or two signs without letters (`·`).
+`[?word]` marks a doubtful reading or proposed correction. `[…]` marks a gap.
+I found no clear passage in the rows omitted from these tables.
 
 ## Record 5425 (R5425-P1)
+
+[Cipher rows](../transcription/R5425_p1_signs.txt) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
 
 | Rows | Shown form | Word division | English |
 | --- | --- | --- | --- |
@@ -70,6 +74,8 @@ The letter model learned from printed Milanese dispatches of the 1460s and 1470s
 
 ## Record 5426 (R5426-P1)
 
+[Cipher rows](../transcription/R5426_p1_signs.txt) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
+
 | Rows | Shown form | Word division | English |
 | --- | --- | --- | --- |
 | L01 | `perchelemiep···a··ereetqualemandaialauostra` | perche le mie p[…]a[…]ere, et quale mandai a la vostra | because my ... [?], which I sent to your |
@@ -104,6 +110,8 @@ The letter model learned from printed Milanese dispatches of the 1460s and 1470s
 
 ## Record 5427 (R5427-P)
 
+[Cipher rows](../transcription/R5427_p_signs.txt) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
+
 | Rows | Shown form | Word division | English |
 | --- | --- | --- | --- |
 | L01 | `ehaue·epotutointendere` | [?]e have[t]e potuto intendere | you have been able to understand |
@@ -129,6 +137,8 @@ The letter model learned from printed Milanese dispatches of the 1460s and 1470s
 | L24 to L25 | `uolu·terietpr` / `egodio` | volu[n]teri, et pr/ego Dio | willingly; and I pray God |
 
 ## Record 5428 (R5428-P)
+
+[Cipher rows](../transcription/R5428_p_signs.txt) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
 
 | Rows | Shown form | Word division | English |
 | --- | --- | --- | --- |
@@ -159,6 +169,8 @@ The letter model learned from printed Milanese dispatches of the 1460s and 1470s
 
 ## Record 5429 (R5429-P)
 
+[Cipher rows](../transcription/R5429_p_signs.txt) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
+
 | Rows | Shown form | Word division | English |
 | --- | --- | --- | --- |
 | L02 to L03 | `alcunecose·aperchenonha·ialtraiachepermezodeexanonmipa` / `·res` | alcune cose, ·a [?ma] perche non ha[v]i altra [v]ia che per mezo de exa, non mi pa/·res [?pareva] | some things; but because there is no other way than through her, it did not [?seem] to me |
@@ -176,6 +188,8 @@ The letter model learned from printed Milanese dispatches of the 1460s and 1470s
 
 ## Record 5430 (R5430-P)
 
+[Cipher rows](../transcription/R5430_p_signs.txt) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
+
 | Rows | Shown form | Word division | English |
 | --- | --- | --- | --- |
 | L02 | `·elainbernasecondoliscripsi` | ·e la in Berna, secondo li scripsi | ... there, in Bern, as I wrote to him |
@@ -192,12 +206,56 @@ The letter model learned from printed Milanese dispatches of the 1460s and 1470s
 | L19 | `alpresentenocealtro·eimportantiaprego` | al presente no ce altro [d]e importantia; prego | at present there is nothing else of importance; I pray |
 | L20 to L21 | `·icesimasec··na·ap` / `ri··elmiopartirediqua` | [v]icesima sec··na [?secunda] ·ap/ri·· [?Aprilis]. El mio partire di qua | the twenty-second [?] [day] of April [?]. My departure from here |
 
+[Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)
+
 ## Notes
 
-- **"c··e" is "che".** The decode often shows `c··e` where the sense wants "che". Two signs show no letter there. We write c[h]e.
-- **"li" where the sense wants "ssi".** The decode shows `ilustrili·a`, `·randilima` and `andilima`, `antiquilisi`, `polibile`, `impreliones` and `proceli`. The sense wants "ilustrissima", "grandissima", "antiquissimi", "possibile", "impressiones" and "processi". So one sign that our key reads as "l" may stand for "ss". We do not change the decode. We mark these words with `[?]`.
-- **Names prove little alone.** The letter model learned from printed Milanese dispatches. In that text (not in the cipher), "Franza" stands 742 times, "Borgogna" 402 times, "Savoia" 352 times, "Suiceri" 130 times, "Suizeri" 17 times and "Berna" 46 times. "Prospero" stands 25 times, and "Prospero Adorno" once. So the decode can write such a name where the cipher has another word. Long stretches that make sense are stronger evidence than a name.
-- **Some words are not in that text.** "Bernense" and "casolo" do not stand in it, and neither do `antiquilisi`, `polibile`, `impreliones` and `proceli`.
-- **The name "Prospero".** The decode shows "prospero", "pro·pero", "pro·pereo" or "pro···ero" on records 5425 to 5430, and "trospero adorno" once (R5427-P L05). It can be a name or the word "prospero" (favourable). We do not settle it.
-- **Dates, as we read them.** The last rows of four records hold a day. Record 5426 shows `dieui·e` / `si··oc·aua`, which we read as "vi[g]e/si[ma] oc[t]ava", the 28th. Record 5425 shows `uiesi·aocta`; it can be the same day, but its letters do not fit it fully. Record 5429 shows `uicesimaseconda`, the 22nd, and a month that can be April. Record 5430 shows `·icesimasec··na`, which can be the same day. No year is read.
-- **Rows with no stretch** did not read to us. That does not mean that they hold no sense.
+### Recurring signs
+
+The form `c··e` often fits "che". I supply one letter for the two unresolved signs, `c[h]e`.
+
+A sign read as `l` may stand for `ss`. The tables mark these words with `[?]`.
+The decoded rows retain the original output.
+
+| Decoded | Possible word |
+| --- | --- |
+| `ilustrili·a` | ilustrissima |
+| `·randilima` or `andilima` | grandissima |
+| `antiquilisi` | antiquissimi |
+| `polibile` | possibile |
+| `impreliones` | impressiones |
+| `proceli` | processi |
+
+### Names in the training text
+
+The model learned from printed Milanese dispatches of the 1460s and 1470s.
+It can favour a familiar name even where the cipher gives another word. A coherent passage offers stronger evidence.
+
+| Name | Occurrences in the printed dispatches |
+| --- | ---: |
+| Franza | 742 |
+| Borgogna | 402 |
+| Savoia | 352 |
+| Suiceri | 130 |
+| Suizeri | 17 |
+| Berna | 46 |
+| Prospero | 25 |
+| Prospero Adorno | 1 |
+| Bernense, casolo, `antiquilisi`, `polibile`, `impreliones`, `proceli` | 0 each |
+
+Across R5425 to R5430 the forms include "prospero", "pro·pero", "pro·pereo" and "pro···ero".
+R5427-P L05 gives "trospero adorno" once. "Prospero" could be a name or the adjective "favourable".
+
+### Dates
+
+| Record | Last rows | Possible date |
+| --- | --- | --- |
+| R5425 | `uiesi·aocta` | Perhaps the 28th. Some letters do not fit. |
+| R5426 | `dieui·e` / `si··oc·aua` | The 28th, "vi[g]e/si[ma] oc[t]ava" |
+| R5429 | `uicesimaseconda` | The 22nd, possibly in April |
+| R5430 | `·icesimasec··na` | Perhaps the 22nd |
+
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE (DECRYPT), [R5425](https://de-crypt.org/decrypt-web/RecordsView/5425), [R5426](https://de-crypt.org/decrypt-web/RecordsView/5426), [R5427](https://de-crypt.org/decrypt-web/RecordsView/5427), [R5428](https://de-crypt.org/decrypt-web/RecordsView/5428), [R5429](https://de-crypt.org/decrypt-web/RecordsView/5429), [R5430](https://de-crypt.org/decrypt-web/RecordsView/5430).
+The DECODE images are for research use only and do not appear here.
+
+[Key](key.tsv) · [Checks](check.md) · [Nine Sforza letters](../README.md) · [Back to top](#r5425-to-r5430-six-italian-dispatches-on-a-league-and-the-lordship-of-milan)

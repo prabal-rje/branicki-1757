@@ -1,92 +1,123 @@
-# DECODE record 5465: what supports the read, and what does not
+<a name="decode-record-5465-what-supports-the-read-and-what-does-not"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE record 5465. Two pages. Italian, in cipher.
+# R5465. Fragments in the first reading
 
-**This is a partial read from the ciphertext alone. It reads in patches only.** No key sheet and no clear text checks it. The signs are a machine transcription of the images. We give no reading page for it.
+The first reading of these two Italian pages displays 3,961 letters for 5,828 signs.
+Both blind readers found Italian in short passages. The reading remains fragmentary.
 
-A sign is one written sign of the cipher text. A sign class is one label of the transcription, from `s00` to `s79`. Several sign classes can stand for one letter.
+[Results](#results) · [Signs](#signs-and-transcription) · [Key](#recovering-the-key) · [Display rule](#which-letters-appear) · [Simulations](#what-the-simulations-can-tell-us) · [Shuffle](#shuffling-signs-while-preserving-pairs) · [Blind readings](#blind-readings) · [Limits](#limits) · [Credits](#credits)
 
-## 1. In short
+The [plaintext rows](decryption.txt) give the first result. Only the [second reading with R5464](../r5464-r5465/reading.md) has a separate reading page.
+
+<a name="1-in-short"></a>
+
+## Results
 
 | Measure | Value |
 | --- | --- |
-| Signs decoded | 5,828, in 89 lines on two pages; 80 sign classes |
-| Signs that show a letter | 68.0% (3,961 of 5,828) |
-| Shown letters that make sense, by two blind readers | about 55% and about 55% |
-| The same, as a share of all signs | 37% |
-| Fresh starts that end on the main hill | 31 of 50 |
-| Artificial letters of this size | none |
+| Signs analysed | 5,828, in 89 lines on two pages<br>80 sign classes |
+| Coverage | 68.0% (3,961 of 5,828) |
+| Displayed letters that made sense to two blind readers | about 55% and about 55% |
+| Reader estimates as a share of all signs | 37% |
+| Initial starts reaching the leading group | 31 of 50 |
+| Simulated letters of this size | none |
 
-## 2. The signs
+<a name="2-the-signs"></a>
 
-- The cipher ledger's sign reader made the transcription from the DECODE images. This read did not use the images.
-- The file is `targets/sforza1597/ctts/r5465_best/tokens.txt` in https://github.com/dbourdeau/cyphersolver. We do not copy it.
-- We decode all its 89 lines. Page 2 line n is its line 45 + n.
-- The last line (6 signs) may be a stamp, a number or clear writing.
-- The transcription makes errors: it merges, splits or misses signs. Nobody has measured its error rate for this record.
+## Signs and transcription
 
-## 3. How we found the key
+The [CypherSolver](https://github.com/dbourdeau/cyphersolver) sign reader produced the machine transcription from DECODE images.
+I worked from Daniel Bourdeau's `targets/sforza1597/ctts/r5465_best/tokens.txt`.
+That external file supplies the sign sequence for a position-by-position comparison.
 
-The method is the one of record 5464. `../r5464/check.md` gives it in full.
+A sign is one written symbol. A class groups signs under one label (`s00` to `s79`).
+Several classes can stand for the same letter.
 
-- **The letter model:** the printed dispatches of the Milanese ambassadors of the 1460s and 1470s, five volumes, 1.32 million letters.
-- **The starts:** 50 fresh starts (5 keys from the sign counts and 45 random keys), and 50 starts from the best fresh key with 15% of the sign classes changed.
-- **The result:** 31 of the 50 fresh starts end on the main hill, that is, they agree with the best key on at least 90% of the signs. 25 of them give exactly the best key. In all, 80 of the 100 starts end on the main hill.
-- **No key from outside.** No start used the ledger's key or a key sheet.
-- **Firm signs:** the 20 best keys give every sign class the same letter. So all 80 classes are firm.
+I used all 89 lines. Line *n* of page 2 corresponds to line 45 + *n* of `tokens.txt`.
+The six signs on the last line could represent a stamp, a number or clear writing.
 
-The main hill holds 5 distinct keys.
+The sign reader can merge, split or miss signs. The error rate for R5465 is unknown.
 
-- The decode uses the one whose fitted table fits the signs best.
-- It differs from the best key on 4 sign classes (3.0% of the signs).
-- `key.tsv` gives the best key. Its column `decoded_as` gives the value that the decode gives each class most often.
+<a name="3-how-we-found-the-key"></a>
 
-## 4. The decode and the display rule
+## Recovering the key
 
-- The decode and the display rule are the same as for record 5464.
-- Here, the decodes from the 5 keys of the main hill must agree before a letter shows.
-- The fitted table changes the main letter of 17 sign classes. So `key.tsv` alone does not give `decryption.txt`.
-- The decode takes 207 signs as nulls. They show as `·`, like every sign with no shown letter.
+I used the [R5464 method](../r5464/check.md#recovering-the-key).
+The language model used 1.32 million letters from five volumes of Milanese diplomatic dispatches of the 1460s and 1470s.
 
-## 5. No artificial letters of this size
+The first 50 starts used five keys based on sign counts and 45 random keys.
+The next 50 changed 15% of the classes in the best initial key. None used a key sheet or CypherSolver's key.
 
-We made no artificial letters of this size and shape (5,828 signs, 80 sign classes). So we do not know how many of the shown letters are right.
+The leading group contains five distinct keys that agree with the best key at 90% or more of signs.
+It attracted 31 of the first 50 starts and 80 of all 100.
+Of the 31, 25 gave the best key exactly.
 
-- The tests at the size of records 5425 to 5430 and of record 5464 do not measure this record.
-- At the size of record 5464, one test of five ended on a wrong key, and the display rule did not catch it.
+The 20 best results agreed on all 80 classes.
+The [key table](key.tsv) lists the highest-scoring key and the most frequent result for each class (`decoded_as`).
 
-## 6. The pair-keeping shuffle
+<a name="4-the-decode-and-the-display-rule"></a>
 
-We ran this control on records 5425 to 5430, not on this record. It shuffles the signs and keeps the count of each pair of neighbouring signs.
+## Which letters appear
 
-- No fresh start of 50 ended on a main hill.
-- The display rule still showed a letter on 28% of the signs.
-- So a share of shown letters does not show by itself that there is a text.
+The best-fitting probability table started from a key that differs from the top key in four classes (3.0% of signs).
+The fitted table changed the main letter of 17 classes.
+The `decoded_as` column records a different measure, the most frequent result in context.
+It differs from `letter` in 19 classes, including 7 where the most frequent result is `null`. The key alone cannot reproduce [decryption.txt](decryption.txt).
 
-## 7. Two blind readers
+The [display rule](../r5464/check.md#which-letters-appear) requires a firm class, agreement across all five readings and a letter probability of at least 0.7.
+A middle dot (`·`) marks a withheld letter or one of 207 nulls.
 
-The test is the one of record 5464 (`../r5464/check.md`, section 7). The two readers are large language models (not named here): Reader 1 and Reader 2. Our decode left out the 207 nulls.
+[Back to top](#r5465-fragments-in-the-first-reading)
 
-| Text | Reader 1: share | Reader 2: share | Rank by both |
+<a name="5-no-artificial-letters-of-this-size"></a>
+
+## What the simulations can tell us
+
+No simulation matched the 5,828 signs and 80 classes of R5465.
+The tests for R5425 to R5430 and R5464 cannot supply an accuracy figure for this record.
+In one of the five tests for R5464, a wrong key passed the display rule at many positions.
+
+<a name="6-the-pair-keeping-shuffle"></a>
+
+## Shuffling signs while preserving pairs
+
+This control used [R5425 to R5430](../r5425-r5430/check.md), not this record.
+Shuffling the signs preserved the count of every adjacent pair.
+None of 50 initial starts reached the leading solution, yet the display rule still assigned letters to 28% of signs.
+Coverage alone gives little evidence of readable prose.
+
+<a name="7-two-blind-readers"></a>
+
+## Blind readings
+
+Two large language models took the [R5464 blind test](../r5464/check.md#blind-readings).
+The text omitted the 207 nulls. The percentages estimate how many of the displayed letters made sense.
+
+| Text | Reader 1 | Reader 2 | Rank by both |
 | --- | ---: | ---: | --- |
-| Our decode | about 55% | about 55% | first |
+| This reading | about 55% | about 55% | first |
 | Control W (words shuffled) | about 30% | 15% to 20%, in phrases | second |
 | Control L (letters shuffled inside words) | about 1% | about 3% | third |
 
-- As a share of all 5,828 signs, the first line is 37%.
-- Both readers name Italian. The gap to control W is 25 to 35 points. For record 5464 it is about 55 points.
-- Reader 1: "Sentence structure survives in substantial patches", but "I cannot confidently extract a long, fully intact sentence."
+Both readers recognised Italian. Their estimates correspond to about 37% of all 5,828 signs.
+They put the reading roughly 25 to 35 percentage points above control W. For R5464 the difference was about 55 points.
 
-## 8. What does not support the read
+Reader 1 wrote, "Sentence structure survives in substantial patches", but "I cannot confidently extract a long, fully intact sentence."
 
-- No key sheet and no clear text. Nobody has checked a decoded word against the ink.
-- The transcription is a machine reading.
-- No artificial letter measures this read.
-- No shuffle control ran on this record itself.
-- The blind readers give estimates, not counts. They find patches, not sentences.
+<a name="8-what-does-not-support-the-read"></a>
 
-## 9. Credits
+## Limits
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: record 5465. The document is in the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597.
-- **The sign transcription** is the work of the cipher ledger's maintainer (https://github.com/dbourdeau/cyphersolver, `targets/sforza1597/ctts/r5465_best/tokens.txt`). A reader needs that file to follow our decode sign by sign.
-- The ledger's maintainer also tested this record. On 12 November 2026, the ledger listed signals and fragments of Latin and Italian, but no reading.
+No key sheet or clear text checks the reading. The individual words still need comparison with the manuscript.
+The blind readers' estimates describe isolated passages. No simulation or sign shuffle tested this record directly.
+
+<a name="9-credits"></a>
+
+## Credits
+
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597.
+[DECODE R5465](https://de-crypt.org/decrypt-web/RecordsView/5465) (DECRYPT). Daniel Bourdeau supplied the sign transcription through CypherSolver.
+
+CypherSolver also tested this record. On 12 November 2026 it reported indications of Latin and Italian and a few fragments, without a continuous reading.
+
+[Sforza letters](../README.md) · [Back to top](#r5465-fragments-in-the-first-reading)

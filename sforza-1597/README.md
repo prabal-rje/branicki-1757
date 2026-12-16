@@ -1,96 +1,126 @@
-# Sforza chancery letters in cipher (Milan): partial reads
+<a name="sforza-chancery-letters-in-cipher-milan-partial-reads"></a>
 
-This folder holds our partial reads of nine cipher letters of the Sforza chancery. The letters are DECODE records 5425 to 5430, 5463, 5464 and 5465 (Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597).
+# Nine Sforza chancery letters in cipher
 
-We read these letters from the ciphertext alone.
+One correspondent asks for a letter in a very light cipher. Others write of a league, the lordship of Milan and a plea for pardon.
+All nine readings are partial.
 
-- We used no key from outside, and no letter value of any key sheet.
-- For these reads, we opened no key sheet of this box, and no deciphered text of these letters.
-- For our twins, we took the shape of one sheet (no. 14) from the ledger's transcription of it. That was on 7 November 2026, before we adopted the rule to read from the ciphertext alone.
-- No key sheet and no clear text checks the reads.
-- By the read bar of the cipher ledger, they are partial reads, not readings.
+[Readings and tests](#readings-and-comparisons) · [Limits](#open-questions) · [Files](#the-files) · [Dates](#dates) · [Credits](#credits) · [Sources](#source-and-terms)
 
-A sign is one written sign of the cipher text, as a transcription gives it. A shown letter is not a letter read. "94% of the signs show a letter" does not mean "94% read".
+These letters belong to the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597.
+The number 1597 identifies the box. The passages give parts of some dates, but no year.
 
-## What is read
+<a name="what-is-read"></a>
 
-| Read | Records | Signs from | Signs (real) | Signs that show a letter (real) | Starts on the best hill (real) | Twins: shown letters right (twin) | Folder |
-| --- | --- | --- | ---: | ---: | --- | --- | --- |
-| Earlier read | 5463 | the ledger maintainer's transcription | 1,372 | 78.0% | 16 of 50 fresh starts; a rival hill held 17 | 86% to 90% in four of five; one wrong key | `r5463/` |
-| Second read | 5463 | our transcription | 1,137 | 97.6% | 94 of 100 | 87%, the mean of five | `r5463/second-read/` |
-| Earlier read | 5464 | the ledger maintainer's transcription | 3,249 | 86.4% | 36 of 50 fresh starts | 90% to 95% in four of five; one wrong key | `r5464/` |
-| Earlier read | 5465 | the ledger maintainer's transcription | 5,828 | 68.0% | 31 of 50 fresh starts | no twins | `r5465/` |
-| Second read, one key | 5464 and 5465 | our transcription | 8,691 | 94.2% (5464: 93.4%; 5465: 94.7%) | 66 of 100 | 94%, the mean of five | `r5464-r5465/` |
-| One key | 5425 to 5430 | our transcription | 14,888 | 87.1% | 52 of 100 | 95%, the mean of five | `r5425-r5430/` |
+## Readings and comparisons
 
-- **Our transcription:** my own transcription of the DECODE images, in `transcription/`.
-- **A twin** is an artificial letter: real Italian, enciphered with a key of the same shape and read by a simulated sign reader. On a twin we can count the right letters. A twin value describes the twins, not the real read.
-- **Two readings of one page agree.** We aligned the earlier and the second decode of each page. Where both show a letter, they agree on 93% to 97% of the places (real; records 5463, 5464 and page 1 of 5465). The same alignment gives 49% to 69% for two different pages (real). The two second-read check pages give the counts.
-- **Two blind readers** judged each read. They are two large language models. Each saw our decode and two shuffled copies, with no name, date or source. By a rule that we declared before they ran, each record of the second reads and of records 5425 to 5430 reads as Italian sentences. The earlier read of record 5465 reads in patches only. Their shares are estimates, not counts, of the shown letters:
-  - earlier reads: 5463, 65% to 75%; 5464, 65% to 70%; 5465, about 55% of the shown letters (real);
-  - second reads: 5463, about 87% and 72%; 5464, about 75%; 5465, about 70% (real);
-  - records 5425 to 5430: 40% to 69% of the shown letters (real);
-  - twin pages with 94% to 95% of their shown letters right: 55% to 70% (twin).
-- Each `check.md` gives the tests, the controls and the limits. Each `reading.md` gives the stretches that read, in Italian with an English translation.
+| Records | Italian and English | Evidence |
+| --- | --- | --- |
+| R5425 to R5430 | [Proposals for a league](r5425-r5430/reading.md), Milan, his Majesty, his Holiness, the Swiss and Bern | [Six-record check](r5425-r5430/check.md) |
+| R5463 | [Writing in cipher](r5463/reading.md), practice and experience, Zohane Antonio da Pavia. [Second reading](r5463/second-read/reading.md) | [First check and competing key](r5463/check.md) · [Second check](r5463/second-read/check.md) |
+| R5464 | [A defensive league](r5464/reading.md), the Pope, troops and secrecy | [First check](r5464/check.md) |
+| R5465 | A letter from Naples names Antonio da Trezo. The first reading gives only fragments. | [First check](r5465/check.md) |
+| R5464 and R5465 | [Second reading under a shared key](r5464-r5465/reading.md) | [Joint check](r5464-r5465/check.md) |
 
-## What stays open
+The first three individual readings use Daniel Bourdeau's transcriptions. The other three use my own.
+I recovered the keys from ciphertext without consulting key sheets or decipherments of these letters.
 
-- **No outside check.** No key sheet and no clear text checks any read. Nobody has checked a decoded word against the ink.
-- **The transcriptions** are machine transcriptions, and nobody has verified them. On page 2 of record 5465, ours and the ledger maintainer's cannot be aligned.
-- **The key groups.**
-  - Our tests cannot tell the pages of records 5425 to 5430 from one key at this size. For two pairs of pages, they could not judge.
-  - The second read joins records 5464 and 5465 under one key. One statistic of two says "same key"; the other cannot judge. So the two records share most of a key at least. The earlier reads give each record its own key.
-- **The twins** have one writer. Their key shape comes from one key sheet of this box, sheet no. 14. It gave the form of a key: the number of signs for each letter, nulls, doubled letters and word signs. It gave no letter value for these letters. If the real key has another shape, the twins can overstate the accuracy.
-- **The shown share proves nothing alone.** Shuffled signs still show a letter on 30% to 58% of the signs (real signs, shuffled).
-- **The key alone does not give the decode.** In the three reads on our transcription, the key's letter is the shown letter on 92.0% to 97.2% of the shown signs (real). The decode also uses a letter model. That model is not in this repository.
-- **Names.** The letter model learned from printed Milanese dispatches of the 1460s and 1470s. It names many of the places and people of the decodes, so one such name proves little. Some names of the decodes do not occur in that text at all, such as "Antonio da Trezo" and "Zohane Antonio da Pavia".
-- **Dates.** No year is read. Some days are read in part.
-- **The earlier read of record 5463** has a rival key that scores almost as well. `r5463/check.md` gives it.
-- **Six more records** of the box (5437, 5443 to 5445, 5447 and 5467): the same method did not read them.
+### Coverage and accuracy
+
+A **sign** is one written symbol in the transcription. **Coverage** is the share of signs with a displayed letter.
+For example, the joint reading supplies 8,186 letters for 8,691 signs (94.2%). No independent key confirms those predictions.
+
+| Reading | Manuscript signs | Coverage | Starts in the leading group | Accuracy on simulated letters |
+| --- | ---: | ---: | --- | --- |
+| R5463, first | 1,372 | 78.0% | 16 of 50 fresh starts, 17 for a competing solution | 86% to 90% on four of five, one wrong key |
+| R5463, second | 1,137 | 97.6% | 94 of 100 | 87% mean over five |
+| R5464, first | 3,249 | 86.4% | 36 of 50 fresh starts | 90% to 95% on four of five, one wrong key |
+| R5465, first | 5,828 | 68.0% | 31 of 50 fresh starts | No simulation |
+| R5464 and R5465, second | 8,691 | 94.2% (93.4% and 94.7%) | 66 of 100 | 94% mean over five |
+| R5425 to R5430 | 14,888 | 87.1% | 52 of 100 | 95% mean over five |
+
+For the simulations, I enciphered Italian prose with a known key and passed it through a simulated sign reader.
+The final column measures the share of displayed letters that matched the original text.
+
+On 7 November 2026 I used the structure of key sheet no. 14 from Bourdeau's transcription to design these tests.
+It supplied counts of signs per letter, nulls, doubled letters and word signs, without assigning letter values to the manuscripts.
+This predates the decision to work from ciphertext alone. The simulations use one writer and one key structure.
+A different structure in the manuscripts could lower accuracy.
+
+### Independent checks
+
+Where two transcriptions of the same page both yield a letter, they agree on 93% to 97% of those positions.
+This covers R5463, R5464 and page 1 of R5465.
+Aligning different pages gives 49% to 69%. The two second-reading checks give the counts.
+
+For a blind test, two language models each saw the output and two shuffled copies, without names, dates or sources.
+Under criteria set in advance, both found Italian sentences in each second reading and in R5425 to R5430.
+The first reading of R5465 yielded isolated passages.
+
+| Text | Estimated share of displayed letters that made sense in context |
+| --- | --- |
+| First readings | R5463, 65% to 75%. R5464, 65% to 70%. R5465, about 55%. |
+| Second readings | R5463, about 87% and 72%. R5464, about 75%. R5465, about 70%. |
+| R5425 to R5430 | 40% to 69% |
+| Simulations with 94% to 95% of displayed letters correct | 55% to 70% |
+
+[Back to top](#nine-sforza-chancery-letters-in-cipher)
+
+<a name="what-stays-open"></a>
+
+## Open questions
+
+- **Evidence.** No key sheet or clear text verifies these readings. The machine transcriptions and individual words still need comparison with the manuscript. The two transcriptions of R5465 page 2 do not align.
+- **Shared keys.** The tests are consistent with one key for R5425 to R5430. Two page pairs gave too little evidence. For R5464 and R5465, one test favours a common key and the other is inconclusive. The first readings use separate keys.
+- **Competing solutions.** Another key for the first R5463 reading scores nearly as well. Even shuffled signs yield letters at 30% to 58% of positions.
+- **The language model.** On my transcriptions, the key alone reproduces 92.0% to 97.2% of the displayed letters. The model supplies context for the rest and is separate from these files.
+- **Names.** The model learned from printed Milanese dispatches of the 1460s and 1470s. Familiar names such as Bern offer little independent evidence. "Antonio da Trezo" and "Zohane Antonio da Pavia" are absent from the training text.
+- **Other records.** The same method gave no reading for R5437, R5443 to R5445, R5447 and R5467 in this box.
 
 ## The files
 
-- `r5463/` and `r5464/`: `reading.md`, `decryption.txt` (line by line), `key.tsv` and `check.md`. These are the earlier reads.
-- `r5465/`: `decryption.txt`, `key.tsv` and `check.md`. It has no reading page, because the earlier read gives patches only.
-- `r5463/second-read/`, `r5464-r5465/` and `r5425-r5430/`, the reads on our transcription:
-  - `reading.md`: the stretches that read, with an English translation;
-  - `decryption.txt`: our decode, row by row;
-  - `key.tsv`: our key, one row for each label;
-  - `channel.tsv`: the fitted table that the decode uses;
-  - `check.md`: what supports the read, and what does not.
-- The columns of `channel.tsv` differ between these folders. In `r5425-r5430/`, `weight` is the share of the label's signs, and `emission` is P(sign | letter). In the two second-read folders, `weight` is P(sign | letter), and `share_of_label` is the decode's share of the label's signs. Each `check.md` defines its own columns.
-- The `.tsv` files have no source-credit header of their own. This page and each `check.md` give their source.
-- [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows, in `transcription/`, and how to read it.
-- `sforza-1597-a-sealed-2026-11-12.tar.gpg`: our read of records 5425 to 5430, sealed on 12 November 2026.
-  - GnuPG encrypted it (symmetric, AES-256).
-  - We keep its passphrase. We will show it when the date of this read must be proven.
-  - Then anyone can decrypt it with `gpg --decrypt sforza-1597-a-sealed-2026-11-12.tar.gpg` and see what we held on this date.
-  - It holds an earlier read of these six records. The read in `r5425-r5430/` is a new one.
+Each folder contains a line-by-line `decryption.txt`, `key.tsv` and `check.md`.
+All except the [first R5465 reading](r5465/) also have a bilingual `reading.md`.
+The [transcription guide](TRANSCRIPTION.md) explains the [rows](transcription/) I used in the later readings.
+
+The later folders also include a fitted table. Check the column names before comparing them.
+
+| Table | `weight` | Other column |
+| --- | --- | --- |
+| [R5425 to R5430](r5425-r5430/channel.tsv) | Share of a label's occurrences | `emission` gives the probability of the sign given the letter |
+| [R5463](r5463/second-read/channel.tsv) and [R5464 with R5465](r5464-r5465/channel.tsv) | Probability of the sign given the letter | `share_of_label` gives the share of the label's occurrences in the reading |
+
+Each `check.md` defines its columns and credits the sources for the TSVs, which have no credit headers.
 
 ## Dates
 
-- We froze the reads on 12 November 2026, in our own records.
-- We committed the pages of the second reads and of records 5425 to 5430 on 13 November 2026.
-- The sealed file of 12 November 2026 holds an earlier read of records 5425 to 5430.
+The readings date to 12 November 2026. The second readings and the pages for R5425 to R5430 appeared here on 13 November 2026.
+
+The [sealed file](sforza-1597-a-sealed-2026-11-12.tar.gpg) preserves an earlier reading of R5425 to R5430 from 12 November 2026.
+It uses symmetric AES-256 encryption in GnuPG. When the passphrase is published to establish the date, the command is `gpg --decrypt sforza-1597-a-sealed-2026-11-12.tar.gpg`.
+
+[Back to top](#nine-sforza-chancery-letters-in-cipher)
 
 ## Credits
 
-- **The signs of the earlier reads** are the sign transcription of the cipher ledger (https://github.com/dbourdeau/cyphersolver, target `sforza1597`). Its maintainer made it from the DECODE images with his sign reader.
-  - Our files do not copy his token files. A reader needs them to follow our earlier decodes sign by sign.
-  - Record 5463: `targets/sforza1597/ctts/r5463_best/tokens.txt`.
-  - Record 5464: `targets/sforza1597/ctts/r5464_best/tokens.txt`.
-  - Record 5465: `targets/sforza1597/ctts/r5465_best/tokens.txt`.
-  - Records 5425 to 5430: `targets/sforza1597/ctts/a_best/tokens.txt`. `r5425-r5430/check.md` uses it as a cross-check.
-- **The signs of the other reads** are my own transcription of the DECODE images, in `transcription/`. No image is in this repository.
-- **The ledger's maintainer read part of record 5464 first.**
-  - His partial reading of 7 November 2026: by his count, 27% of the letters fall in words of four letters or more.
-  - His key found the main letters first.
-  - Our earlier key gives the same letter as his on 87% of the signs.
-- **He also saw fragments of record 5463 first:** "desideroso", "sperare" and "perche".
-- **The ledger applied our three earlier keys to its own tokens** (pull request 494). The shown shares of records 5463, 5464 and 5465 came out the same.
+Daniel Bourdeau first read part of R5464 on 7 November 2026.
+By his count, 27% of letters fell in words of at least four letters. He identified the main letter values.
+The first key here agrees with his on 87% of the signs. He also identified "desideroso", "sperare" and "perche" in R5463.
+
+[CypherSolver](https://github.com/dbourdeau/cyphersolver), target `sforza1597`, supplies his sign transcriptions from DECODE images.
+The first readings refer to these external files. Pull request 494 reproduced their coverage by applying the three keys to the catalogue's own tokens.
+
+| Record | External file |
+| --- | --- |
+| R5463 | `targets/sforza1597/ctts/r5463_best/tokens.txt` |
+| R5464 | `targets/sforza1597/ctts/r5464_best/tokens.txt` |
+| R5465 | `targets/sforza1597/ctts/r5465_best/tokens.txt` |
+| R5425 to R5430, comparison only | `targets/sforza1597/ctts/a_best/tokens.txt` |
 
 ## Source and terms
 
-DECODE, the database of historical ciphers of the DECRYPT project: records 5425 to 5430, 5463, 5464 and 5465. We also tried records 5437, 5443, 5444, 5445, 5447 and 5467. The documents are in the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. We thank the DECODE team and the Archivio di Stato di Milano.
+Thanks to DECODE, the database of historical ciphers of the DECRYPT project, and the Archivio di Stato di Milano.
+The DECODE records are 5425 to 5430, 5463, 5464 and 5465, with additional tests on 5437, 5443, 5444, 5445, 5447 and 5467.
+The archive holds the originals in Carteggio Sforzesco, cartella 1597. DECODE images are for research only. This repository contains no images.
 
-DECODE's images are for research use only. None is in this repository.
+[All collections](../README.md) · [Back to top](#nine-sforza-chancery-letters-in-cipher)

@@ -1,12 +1,24 @@
-# AGAD 1/338/0/1/1400: lecture
+<a name="agad-1338011400-lecture"></a>
 
-Code groups are read where `../numbers.md` gives a value. `[?word]` is a doubtful reading. Numbers that act as punctuation or nulls are left out, and the decryption keeps them.
+# AGAD 1/338/0/1/1400, French reading
+
+Nieśwież, 11 September 1756. Boeven reports bloodshed at Brest and a rival party's distribution of two hundred thousand francs.
+
+[English translation](translation.md) · [Letter](#letter) · [Brest](#brest) · [Money](#money) · [Postscript](#postscript)
+
+The [number table](../numbers.md) gives the evidence for the code groups.
+`[385]` remains unread. `[?word]` marks a doubtful reading.
+The [decryption](decryption_all.txt) retains punctuation numbers and nulls omitted here.
+
+## Letter
 
 Nieswiz, ce onze septembre mil sept cent cinquante six
 
 Monsieur,
 
 L'on apprend ici tous les jours des nouvelles fort tragiques des diétines de notre Lithuanie. De quel côté qu'on se tourne, l'on ne rencontre que des cadavres de gentilshommes massacrés à ces assemblées tumultueuses, qu'on mène aux grods et au Tribunal pour y être présentés, funeste suite de cette animosité qui déchire la République.
+
+<a name="brest"></a>
 
 Il y eut cette fois à Brest de Lithuanie, pour l'élection des nonces à la Diète générale, une diétine des plus tumultueuses. Tout y respiroit que rage, fureur et carnage. Frère contre frère, parent contre parent s'y déchaînoit avec la dernière inhumanité.
 
@@ -20,10 +32,16 @@ Une douzaine de gentilshommes, qui ne manqueront pas aussi de se rendre à Varso
 
 Ce turbulent prétend encore jusqu'à présent engager ce palatinat à une revue [385] de la noblesse, premier pas d'une confédération. Mais Mr Wereszczaka, enseigne de ce palatinat, soutenu de Mr le Palatin, s'y oppose fortement.
 
+<a name="money"></a>
+
 Tout ce remue-ménage provient de la libéralité du parti contraire, qui a répandu deux cent mille francs dans tous les palatinats et districts de Lithuanie. C'est pourquoi Mr le Palatin, prévoyant que la somme que nous étions sur le point de faire compter à ce palatinat n'effectueroit rien sur la noblesse déjà gagnée depuis longtemps par nos adversaires, a jugé à propos de ne la point hasarder inutilement.
 
 Je suis, Monsieur, votre très humble, très obéissant serviteur Boeven.
 
+<a name="postscript"></a>
+
 P. S. À Nowogrod il fut impossible d'engager la noblesse d'insérer la réhabilitation du Sr Abramowicz dans l'instruction des nonces, la plupart, qui a des procès au Tribunal, appréhendant que [?la Famille] ne lui fasse payer bien cher une telle démarche.
 
 Mr Oziemblowski, un des nonces illégitimement élus à Brest de Lithuanie, towarzysz de Mr le Palatin, a quitté le service militaire.
+
+[Transcription](transcription_all.txt) · [Decryption](decryption_all.txt) · [Three French letters](../README.md) · [Back to top](#agad-1338011400-french-reading)

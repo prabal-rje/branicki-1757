@@ -1,36 +1,39 @@
-# DECODE record 5463, second read: the stretches that read
+<a name="decode-record-5463-second-read-the-stretches-that-read"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE record 5463. One page. Italian, in cipher. No date and no addressee is read.
+# R5463, second reading of a letter on writing in cipher
 
-**This is a partial read from the ciphertext alone, not checked against a key. Twins of this size read .87 of the shown letters right (twin).** A twin is an artificial letter: real Italian, enciphered with a key of the same shape, then read by a simulated sign reader. No key sheet and no clear text checks this read. `check.md` gives what supports it and what does not.
+The writer asks for a letter in a very light cipher. He promises harder letters to follow and recommends long practice.
 
-This second read uses my own transcription of the DECODE images, in `../../transcription/`. The earlier read, in `../reading.md`, used the sign transcription of the cipher ledger's maintainer.
+[Marks](#marks) · [Summary](#summary) · [Italian and English](#italian-passages-and-english-translations) · [Names and places](#names-and-places) · [Notes](#notes) · [Credits](#credits)
 
-The notes of the ledger's maintainer give fragments of this letter: "desideroso", "sperare" and "perche".
+The [first reading](../reading.md) used Daniel Bourdeau's sign labels. This one uses [my transcription](../../transcription/R5463_p_signs.txt) of the single page.
+Bourdeau identified "desideroso", "sperare" and "perche".
+
+No surviving key or contemporary clear text confirms this partial reading from ciphertext.
+On [simulated letters](check.md) of this size, 87% of the displayed letters were correct.
+These tests use real Italian, a key of similar structure and a simulated sign reader.
 
 ## Marks
 
-- The shown form quotes `decryption.txt` exactly. A `·` is a sign with no shown letter, and `…` is a break in the transcription.
-- The Italian is our reading of the shown form. The word division is ours. It writes "v" where the decode has "u".
-- Letters in [brackets] are letters that we supply.
-- […] marks a gap: one or more signs with no shown letter, or a break.
-- [?word] marks a doubtful word. Where we change a shown letter, the shown form follows, for example (shown `tenti`).
-- In the shown form, `...` leaves out letters that do not read, and ` / ` is a row end.
-- "L05" is row L05 of the page in `decryption.txt` and in our transcription.
+- The first text column quotes [the decoded rows](decryption.txt). `·` marks a sign without a letter and `…` a break in the transcription.
+- A slash ends a row. Three points (`...`) omit text from the quotation.
+- I added word spaces in the Italian and use `v` for some instances of `u`.
+- Brackets enclose letters I supply. `[…]` marks a gap and `[?word]` a doubtful reading. Corrections retain the original form in parentheses.
+- `L05` refers to the same row in the transcription and the decoded text. An example of an original form is `tenti`.
 
-## What the stretches speak of
+<a name="what-the-stretches-speak-of"></a>
 
-The stretches speak of these things:
+## Summary
 
-- friendship and enmity, and the grace of God;
-- great obligations to a "magnificent" person, called "father";
-- a request for a letter written in a very light cipher, and letters a little more difficult to come;
-- practice in writing in cipher: no [?rule], but long practice and experience;
-- a man named Zohane Antonio da Pavia, who sets down [?rules] in writing.
+The writer contrasts friendship and enmity and speaks of the grace of God.
+He owes a great deal to a "magnificent" person he calls "father".
 
-We give these as our reading of the stretches, not as a checked summary of the letter.
+The passage on writing in cipher seems to say there is no substitute for practice and experience.
+The word for "rule" is uncertain. Zohane Antonio da Pavia appears to have set down some rules in writing.
 
-## The stretches
+<a name="the-stretches"></a>
+
+## Italian passages and English translations
 
 | Rows | Shown form | Italian | English |
 | --- | --- | --- | --- |
@@ -56,19 +59,26 @@ We give these as our reading of the stretches, not as a checked summary of the l
 | L33 to L35 | `facer` / `terequleinscriptoprego·iueforz` / `atiuederle` | fa certe [?regule] (shown `requle`) in scripto; prego[…]i ve forzati vederle | sets down certain [?rules] in writing; I beg you to make an effort to see them |
 | L36 to L37 | `honestomodoperin` / `tenderepiucose` | honesto modo per intendere piu cose | an honest way to understand more things |
 
+[Back to top](#r5463-second-reading-of-a-letter-on-writing-in-cipher)
+
 ## Names and places
 
-- Zohane Antonio da Pavia: L33. Row L01 shows "miser Zohane […]ntonio".
-- No other name and no date is read.
-- These names do not occur in the text of our letter model: "zohaneantonio" and "antoniodapauia" occur 0 times (real). "dapauia" occurs 2 times.
+L33 names Zohane Antonio da Pavia. L01 has "miser Zohane […]ntonio".
+The strings `zohaneantonio` and `antoniodapauia` occur 0 times in the language model's training text. `dapauia` occurs 2 times.
+The reading gives no other name, date or addressee.
 
 ## Notes
 
-- The text reads in stretches of sentences, in the chancery Italian of the dispatches. Rows L29 to L32 read less well.
-- **The earlier read and the second read.** The earlier read (`../reading.md`) showed "Antonio da Pa·ia", "che spero receuere", "solum per long·· exercitatione et perientia" and "honesto modo per intendere piu". The second read shows the same stretches, on another transcription and from fresh starts.
-- **The ledger's fragments.** Our second read shows "desidero·o" (L07), "spero" (L14) and "perche" (L05 and L20).
-- The letter model can write a word or a phrase that is common in the dispatches. So a single word proves little. Repeated words and long stretches are stronger.
+- **Chancery Italian.** Several passages form sentences. Rows L29 to L32 remain less clear.
+- **Independent transcriptions.** New random starts on different sign labels recovered four passages from the first reading.
+  They correspond to "Antonio da Pa·ia", "che spero receuere", "solum per long·· exercitatione et perientia" and "honesto modo per intendere piu".
+- **Bourdeau's fragments.** This reading gives "desidero·o" (L07), "spero" (L14) and "perche" (L05 and L20).
+
+The model can supply familiar words from the dispatches. Repetition and longer passages carry more weight than a single word.
 
 ## Credits
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: record 5463. The document is in the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE's images are for research use only. No DECODE image is in this repository.
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE (DECRYPT), [R5463](https://de-crypt.org/decrypt-web/RecordsView/5463).
+The DECODE images are for research use only and do not appear here.
+
+[Key](key.tsv) · [Checks](check.md) · [Nine Sforza letters](../../README.md) · [Back to top](#r5463-second-reading-of-a-letter-on-writing-in-cipher)

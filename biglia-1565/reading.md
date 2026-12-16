@@ -1,19 +1,27 @@
-# Biglia to Rome, December 1565 (letter 2): the stretches that read
+<a name="biglia-to-rome-december-1565-letter-2-the-stretches-that-read"></a>
 
-Milan, Veneranda Biblioteca Ambrosiana, Trotti 22, letter 2: fol. 7r, lines 33 to 45, and fol. 7v, lines 1 to 23. Italian, in cipher. No DECODE record is known for this letter.
+# Biglia to Rome, Italian passages and English translations
 
-Read from the ciphertext alone. I made these readings before the check against Brice Dudout's reading. The check compared letters, not these readings one by one. `check.md` gives the check.
+The writer speaks in the first person about a king, troops, affection and devotion.
+These passages come from a partial reading of letter 2, dated December 1565.
 
-**Marks.**
+[Passages](#italian-passages-and-english-translations) · [Names, places and dates](#names-places-and-dates)
 
-- The Italian quotes the shown read of `decryption.txt`. ` / ` is a line end; the words run on across lines.
-- Letters in [brackets] fill a gap of the shown read from the best start (the second part of `decryption.txt`). On artificial test letters, about one letter in seven of the best start is wrong.
-- `…` leaves out letters that do not read.
-- The spelling is the decode's: "fato" for "fatto" (done), "adeso" for "adesso" (now).
+Milan, Veneranda Biblioteca Ambrosiana, Trotti 22, fol. 7r, lines 33 to 45, and fol. 7v, lines 1 to 23.
+I know of no DECODE record for this letter.
 
-## The stretches
+I recovered these passages from ciphertext before [comparing letters](check.md) with Brice Dudout's reading.
+That comparison leaves individual interpretations open.
 
-| Folio and line | Italian (shown read) | English |
+- The Italian column quotes [the decryption](decryption.txt). A slash marks a line ending, even within a word. `…` omits unreadable text.
+- Brackets fill gaps from the best random start, given in the second part of the decryption. In simulations about one letter in seven from that start was wrong.
+- I retain spellings such as "fato" for "fatto" (done) and "adeso" for "adesso" (now).
+
+<a name="the-stretches"></a>
+
+## Italian passages and English translations
+
+| Folio and line | Italian | English |
 | --- | --- | --- |
 | 7r 33 | "mal principio" | a bad beginning |
 | 7r 34 to 35 | "adeso" … "le riceua in loco de amore / uole ricordo e ne le rendo" | now … [that he] receive them as a loving reminder, and I return them … |
@@ -42,17 +50,21 @@ Read from the ciphertext alone. I made these readings before the check against B
 | 7v 20 | "mai sera el consentire" | the consent will never be |
 | 7v 21 | "la sia contra" | that it be against |
 | 7v 22 | "seruitore molti deuoti" | servant … devoted |
-| 7v 23 | "di ·ecembre del" | of December, of [the year]. The gap is d or f, which write the same digit. The best start gives f ("fecembre"); I read d by sense. |
+| 7v 23 | "di ·ecembre del" | of December, of [the year]. The same digit can give d or f. I read d from context. |
 
-The letter speaks in the first person. It joins words of devotion and affection with numbers of troops and the king. This describes my read, not the letter's content.
+[Back to top](#biglia-to-rome-italian-passages-and-english-translations)
 
 ## Names, places and dates
 
-- **Dates:** "di ·ecembre del" (7v 23), of December. The best start gives "fecembre": d and f write the same digit. "ieri" (yesterday, 7v 11).
-- **Titles and persons:** "el re" (the king, 7r 45). No personal name reads.
-- **Places:** none reads.
-- **Troops:**
-  - "milia fanti" (7r 45);
-  - "[d]ue mila cauali" (7v 1);
-  - "li capi di ss[e] fanti" (7v 3 to 4);
-  - "li fanti" and "li cauali" (7v 4).
+The last line (7v 23) gives "di ·ecembre del". The best start yields "fecembre".
+The passage "ieri" (7v 11) means yesterday. The title "el re" (7r 45) means the king.
+No personal or place name is legible.
+
+| Troops | Folio and line |
+| --- | --- |
+| "milia fanti" | 7r 45, continuing onto 7v 1 |
+| "[d]ue mila cauali" | 7v 1 |
+| "li capi di ss[e] fanti" | 7v 3 to 4 |
+| "li fanti" and "li cauali" | 7v 4 |
+
+[Biglia to Rome](README.md) · [Comparison](check.md) · [Back to top](#biglia-to-rome-italian-passages-and-english-translations)

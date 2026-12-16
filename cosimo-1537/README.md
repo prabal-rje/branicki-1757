@@ -1,57 +1,91 @@
-# Cosimo I de' Medici to Agnolo Niccolini, 1537 to 1539: the cipher passages
+<a name="cosimo-i-de-medici-to-agnolo-niccolini-1537-to-1539-the-cipher-passages"></a>
 
-Cosimo I de' Medici, Duke of Florence, writes to his envoy Agnolo Niccolini. The letters run from December 1537 to August 1539. Their secret passages are in a number cipher with no spaces between the codes. Two systems occur.
+# Cosimo I de' Medici to Agnolo Niccolini, 1537 to 1539
 
-| Letters | System | State |
+Cosimo, Duke of Florence, wrote to his envoy about papal taxes, a marriage alliance and the arrest of Biagio della Campana.
+The cipher passages in 19 letters use two systems of numbers without spaces.
+
+[Letters](#what-the-letters-say) · [Coverage](#coverage-and-counts) · [Files](#files) · [Credit](#credit)
+
+| Period | Records | How to read them |
 | --- | --- | --- |
-| R4034 to R4038 (December 1537 to March 1538) | the earlier system | from key (the archive's key table, DECODE record R4033) |
-| R4039, R4041 to R4050, R4052 to R4054 (October 1538 to August 1539) | the main system | from ciphertext; not checked against a key |
-| R4040 | another system, with too few codes | too small |
-| R4051 | no cipher | – |
+| December 1537 to March 1538 | R4034 to R4038 | The archive's key table [R4033](https://de-crypt.org/decrypt-web/RecordsView/4033) gives the values. An earlier reconstruction from ciphertext agrees on 16 of 17 codes. |
+| October 1538 to August 1539 | R4039, R4041 to R4050, R4052 to R4054 | The main key comes from ciphertext. R4033 belongs to the earlier system, so it cannot check this key. |
 
-- **The earlier system.** The rows show the key table's own values. A read from ciphertext, made before, agrees with the archive's key table on 16 of 17 codes. The key of that read is `key-earlier.tsv`.
-- **The main system** is not checked against a key. The archive's key table is for the earlier system.
-
-The rows come from my own transcription of the DECODE images. The word cuts in the rows are mine. Each English gloss gives the sense of the letter as far as the decoded rows carry it. The key table is cited, not copied.
+R4040 uses a third system and has too few codes for a reading. R4051 has no cipher.
+I transcribed the rows from DECODE images and supplied word boundaries. The English summaries follow the legible parts of each letter.
 
 ## What the letters say
 
-- **4 October 1538 (R4039), the longest passage.** A marriage alliance and "the matter of the wife". Cosimo's intention "has always been the same". He sends a copy of a letter to cut off the negotiation entirely. He warns Niccolini about a man who is not to be trusted: he fears to lose "his penitentiary", and he acted against Duke Alessandro and against Cosimo. Cosimo would speak of a wife only as far as "His Majesty" commanded.
-- **10 October 1538 (R4041).** Short pieces: "this negotiation", "the matter of Giulio", "ridiculous and frivolous causes".
-- **28 October 1538 (R4042).** Short pieces: "Don Giovanni", an examination, men "sent to Spain", news, "a most noble person".
-- **17 November 1538 (R4046).** An order to watch "the movements, orders and plans" of certain people.
-- **18 January 1539 (R4047).** A papal "motu proprio" that "would turn to our great advantage, more than theirs". Cosimo wants to act "at the right time and place", and to make the other side feel "a great suspicion".
-- **9 February 1539 (R4048).** "Those ministers" and "Francesco Valori".
-- **28 February 1539 (R4049).** A short note on where "Signor Stefano da Palestrina" is; "Ugolino"; a journey to Pisa; "the ambassadors".
-- **22 May 1539 (R4052).** "A great accident"; the rest is broken.
-- **11 August 1539 (R4054), the second longest passage.** The arrest of one Biagio della Campana, a companion of "the sons of Bartolomeo Valori". He was taken and examined two years before, condemned and sent to the fortress of Pisa, and later freed. The passage names "my mother", Gian Francesco da Mantova, de' Mar[z]i, "his most reverend lordship" and Giulio, "the natural son of Duke Alessandro". Something went on "without my knowledge". Biagio was caught when he had left the city, probably for Rome. The passage fits the affair of Biagio della Campana that Luigi Alberto Ferrai printed in 1882. One verb, "auel[en]are" ("to poison"), is a restoration. The record page gives the sources and the limits.
-- **The other letters of the main system** (R4043, R4044, R4045, R4050, R4053) have short passages. The reading shows only fragments of them.
-- **The earlier system, read with the key table:**
-  - **17 December 1537 (R4034).** The tithes. Cosimo asks that the state be spared for now, as it is exhausted by such an exaction. Niccolini is to draw the matter out, with no offer, because time can bring much advantage. The King of France and the Emperor's mind toward Italy are named.
-  - **24 December 1537 (R4035), in part.** His Holiness; to proceed in this business as the prince does at Genoa.
-  - **8 February 1538 (R4036).** Only one row reads, in part.
-  - **16 February 1538 (R4037).** The two papal tithes on Florence. Cosimo will act as Prince Doria acts for the city of Genoa. A proposal: half of the two tithes, one raised now and one a year later, by a Florentine commissioner whom His Holiness appoints. Church censures and an interdict are named.
-  - **4 March 1538 (R4038).** Niccolini is to accept the extension, and to seek a better condition.
+### The papal tithes
 
-## The numbers
+| Date | Letter | Reading |
+| --- | --- | --- |
+| 17 December 1537 | [R4034](records/r4034.md) | Florence cannot bear another levy. Cosimo tells Niccolini to draw out the talks without making an offer. He mentions the King of France and the Emperor's intentions towards Italy. |
+| 24 December 1537 | [R4035](records/r4035.md) | Fragments mention His Holiness and proceeding as the prince does at Genoa. |
+| 8 February 1538 | [R4036](records/r4036.md) | Part of one row survives in the reading. |
+| 16 February 1538 | [R4037](records/r4037.md) | Cosimo follows Prince Doria's example in Genoa. He offers half the two papal tithes, one now and one a year later. A Florentine commissioner appointed by the Pope would collect them. The letter mentions church censures and an interdict. |
+| 4 March 1538 | [R4038](records/r4038.md) | Niccolini should accept the extension and seek better terms. |
 
-| Measure | Value |
-| --- | ---: |
-| Main system, 13 of its 14 letters: code tokens that show a letter or a word (not a share that is right) | .865 of 4,726 |
-| Main system: codes that the reading shows | 21: 20 letter codes for 18 letters, and 1 word code |
-| Earlier system, the key table: code tokens that the table holds | .886 to .978, by letter |
+### The marriage negotiations
+
+**[R4039](records/r4039.md), 4 October 1538.** In the longest passage, Cosimo insists his intention in "the matter of the wife" has always been the same.
+He sends a copy of a letter to end the negotiations. He would discuss a wife only as far as "His Majesty" commanded.
+
+Cosimo warns Niccolini against a man who fears losing "his penitentiary".
+The man had acted against both Duke Alessandro and Cosimo.
+
+| Date | Letter | Other passages |
+| --- | --- | --- |
+| 10 October 1538 | [R4041](records/r4041.md) | "This negotiation", "the matter of Giulio" and "ridiculous and frivolous causes" |
+| 28 October 1538 | [R4042](records/r4042.md) | Don Giovanni, an examination, men "sent to Spain", news and "a most noble person" |
+| 17 November 1538 | [R4046](records/r4046.md) | Orders to watch "the movements, orders and plans" of certain people |
+| 18 January 1539 | [R4047](records/r4047.md) | A papal *motu proprio* "would turn to our great advantage, more than theirs". Cosimo wants to act "at the right time and place" and arouse "a great suspicion" on the other side. |
+| 9 February 1539 | [R4048](records/r4048.md) | "Those ministers" and "Francesco Valori" |
+| 28 February 1539 | [R4049](records/r4049.md) | The whereabouts of Signor Stefano da Palestrina, Ugolino, a trip to Pisa and "the ambassadors" |
+| 22 May 1539 | [R4052](records/r4052.md) | The last two rows may refer to "a great accident". Only a few other words are legible. |
+
+Only short fragments are legible in [R4043](records/r4043.md), [R4044](records/r4044.md), [R4045](records/r4045.md), [R4050](records/r4050.md) and [R4053](records/r4053.md).
+
+### The arrest of Biagio della Campana
+
+**[R4054](records/r4054.md), 11 August 1539.** Cosimo describes Biagio as a companion of "the sons of Bartolomeo Valori".
+Two years earlier, the authorities had arrested and questioned him, sentenced him and sent him to the fortress of Pisa.
+He later went free. Officials caught him again after he left the city, probably for Rome.
+
+This second-longest passage names "my mother", Gian Francesco da Mantova, de' Mar[z]i, "his most reverend lordship" and Giulio, "the natural son of Duke Alessandro".
+Cosimo says something happened "without my knowledge".
+
+The account fits the affair Luigi Alberto Ferrai described in 1882.
+The word `auel[en]are` ("to poison") includes a restoration. The [record](records/r4054.md) gives the sources and the letters behind it.
+
+[Back to top](#cosimo-i-de-medici-to-agnolo-niccolini-1537-to-1539)
+
+<a name="the-numbers"></a>
+
+## Coverage and counts
+
+| System | Coverage |
+| --- | --- |
+| Earlier | The key table covers 88.6% to 97.8% of the tokens, depending on the letter. |
+| Main | In 13 of the 14 letters, 86.5% of 4,726 tokens have a letter or word. The reading gives values for 21 of the 89 codes. Twenty represent 18 letters and one stands for *che*. |
+
+Coverage counts tokens with proposed values. There is no independent accuracy figure for the main system.
 
 ## Files
 
-- `records/r<number>.md`: one page for each letter with a reading (19 of 21): what it says, the rows as read, and the state.
-- `key-main.tsv`: my own key of the main system, from ciphertext: each code, its value, its count and its doubt. Its counts differ a little from the 4,726 code tokens of the reading.
-- `key-earlier.tsv`: my own key of the earlier system, from ciphertext, made before the key table was used.
-- [`TRANSCRIPTION.md`](TRANSCRIPTION.md): my own transcription of the cipher rows, in `transcription/`, and how to read it.
+- [Record pages](records/) pair the deciphered rows with English summaries.
+- [Main key](key-main.tsv) lists values, counts and uncertainties. Its counts sum to 4,719 tokens. The reading counts 4,726.
+- [Earlier key](key-earlier.tsv) records the reconstruction made before consulting R4033.
+- The [transcription guide](TRANSCRIPTION.md) explains the [cipher rows](transcription/).
 
 ## Credit
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: records R4034 to R4054, and R4033 (the key table). Each record page links its DECODE record.
-- **The archive:** Florence, Archivio Niccolini di Camugliano, Fondo antico 214, inserto 1.
-- **DECODE's record pages:** https://de-crypt.org/decrypt-web/RecordsView/ followed by the record number, for example https://de-crypt.org/decrypt-web/RecordsView/4039.
+Archivio Niccolini di Camugliano, Florence, Fondo antico 214, inserto 1.
+[DECODE](https://de-crypt.org/decrypt-web/RecordsView/) records R4034 to R4054 and key table R4033, part of the DECRYPT project.
+Each record links to its source, for example [R4039](https://de-crypt.org/decrypt-web/RecordsView/4039).
 
-DECODE's images are for research use only. They may not be redistributed or published without permission from the archive. No DECODE image is in this repository. The cipher rows in `transcription/` are my own transcription of the DECODE images.
+The archive's key table and images remain with their sources.
+DECODE images are for research use. Publication or redistribution requires the archive's permission.
+
+[All collections](../README.md) · [Back to top](#cosimo-i-de-medici-to-agnolo-niccolini-1537-to-1539)

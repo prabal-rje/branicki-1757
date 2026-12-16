@@ -1,24 +1,29 @@
-# Guastalla, 24 September 1717: reading
+<a name="guastalla-24-september-1717-reading"></a>
 
-Antonio Ferdinando Gonzaga, Duke of Guastalla, to a correspondent who is not named. Biblioteca Estense Universitaria, Autografoteca Campori, Lettera A, "Antonio Ferdinando, duca di Guastalla", cc. 15-16.
+# Guastalla, 24 September 1717, Italian reading
 
-Italian: in the clear at the start and the end, and in cipher between them.
+Antonio Ferdinando Gonzaga, Duke of Guastalla, writes to an unnamed correspondent.
+The letter opens and closes in clear Italian. The 23 numbered clauses are in cipher.
 
-**Marks.**
+[English](translation.md) · [Clear opening](#clear-opening) · [Deciphered passage](#deciphered-passage) · [Clear closing](#clear-closing) · [Notes](#notes)
 
-- A code group is shown with its number, such as [2]. Where context gives a sense, the sense follows after "=".
-- `[?]` marks a doubtful word or letter.
-- Words in brackets are restored from context. The key did not give them.
-- The reading keeps the writer's spelling where the key gives it.
-- The writer's spaces do not always fall between words. Word division and punctuation are mine.
+Biblioteca Estense Universitaria, Autografoteca Campori, Lettera A, "Antonio Ferdinando, duca di Guastalla", cc. 15-16.
+
+I kept the spelling given by the [key](key.tsv) and supplied punctuation and word divisions.
+The writer sometimes puts spaces inside words.
+
+- `[2 = che]` gives a code and its likely value in context. A number alone is unread.
+- `[?]` marks a doubtful letter or word. Other words in brackets come from context.
 
 ## Clear opening
 
 Ricevo il gradito di Lei foglio di 15 corrente, dal quale
 
-## Cipher text
+<a name="cipher-text"></a>
 
-The numbers match the clauses of `translation.md`. Page breaks fall inside clauses 6, 14 and 20.
+## Deciphered passage
+
+The clause numbers match the [English translation](translation.md). Page breaks fall inside clauses 6, 14 and 20.
 
 1. in sostanza vedo [2 = che] era ritornato da' suoi beni il [12]e[11]e Trauston [?Trautson],
 2. [12]s'attendevano la seguente settimana; li [12]q[10]e [1 = e] [11]o Starhemberg [12] Tra[20]s
@@ -54,6 +59,13 @@ The numbers match the clauses of `translation.md`. Page breaks fall inside claus
 
 ## Notes
 
-- "Trauston" and "Starhemberg" read as names. They match ministers at the imperial court in 1717: Prince Trautson and a Count Starhemberg. I have not checked this in print.
-- The code groups for names and titles stay conjectures.
-- Doubtful passages: page 1 line 15 ("r[?]aie"), page 3 line 4 ("riflesic[14]e i [1] risc[14]na e re [12]"), and page 4 line 9 ("incororga").
+"Trauston" and "Starhemberg" may refer to Prince Trautson and a Count Starhemberg, ministers at the imperial court in 1717.
+I have no confirmation in print. Codes for names and titles remain conjectural.
+
+| Page | Line | Doubtful passage |
+| --- | --- | --- |
+| 1 | 15 | `r[?]aie` |
+| 3 | 4 | `riflesic[14]e i [1] risc[14]na e re [12]` |
+| 4 | 9 | `incororga` |
+
+[Collection guide](README.md) · [Back to top](#guastalla-24-september-1717-italian-reading)

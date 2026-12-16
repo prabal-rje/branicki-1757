@@ -1,29 +1,31 @@
-# DECODE record 5464: the stretches that read
+<a name="decode-record-5464-the-stretches-that-read"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE record 5464. Two pages. Italian, in cipher. No date, sender or addressee is read.
+# R5464, first reading of a proposal for a defensive league
 
-**These are partial reads from the ciphertext alone.** No key sheet and no clear text checks them. `check.md` gives what supports them and what does not.
+The writer describes a league in which the Pope takes part. Each side would have to send troops to serve the other.
 
-The ledger's maintainer read fragments of this letter first, for example "sempre desiderat amici" and "facto stamatina tornare".
+[Summary](#summary) · [Italian and English](#italian-passages-and-english-translations) · [Names and places](#names-and-places)
 
-**Marks.**
+<a name="what-the-stretches-speak-of"></a>
 
-- The Italian is our reading of the decode in `decryption.txt`. It writes "v" where the decode has "u".
-- Letters in [brackets] are letters that we supply.
-- [?] marks a doubtful word. Where we change a shown letter, the shown form follows, for example (shown `napole`).
-- `...` leaves out letters that do not read.
-- Page 1 line n is line n of the ledger's token file. Page 2 line n is its line 50 + n.
+## Summary
 
-## What the stretches speak of
+The two pages discuss friendship, goodwill and an alliance by marriage.
+The writer says the documents must remain secret, refers to the king and mentions a return to Milan.
+No date, sender, addressee or personal name emerges from this reading.
 
-- friendship, goodwill and an alliance by marriage;
-- a league for the defence of the states, in which the Pope takes part;
-- troops of each side, bound to serve the other;
-- the secrecy of the writings;
-- the king;
-- a return to Milan.
+No surviving key or contemporary clear text confirms this partial reading from ciphertext.
+Daniel Bourdeau first read fragments including "sempre desiderat amici" and "facto stamatina tornare".
+Compare the [joint reading with R5465](../r5464-r5465/reading.md#record-5464) and the [tests](check.md).
 
-## The stretches
+<a name="the-stretches"></a>
+
+## Italian passages and English translations
+
+For page 1, line numbers match [Bourdeau's token file](../README.md#credits). For page 2, add 50 to find the corresponding line.
+I use `v` for some instances of `u` in [the decoded rows](decryption.txt).
+Brackets supply letters, `[?]` marks a doubtful word and `...` omits unreadable text.
+Corrections retain the original form in parentheses, for example (shown `napole`).
 
 | Page, lines | Italian | English |
 | --- | --- | --- |
@@ -43,10 +45,15 @@ The ledger's maintainer read fragments of this letter first, for example "sempre
 
 ## Names and places
 
-- el papa (the Pope): page 1, line 20.
-- el re (the king): page 1, line 34; page 2, lines 6, 11, 20, 23 and 30.
-- Milano: page 2, lines 25 to 26 and 28.
-- [?]Napoli (Naples): page 2, line 26, shown `napole`.
-- la liga (the league): page 1, line 43.
+| Reading | Page 1 | Page 2 |
+| --- | --- | --- |
+| el papa (the Pope) | 20 | |
+| el re (the king) | 34 | 6, 11, 20, 23, 30 |
+| Milano | | 25 to 26, 28 |
+| [?]Napoli (Naples), shown `napole` | | 26 |
+| la liga (the league) | 43 | |
 
-No date and no name of a person is read.
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE (DECRYPT), [R5464](https://de-crypt.org/decrypt-web/RecordsView/5464).
+The DECODE images are for research use only and do not appear here.
+
+[Key](key.tsv) · [Checks](check.md) · [Nine Sforza letters](../README.md) · [Back to top](#r5464-first-reading-of-a-proposal-for-a-defensive-league)

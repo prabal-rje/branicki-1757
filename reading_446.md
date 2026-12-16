@@ -1,6 +1,15 @@
-# AGAD 1/338/0/1/446: lecture
+<a name="agad-133801446-lecture"></a>
 
-Code groups are read where `letters/numbers.md` gives a value. `[480]` is a code group that stays open, and `[?word]` is a doubtful reading. A word in square brackets is supplied. Numbers that act as punctuation or nulls are left out, and the decryption keeps them.
+# Branicki to Potocki, 22 March 1757, French reading
+
+Jan Klemens Branicki asks Antoni Potocki to join him in publishing a manifesto.
+He switches to cipher to discuss an envoy's conduct and the movements of Russian troops.
+
+[Opening](#en-clair) · [Cipher passage](#en-chiffre) · [Closing](#en-clair-1) · [English translation](translation_446.md) · [AGAD 1/338/0/1/446](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28224155)
+
+The [number table](letters/numbers.md) gives the evidence for each expansion.
+`[480]` marks an unresolved code, `[?Stolnik]` a proposed reading and `[de]` a supplied word.
+The [line-by-line decryption](decryption_446.txt) retains the punctuation codes and nulls omitted here.
 
 À Bialystok, ce 22 mars 1757.
 
@@ -47,3 +56,5 @@ D'ailleurs cet officier vient de quitter le service de la République, ce qu'il 
 Les discours que Madame la Castellane a tenus sur mon compte et les démarches qui se font en conséquence me dispensent de tous les ménagements ultérieurs.
 
 Je ne mande aucune nouvelle à Votre Excellence, sachant que ses autres correspondants ne les lui laissent point ignorer. En demandant la continuation de son amitié, je lui offre toute l'étendue de la mienne et les assurances de l'attachement respectueux avec lequel j'ai l'honneur d'être, Monseigneur, de Votre Excellence le très humble et très obéissant serviteur, Comte Branicki.
+
+[Transcription](transcription_446.txt) · [Clear passages](clear_446.txt) · [Key](key.tsv) · [Related letters](letters/README.md) · [Back to top](#branicki-to-potocki-22-march-1757-french-reading)

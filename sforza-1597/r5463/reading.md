@@ -1,30 +1,31 @@
-# DECODE record 5463: the stretches that read
+<a name="decode-record-5463-the-stretches-that-read"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE record 5463. One page. Italian, in cipher. No date, sender or addressee is read.
+# R5463, first reading of a letter on writing in cipher
 
-**These are partial reads from the ciphertext alone, not checked against a key.** No key sheet and no clear text checks them. `check.md` gives what supports them and what does not.
+The writer speaks of a lord's wishes, letters to come and an assurance.
+Lines 27 and 28 point to "long practice and experience".
 
-The ledger's maintainer saw fragments of this letter first: "desideroso", "sperare" and "perche".
+[Summary](#summary) · [Italian and English](#italian-passages-and-english-translations) · [Notes](#notes)
 
-**Marks.**
+<a name="what-the-stretches-speak-of"></a>
 
-- The shown form quotes the decode. It leaves out the signs that the decode takes as nulls. `decryption.txt` shows those signs as `·`.
-- The word division is ours. It can write "v" where the decode shows "u".
-- Letters in [brackets] are letters that we supply.
-- [?] marks a doubtful word.
-- `...` leaves out letters that do not read. A `/` is a line end.
-- Line n is line n of the ledger's token file.
+## Summary
 
-## What the stretches speak of
+The fragments preserve sentences in chancery Italian, but the writer's full purpose remains unclear.
+This single page gives no secure date, sender or addressee. No surviving key or contemporary clear text confirms this partial reading from ciphertext.
 
-The topic is not clear. The stretches speak of these things:
+Daniel Bourdeau first identified "desideroso", "sperare" and "perche".
+Compare the [second reading](second-read/reading.md) on a separate transcription and the [tests of competing keys](check.md).
 
-- a lord's wish;
-- letters to come;
-- an assurance;
-- long practice and experience.
+<a name="the-stretches"></a>
 
-## The stretches
+## Italian passages and English translations
+
+Line numbers follow [Bourdeau's token file](../README.md#credits).
+The quotations omit signs treated as nulls in [the decoded rows](decryption.txt), where `·` marks a sign without a letter.
+
+I added word spaces and sometimes write `v` for `u`. Brackets supply letters. `[?]` marks a doubtful word.
+Three points omit unreadable text and a slash marks a line break.
 
 | Lines | Shown form | Word division | English |
 | --- | --- | --- | --- |
@@ -56,7 +57,11 @@ The topic is not clear. The stretches speak of these things:
 
 ## Notes
 
-- The text reads in stretches of sentences, in the chancery Italian of the dispatches.
-- **The name** "Antonio da Pa·ia" is a guess. The gap can stand for any letter. "Pavia" is one fit.
-- **Lines 38 and 39** show almost nothing. They can be a closing, a date or a signature.
-- **The ledger's fragments.** Our read shows "desidero·o" (line 7), "spero" (line 14) and "perche" (lines 5 and 20).
+- **Line 33.** Any letter could fill the gap in "Antonio da Pa·ia". "Pavia" fits.
+- **Lines 38 and 39.** Little is legible. The lines could contain a closing, a date or a signature.
+- **Bourdeau's fragments.** This reading gives "desidero·o" (line 7), "spero" (line 14) and "perche" (lines 5 and 20).
+
+Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597. DECODE (DECRYPT), [R5463](https://de-crypt.org/decrypt-web/RecordsView/5463).
+The DECODE images are for research use only and do not appear here.
+
+[Key](key.tsv) · [Checks](check.md) · [Nine Sforza letters](../README.md) · [Back to top](#r5463-first-reading-of-a-letter-on-writing-in-cipher)

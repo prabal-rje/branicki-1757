@@ -1,31 +1,65 @@
-# Johan Adler Salvius to Axel Oxenstierna, Lubeck, 27 June 1633
+<a name="johan-adler-salvius-to-axel-oxenstierna-lubeck-27-june-1633"></a>
 
-Riksarkivet (Stockholm), Oxenstiernska samlingen E 708. Target record: `DECODE R4339` (`Oxenstiernska_samlingen_E_708-2`, dated "Datum Lubeck den 27. Junij Stil. vet. Ao 1633", signed `JAS`, 4 pages, completely unglossed).
+# Johan Adler Salvius to Axel Oxenstierna, Lübeck, 27 June 1633
 
-- **State:** from key (1633 two-digit homophonic alphabet `12` to `82`, 16-code null block `84` to `99`, and 13 core nomenclator/function codes extracted strictly from contemporary interlinear glosses on sibling records `R4338` [8/18 June 1633] and `R4340` [15 August 1633], then tested blind on unglossed `R4339`).
-- **Prior work:** Tracked on CypherSolver (`targets/oxenstierna1633`, catalogue item 207) as not solved ("text not obtained; Still open: Everything"). Brice Dudout (PR #569, 14 November 2026) identified Johan Adler Salvius as probable writer from the Riksarkivet volume listing; no transcription, key, or decode existed.
-- **Catalogue correction:** `DECODE R4341` is dated Stockholm, `1/11 February 1635` (signed `JAS`) and uses a separate 1635 nomenclator, correcting DECODE's dating of all four E 708 records to 1646 and CypherSolver's grouping of all four under June 1633.
+A Latin postscript reports a proposal for a complete break with Sweden.
+Contemporary notes in two related letters supply the key to all 15 alphabetic cipher passages in this one.
 
-## Summary of result
+[Read the passages](reading.md) · [Findings](#reading-the-15-cipher-passages) · [Dates](#dates-and-attribution) · [Limits](#limits) · [Files](#files) · [Credit](#credit)
 
-- **15 of 15** two-digit alphabetical cipher runs in unglossed `R4339` are decoded: `liws`, `obscure`, `ambigue`, `videntur`, `dilation`, `balance`, `condolera`, `denigrera`, `ambiguum`, `Lebzelters`, `incuriosus`, `prevenire`, `gener`, `aurem`, and `separationem`.
-- **Zero-leakage blind test:** glossed codes from `R4338 + R4340` alone directly cover `93` of `137` two-digit tokens (`67.9%`) in `R4339`. Under an automatic `+/-2` contiguous-block rule with zero tuning on `R4339`, the decode beats 1,000 exact letter-permutation nulls at `Z = +5.57` sigma (`Z = +5.95` sigma on the full 1633 key).
+Riksarkivet, Stockholm, **Oxenstiernska samlingen E 708**, DECODE [R4339](https://de-crypt.org/decrypt-web/RecordsView/4339) (`Oxenstiernska_samlingen_E_708-2`).
+The four pages carry no interlinear decipherment. The dateline reads "Datum Lubeck den 27. Junij Stil. vet. Ao 1633" (Old Style).
+The signature is `JAS`.
 
-## Files
+<a name="summary-of-result"></a>
 
-- `key.tsv`: complete 1633 two-digit homophonic alphabet, null block, and 13 core nomenclator/function codes with witness attestations.
-- `transcription_r4339.txt`: my transcription of all 15 unglossed two-digit cipher runs in `R4339`.
-- `reading.md`: full table of all 15 decoded runs, surrounding Swedish/Latin text, English translation, and historical summary.
-- `check.md`: blind statistical validation against 1,000 letter-permutation nulls on an independent classical Latin character 4-gram model.
+## Reading the 15 cipher passages
+
+The [Swedish and Latin passages](reading.md) discuss delay, a counterweight to Sweden and the death of Gustavus Adolphus.
+The 15 groups yield *liws*, *obscure*, *ambigue*, *videntur*, *dilation*, *balance*, *condolera*, *denigrera*, *ambiguum*, *Lebzelters*, *incuriosus*, *prevenire*, *gener*, *aurem* and *separationem*.
+
+### How the key transfers
+
+I took values from interlinear glosses on [R4338](https://de-crypt.org/decrypt-web/RecordsView/4338) (8/18 June 1633) and [R4340](https://de-crypt.org/decrypt-web/RecordsView/4340) (15 August 1633).
+Several numbers stand for the same letter. The alphabet lies between 12 and 82, and the 16 numbers from 84 to 99 are nulls.
+The [key](key.tsv) also lists 13 codes for names, words and grammatical forms.
+
+In the held-out letter R4339, the glosses alone cover **93 of 137 two-digit tokens (67.9%)**.
+The table assigns 32 more by their position in a block and 12 by the null range.
+For example, `29.51.59.16.93` gives *liws* ("light"). The last number contributes no letter.
+
+The [Latin test](check.md) used a fixed ±2 rule to extend values to neighbouring codes.
+The result scored 5.57 standard deviations above 1,000 shuffled keys. The full 1633 key scored 5.95 above the mean.
+
+## Dates and attribution
+
+Brice Dudout identified Salvius as the likely writer from the Riksarkivet volume listing on 14 November 2026.
+At that point [CypherSolver](https://github.com/dbourdeau/cyphersolver), catalogue 207, target `targets/oxenstierna1633`, listed no transcription, key or reading.
+
+DECODE groups all four records under 1646. CypherSolver grouped them under June 1633.
+The dates on the letters distinguish the June and August correspondence from [R4341](https://de-crypt.org/decrypt-web/RecordsView/4341).
+That letter, also signed `JAS`, dates from Stockholm, 1/11 February 1635, and uses a separate nomenclator.
 
 ## Limits
 
-- Roughly 18 rare 4-digit nomenclator codes in `R4339` that do not appear in the glosses of `R4338` or `R4340` (for example `828`, `2523`, `2066 1/2`, `2320`, `2888`, `3841`) and two trailing numbers (`20.18`) after `aurem` stay open and are left bracketed.
-- No DECODE image is copied here.
+About 18 rarer codes in R4339 have no gloss in R4338 or R4340.
+They include `828`, `2523`, `2066 1/2`, `2320`, `2888` and `3841`.
+Two numbers after *aurem*, `20.18`, also remain open. Brackets mark these gaps.
+
+## Files
+
+- [Key](key.tsv) gives the alphabet, nulls and other codes with the evidence for each.
+- [Transcription](transcription_r4339.txt) gives my reading of all 15 two-digit runs.
+- [Reading](reading.md) pairs each sequence with its Swedish or Latin context and explains the main passages in English.
+- [Checks](check.md) compare both keys with 1,000 permutations under a classical Latin 4-gram model.
 
 ## Credit
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: records `R4338`, `R4339`, `R4340`, `R4341` (`https://de-crypt.org/decrypt-web/RecordsView/<n>`).
-- **Archive:** Riksarkivet (Stockholm), Oxenstiernska samlingen E 708.
-- **Database reference:** Mihály Héder and Beáta Megyesi, "The DECODE Database of Historical Ciphers and Keys: Version 2", HistoCrypt 2022, https://doi.org/10.3384/ecp188397.
-- **Prior note credited:** Brice Dudout (`dbourdeau/cyphersolver`, PR #569, identifying Salvius).
+Riksarkivet, Stockholm, Oxenstiernska samlingen E 708. **[DECODE](https://de-crypt.org/decrypt-web/RecordsView/)** (DECRYPT), [R4338](https://de-crypt.org/decrypt-web/RecordsView/4338), [R4339](https://de-crypt.org/decrypt-web/RecordsView/4339), [R4340](https://de-crypt.org/decrypt-web/RecordsView/4340), [R4341](https://de-crypt.org/decrypt-web/RecordsView/4341).
+The images remain with DECODE. Brice Dudout proposed the attribution in [CypherSolver contribution 569](https://github.com/dbourdeau/cyphersolver/pull/569).
+
+DECODE records use the address `https://de-crypt.org/decrypt-web/RecordsView/<n>`, where `<n>` is the record number.
+
+Mihály Héder and Beáta Megyesi, ["The DECODE Database of Historical Ciphers and Keys: Version 2"](https://doi.org/10.3384/ecp188397), HistoCrypt 2022.
+
+[All collections](../README.md) · [Back to top](#johan-adler-salvius-to-axel-oxenstierna-lübeck-27-june-1633)

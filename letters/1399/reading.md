@@ -1,6 +1,16 @@
-# AGAD 1/338/0/1/1399: lecture
+<a name="agad-1338011399-lecture"></a>
 
-Code groups are read where `../numbers.md` gives a value. `[?word]` is a doubtful reading, and `[195]` is a code group that stays open. Numbers that act as punctuation or nulls are left out, and the decryption keeps them.
+# AGAD 1/338/0/1/1399, French reading
+
+Before August 1756. An insider describes how five lords plan to spend 146,000 francs on the Lithuanian election assemblies.
+
+[English translation](translation.md) · [Letter](#letter) · [Journey to Iwie](#iwie) · [Mitau](#mitau) · [Election fund](#election-fund)
+
+The [number table](../numbers.md) gives the evidence for the code groups.
+`[195]` remains unread. `[?word]` marks a doubtful reading.
+The [decryption](decryption_all.txt) retains punctuation numbers and nulls omitted here.
+
+## Letter
 
 Monsieur,
 
@@ -9,6 +19,8 @@ J'ay reçu celle dont vous m'avés honoré du 6 du courant, à laquelle j'aurois
 J'ay pourtant suppléé à ce défaut en faisant faire à mon maître ce que j'aurois fait moy-même, si le tems me l'avoit permi, puisque je l'ai engagé de vous envoyer copie de la lettre de Mr [195] en datte du trente du passé, à laquelle l'on n'a pas répondu par cette poste. Quand on le fera, je ne manqueray pas de vous en faire tenir copie.
 
 Si la réponce contient quelque catégorie intéressante, je seray aussi dans la suite fort exact de vous faire part de tout ce qui en sera digne, en tant que mes avis ne répugnent pas à ce que je dois à Dieu, mon maître, ma conscience et mon honneur.
+
+<a name="iwie"></a>
 
 Nous sommes partis de Grodno le 4 du courant, et sommes arrivés le 6 à Zdzięcioł chés Mdme la Princesse Palatine Douairière de Nowogrod, et digne fille de notre province, qui ne nous a guère consolés sur le triste état de nos affaires présentes.
 
@@ -24,6 +36,8 @@ Le lendemain douze y arrivèrent Mr le Palatin de Trok avec Mr le Strasznik de L
 
 Ces messieurs ont déjà tenu depuis leur arrivée plusieurs conférences tant chés Mr le Grand Maréchal que chés les Bernardins d'Iwie. J'ignore encor jusqu'à présent le résultat, qui viendra pourtant sûrement à ma connoissance, et dont je ne manqueray pas de vous informer.
 
+<a name="mitau"></a>
+
 J'établis par la présente poste une nouvelle correspondance à Mietau, pour être instruit au juste de ce qui se passe en Russie et particulièrement sur les frontières de la [?Livonie] et de la [?Courlande], et dont j'auray soin de vous faire part à tems, afin que vous le communiquiés là où nous sommes convenus.
 
 Mais, Monsieur, ne vaudroit-il pas mieux, sauf meilleur avis, quand je découvriray quelque événement d'importance et dont la nature exigera absolument qu'il parvienne à une prompte connoissance, pour éviter tout délay, m'adresser directement à Mr le ministre de France ? Car je trouveray bien les moyens de luy écrire et de recevoir ses ordres sans causer le moindre ombrage à qui que ce soit.
@@ -31,6 +45,8 @@ Mais, Monsieur, ne vaudroit-il pas mieux, sauf meilleur avis, quand je découvri
 Ce n'est pas que j'aye envie, à Dieu ne plaise, de vous celer mes découvertes, dont je vous informeray toujours avec la dernière exactitude ; mais pour couper court à de telles circonstances où le cas pourroit l'exiger, sur quoy je vous prie de me mander naïvement votre pensée.
 
 Immédiatement avant notre départ d'Iwie, j'y ai appris le résultat des conférences tenues, que je ne manque pas de vous communiquer encore par la présente. Je ne crois pas trahir mon maître en vous les faisant sçavoir, puisque je vois qu'il n'a rien de secret pour son Excellence Grand Général de la couronne, auquel il en fera peut-être part luy-même dudit résultat.
+
+<a name="election-fund"></a>
 
 L'on est donc convenu de déposer à Koydanow chés Mr le général major Grabowski la somme de cent quarante et six mille francs, à répartir dans tous les palatinats et districts de Lithuanie, pour s'assurer en notre faveur de la réussite des prochaines diétines, tant pour l'élection des nonces à la Diète que des députés au Tribunal de mille sept cent cinquante sept.
 
@@ -45,3 +61,5 @@ Cinq seigneurs se sont engagés de fournir chacun leur quote-part au premier d'a
 - et Mr Sottohub, général d'artillerie, huit mille.
 
 L'on a aussi dressé un plan des nonces de ce grand duché pour la prochaine Diète, et résolu dans certains palatinats et districts de plutôt faire rompre les diétines [...]
+
+[Transcription](transcription_all.txt) · [Decryption](decryption_all.txt) · [Three French letters](../README.md) · [Back to top](#agad-1338011399-french-reading)

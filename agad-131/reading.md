@@ -1,19 +1,18 @@
-# AGAD 1/338/0/1/131: reading
+<a name="agad-133801131-reading"></a>
 
-**Route.** With our key: the 446 key, applied with no change. A blind count key on this letter alone gives the same values for .977 of its letter tokens.
+# AGAD 1/338/0/1/131, Polish and French reading
 
-**Language.** The clear parts are Polish. The cipher parts are French.
+Wilno, 11 July 1757. The clear passages are Polish. The French passages use the [key of letter 446](../key.tsv) unchanged.
 
-**Marks.**
+[English](translation.md) · [The text](#the-text) · [Limits](#limits)
 
-- `[190]` is a code group that stays unread.
-- `[?word]` is a doubtful reading, or a conjecture for a code group.
-- Word division and punctuation are mine.
-- Numbers from 830 up, and the opening row of numbers, act as punctuation or nulls. The reading leaves them out, and `decryption.txt` keeps them.
+A key recovered independently from letter counts agrees on 97.7% of the letter tokens.
+I supplied the punctuation and word divisions and kept the manuscript's long sentences.
+
+- `[190]` marks an unread code group. `[?word]` indicates a doubtful reading or a conjecture for a number.
+- The opening row of numbers and values from 830 upwards function as punctuation or nulls. The [decryption](decryption.txt) retains them.
 
 ## The text
-
-The manuscript's long sentences are kept, because this is quoted source text.
 
 Monsieur Moi osobliwy Dobrodzieiu
 
@@ -61,7 +60,10 @@ D. 11. July 1757, z Wilna.
 
 ## Limits
 
-- The final paragraph's subject, sentence boundary and two proposed words remain uncertain. The literal “sous” may conceal “soûl” (drunk), with a new sentence about Apraksin.
-- The family connective and “massacre” remain conjectures. The literal wording is “par de” and “mattare”. The French also leaves “cris” or “crimes” and the phrase about entering Russian service open.
-- Pinsk probably means Pińsk. Keynixbergue probably means Königsberg. Both identifications remain tentative.
-- The clear Polish remains a working reading. Bruwen/Buwen/Bouwen and the title Posła remain doubtful. Xięcia is also possible. The closing honorific has an uncertain extra M.
+- **Last paragraph.** The subject, a sentence boundary and two words remain uncertain. "Sous" might be "soûl" (drunk), with a new sentence about Apraksin.
+- **The killing.** The connecting words about the family and the reading "massacre" are conjectures. The literal forms are "par de" and "mattare".
+- **The flight.** The text allows "cris" or "crimes". The wording about entering Russian service remains uncertain.
+- **Place names.** Pinsk probably means Pińsk and Keynixbergue probably means Königsberg.
+- **Polish.** The secretary's name may be Bruwen, Buwen or Bouwen. His title could be Posła or Xięcia. The closing honorific may contain an extra M.
+
+[Collection guide](README.md) · [Back to top](#agad-133801131-polish-and-french-reading)

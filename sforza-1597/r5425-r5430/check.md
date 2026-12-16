@@ -1,108 +1,144 @@
-# DECODE records 5425 to 5430: what supports the read, and what does not
+<a name="decode-records-5425-to-5430-what-supports-the-read-and-what-does-not"></a>
 
-Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597, DECODE records 5425 to 5430. Six letters, which we read together with one key. Italian, in cipher.
+# One key for six Sforza letters, R5425 to R5430
 
-**A partial read from the ciphertext alone, not checked against a key; twins of this size read .95 of the shown letters right (twin).** No key sheet and no clear text checks this read.
+The [Italian passages and English translations](reading.md) describe a proposed league.
+The reading gives a letter for 87.1% of the signs. The strongest checks come from a page held out of the fit and a second transcription.
 
-The signs are our own machine transcription of the DECODE images, not verified. Nobody has checked a decoded word against the ink.
+[Results](#results) · [Signs](#signs-and-labels) · [Shared key](#do-the-pages-share-a-key) · [Search](#how-the-search-found-the-key) · [Display](#which-letters-appear) · [Simulations](#simulations-with-known-plaintext) · [Shuffle](#shuffling-the-signs) · [Held-out page](#a-held-out-page) · [Text matches](#matches-with-the-training-text) · [Second transcription](#a-second-transcription) · [Blind test](#blind-reading-test) · [Limits](#limits-of-the-reading) · [Credits](#archival-credits)
 
-**Words.**
+<a name="1-in-short"></a>
 
-- A sign is one written sign of the cipher text.
-- A sign label is one label of our transcription, from `G001` to `G329`. Several labels can stand for one letter.
-- A shown letter is not a letter read.
-- A twin is an artificial letter. We encipher real Italian text, read it back with a simulated sign reader, and solve it with the same method. Then we can count how many shown letters are right.
-- Each number says "real" (from the six records) or "twin" (from the twins).
+## Results
 
-## 1. In short
-
-| Measure | Value |
+| Test | Result |
 | --- | --- |
-| Signs decoded | 14,888 on six pages, in 189 rows; 124 sign labels (real) |
-| Signs that show a letter | 87.1%, 12,963 of 14,888 (real) |
-| Twins of this size: shown letters right | 94.1% to 95.4% in five twins at the main setting; 91.2% to 95.5% in all nine twins (twin) |
-| Fresh starts that end on the best hill | 52 of 100 (real); 53 to 67 of 100 in the twins (twin) |
-| The same steps on a pair-keeping shuffle | 11 of 100 starts on its best hill; 29.9% of its signs show a letter (real signs, shuffled) |
-| A page held out of the fit | 69.5% of its 1,221 signs show a letter; 96.9% of those agree with the full read (real) |
-| The ledger maintainer's transcription, read alone (his work; section 10) | 62.5% of its signs show a letter; where both reads show a letter, 88.3% of 7,507 aligned places agree (real) |
-| Two blind readers | both read each record as Italian sentences; by their own estimates, 40% to 69% of its letters make sense (real), and 55% to 70% on a twin page with 95.0% right (twin); section 11 gives the bases |
+| Six manuscripts | 14,888 signs in 189 rows on six pages, with 124 distinct labels |
+| [Plaintext reading](decryption.txt) | 12,963 of 14,888 signs have a displayed letter (87.1%) |
+| Search | 52 of 100 starts reached the leading group of keys |
+| Shuffled signs | 11 of 100 starts reached the leading group. Coverage fell to 29.9%. |
+| Held-out page | 69.5% coverage on 1,221 signs. Of the displayed letters, 96.9% match the full reading. |
+| Daniel Bourdeau's independent transcription | 62.5% coverage. Where both readings display a letter, they agree at 88.3% of 7,507 aligned positions. |
+| Two blind readers | Both found Italian sentences in each record. They estimated that 40% to 69% of the letters made sense in context. |
+| Nine simulations with known plaintext | 94.1% to 95.4% of displayed letters were correct in the five main trials. Across all nine, the range was 91.2% to 95.5%. |
 
-**The shown share is no evidence by itself.** The evidence is the hill, the shuffle, the held-out page, the second transcription and the blind readers. Each has limits, and section 12 lists them.
+**Coverage** measures how much of the text appears on the page.
+No surviving key or clear copy establishes the accuracy of these six readings.
+The machine transcription and the words still need comparison with the ink.
 
-## 2. The signs
+<a name="2-the-signs"></a>
 
-- Our transcription is our own machine reading of the DECODE images. It is not verified.
-- It gives each page its own labels. We joined the labels of the pages into one set, `G001` to `G329`.
-- Where our transcription gives two options for a sign, the read uses the first option. This holds for 782 of the 14,888 signs, 5.3% (real). A test on twins chose this rule before the decode. The annealing of the real starts had begun before that choice, but it uses the first option under either rule.
-- Where our transcription has a gap, joined ink or clear text, there is no sign. The decode breaks there. `decryption.txt` shows no mark at these places.
-- Pages 2 of records 5425 and 5426 hold no cipher. Each other record has one page.
-- **Our label transcription** is my own transcription of the DECODE images, in `../transcription/`. In it, a label with two options is written `G016|G046`, and the read uses the first.
-- Each row of `decryption.txt` has one character for each label of the same row of our transcription. We checked this with a script.
-- A label is a name. No image and no image crop is in this repository.
+## Signs and labels
 
-## 3. Which pages share a key
+I transcribed the DECODE images by machine and combined the page labels into a common set, `G001` to `G329`.
+One **sign** is one written symbol. Its **label** identifies the shape. Several labels can stand for the same letter.
 
-- Before the read, we tested each pair of pages: the sign counts, the neighbours of signs, and two tests with our solver.
-- We read the six letters as one text, because our tests cannot tell their pages from one key at this size. A key with a few changed values can pass.
-- For two pairs, record 5425 with 5426 and record 5426 with 5427, the tests could not judge.
-- Each test counts only when the two pages share enough of their signs (a floor). We declared these floors after a first look at real values. A floor can make a word more careful, but it can also turn "cannot judge" into "same key".
+- Pages 2 of R5425 and R5426 contain no cipher. Each other record has one page.
+- The [transcription](../transcription/) gives two possible labels for 782 signs (5.3%). For `G016|G046` I used `G016`.
+- A gap, joined ink or clear text interrupts the sequence. The plaintext file leaves no mark there.
+- I checked that each plaintext row contains one character for each label in the corresponding transcription row.
 
-## 4. How we found the key
+I chose the first of two labels on the evidence of simulations before decoding the manuscripts.
+The initial search had already started. It used the first label under either rule.
 
-The method is the one of records 5463 to 5465, with fresh starts only. We declared the settings and seeds before the read, with two exceptions: the floors of the key tests (section 3) and the timing of the two-option rule (section 2).
+<a name="3-which-pages-share-a-key"></a>
 
-- **The letter model:** the printed dispatches of the Milanese ambassadors of the 1460s and 1470s (Mandrot; Gingins-La Sarra), five volumes, 1.32 million letters.
-- **The starts:** 100 fresh starts, each annealed for 600,000 moves on the letter model: 10 keys from the sign counts and 90 random keys.
-- **No key from outside.** No start used an older key, the ledger's key or a key sheet.
+## Do the pages share a key?
 
-| Measure | Value (real) |
+Before decoding, I compared sign counts, neighbouring signs and the results of two solver tests for each pair of pages.
+These tests support reading the six letters together. At this length they can miss small changes in a key.
+
+Two pairs gave too little evidence, R5425 with R5426 and R5426 with R5427.
+Each test required a minimum number of shared signs.
+I set those thresholds after inspecting the manuscript results.
+Excluding a test can change the overall decision from inconclusive to a shared key.
+
+<a name="4-how-we-found-the-key"></a>
+
+## How the search found the key
+
+I used the method for R5463 to R5465 with 100 new starts.
+I set the parameters and seeds in advance, apart from the shared-sign thresholds and the timing of the two-label choice.
+
+The order-4 letter model uses 1.32 million letters from five printed volumes of Milanese diplomatic dispatches of the 1460s and 1470s (Mandrot and Gingins-La Sarra).
+Ten starting keys came from sign counts. The other 90 were random starts.
+Each ran for 600,000 simulated annealing moves. None used an earlier solution, a CypherSolver key or a manuscript key sheet.
+
+Each group contains keys that agree with its best key at 90% or more of sign positions.
+
+| Search result | Count |
 | --- | ---: |
 | Starts | 100 |
-| Starts on the best hill | 52 |
-| Hills | 49 |
-| Starts on the next five hills | 1 each |
-| Distinct keys of the best hill used for the decode | 5 |
-| Signs on firm labels | 99.8% |
+| Starts in the leading group | 52 |
+| Groups | 49 |
+| Starts in each of the next five groups | 1 |
+| Distinct keys from the leading group used for decoding | 5 |
+| Signs with firm labels | 99.8% |
 
-- A start is on a hill when its key gives the same letter as the hill's best key on at least 90% of the signs.
-- A label is firm when at least 90% of the 20 best keys give it the same letter. Three labels are not firm: `G036`, `G056` and `G079`, with 25 signs in all.
-- A table of P(sign | letter), with nulls and missed letters, is fitted by EM from each distinct key of the best hill. The decode uses the key whose table fits best. `key.tsv` gives that key.
-- The decode takes the most probable letter at each sign, under a letter model of order 4. So one label can get different letters in different places. `key.tsv` alone does not give `decryption.txt`.
-- **What `key.tsv` gives.** Applied to our transcription, the column `letter` gives the shown letter of `decryption.txt` on 92.0% of the shown signs (11,923 of 12,963, real). The column `decoded_as` gives it on 92.9% (12,040 of 12,963, real). On the other shown signs, the decode gives the label another letter in that place.
-- **The fitted table** is `channel.tsv`. It is the table that the decode uses. In it, one label can stand for more than one letter. For each label, it lists each letter, and the null, that the fit gives at least 1% of the label's signs:
-  - `weight`: that share of the label's signs (real);
-  - `emission`: the table's value P(sign | letter), or P(sign | null) for the null.
-- The fit's null rate is 0.028 (real).
-- **The letter model** of the decode is an order-4 letter model of the printed Milanese dispatches of the 1460s and 1470s (Mandrot; Gingins-La Sarra).
-- An exact rebuild of `decryption.txt` needs that letter model and our code. We do not publish them here.
+A label is **firm** if at least 18 of the 20 best keys give it the same letter.
+Only `G036`, `G056` and `G079` fall short. They cover 25 signs.
 
-`key.tsv` has these columns:
+### Why one sign can have several readings
 
-- `sign`, `letter`, `firm` (`yes` when the label is firm, as defined above) and `tokens` (the number of signs with that label, first options only);
-- `decoded_as` and `share`: the value that the decode gives the label most often, and the share of its signs with that value. `null` means a sign with no letter.
-- `shown` and `shown_as_key`: the number of the label's signs that show a letter, and the share of them that show the key's letter. A `-` means that no sign of the label shows a letter.
+I used expectation maximization to fit a table of sign probabilities from each of the five keys.
+The model allows nulls and missed letters. The fitted null rate was 0.028.
+I selected the key whose table fit best.
 
-## 5. The display rule
+The [fitted table](channel.tsv) gives one row for each letter or null that accounts for at least 1% of a label's occurrences.
+Here `weight` gives that share. The `emission` column gives the probability of the sign given the letter or null.
 
-A sign shows its letter only when all three tests pass:
+The model chooses the most probable letter at each position in context.
+A fixed substitution from [key.tsv](key.tsv) reproduces 11,923 of 12,963 displayed letters (92.0%) using `letter`.
+Using `decoded_as` reproduces 12,040 (92.9%).
+Exact reconstruction requires the language model and decoding code, which are separate from this collection.
 
-- its label is firm;
-- the decodes from the 5 distinct keys of the best hill agree on it;
-- the decode's probability for that letter is at least 0.7.
+### Columns in the key
 
-The table's form and the value 0.7 were fixed before any real result. The decode takes 75 signs as nulls (real). They show as `·`, like every sign with no shown letter.
+| Column | Meaning |
+| --- | --- |
+| `sign` | Label in the transcription |
+| `letter` | Letter in the selected key |
+| `firm` | `yes` if the best keys agree at the level defined above |
+| `tokens` | Occurrences of the label, counting only first choices |
+| `decoded_as` | Most frequent reading for this label. A `null` gives no letter. |
+| `share` | Fraction of occurrences with that reading |
+| `shown` | Number of occurrences with a displayed letter |
+| `shown_as_key` | Fraction of displayed letters that match the key. A hyphen means none were displayed. |
 
-## 6. Twins of this size
+[Back to top](#one-key-for-six-sforza-letters-r5425-to-r5430)
 
-Each twin is real Italian, enciphered and then read by a simulated sign reader.
+<a name="5-the-display-rule"></a>
 
-- **The text:** printed Milanese dispatches, from a volume that the letter model of the twins leaves out.
-- **The size:** the six pages at their real sign counts and row lengths.
-- **The key's shape:** the number of signs for each letter, the signs for words, doubled letters and nulls. The twins take this shape from one key sheet of the same box. They take only the shape; the twin's key is drawn at random. We chose this shape on 7 November, before we fixed our rule to read from the ciphertext alone. No key sheet was read for this read.
-- **The reader:** it misses, adds, splits and joins signs, and it can join labels of two pages wrongly. Three settings each match a disagreement that we measured in our transcription: a page read in two halves against the same page read whole. The main setting is the middle one.
-- **Right:** a shown letter counts as right only when the true sign is that single letter. A word sign, a null or a damaged sign counts as wrong.
+## Which letters appear
 
-| Twin | Reader | Starts on the best hill | Signs that show a letter | Shown letters right | Key right |
+I display a letter only when all three conditions hold.
+
+1. The label is firm.
+2. Decoding from each of the five distinct keys gives the same letter.
+3. The probability of that letter is at least 0.7.
+
+I fixed the table structure and the threshold before seeing any manuscript result.
+A middle dot (`·`) marks a withheld letter or one of 75 nulls.
+
+<a name="6-twins-of-this-size"></a>
+
+## Simulations with known plaintext
+
+For each trial I enciphered a printed Italian dispatch from a volume held out of the language model.
+I matched the sign count and row lengths of each of the six pages.
+
+The key values were random. A key sheet in cartella 1597 supplied the numbers of signs for letters, words, doubled letters and nulls.
+I chose that structure on 7 November 2026, before deciding to work from ciphertext alone.
+I consulted no key sheet to recover the manuscript key.
+
+A simulated reader omitted, added, split and joined signs. It could also match labels across pages incorrectly.
+I compared transcriptions made in two halves with transcriptions of whole pages.
+Three settings reflect the observed levels of disagreement. The main trials used the middle setting.
+
+A displayed letter counted as correct only when the original sign represented that single letter.
+A word sign, null or damaged sign counted as an error.
+
+| Trial | Reader setting | Starts in leading group | Coverage | Accuracy of displayed letters | Key accuracy |
 | --- | --- | ---: | ---: | ---: | ---: |
 | 1 | main setting | 61 of 100 | 86.6% | 95.4% | 95.1% |
 | 2 | main setting | 61 of 100 | 84.7% | 94.1% | 93.3% |
@@ -111,119 +147,174 @@ Each twin is real Italian, enciphered and then read by a simulated sign reader.
 | 5 | main setting | 59 of 100 | 84.9% | 94.4% | 94.5% |
 | 6 | cleaner reader, more join errors | 63 of 100 | 87.7% | 95.5% | 90.6% |
 | 7 | noisier reader, no join errors | 62 of 100 | 80.5% | 93.7% | 91.1% |
-| 8 | one pooled set of 70 labels, like the ledger maintainer's transcription | 53 of 100 | 72.6% | 91.8% | 90.1% |
-| 9 | the same | 63 of 100 | 71.7% | 91.2% | 87.5% |
-| The six records | unknown | 52 of 100 (real) | 87.1% (real) | not measured | not measured |
+| 8 | 70 shared labels, as in Bourdeau's transcription | 53 of 100 | 72.6% | 91.8% | 90.1% |
+| 9 | 70 shared labels | 63 of 100 | 71.7% | 91.2% | 87.5% |
+| The six records | unknown | 52 of 100 | 87.1% | not measured | not measured |
 
-All values in the twin rows are twin values.
+In the five main trials, 94.7% of displayed letters were correct on average (about 95%).
+Across all nine trials, 53 to 67 starts reached the leading group, compared with 52 on the manuscripts.
 
-- The label ".95" is the rounded mean (.947) of the five twins at the main setting.
-- **The real best hill holds fewer starts than any twin's:** 52 (real) against 53 to 67 (twin). The difference is small, but it is a difference.
-- **Each twin has one writer,** and its key shape comes from one key sheet of the same box. On our key tests, the twin pages look less alike than the real pages do. So the value .95 describes these twins. It is not a measured accuracy of the real read.
-- We do not know which reader fits our real transcription.
+Each simulation represents one writer and uses the same key structure.
+The key tests found less similarity among simulated pages than among manuscript pages.
+We do not know which reader setting best represents the transcription, or how closely the historical key matches this structure.
 
-## 7. The pair-keeping shuffle
+<a name="7-the-pair-keeping-shuffle"></a>
 
-This control shuffles the signs of the six pages and goes through the same steps.
+## Shuffling the signs
 
-- It keeps the count of each pair of neighbouring signs in the text of all runs joined together.
-- A run ends where our transcription has a gap, joined ink or clear text. Run ends are 0.92% of those pairs (real). So at most that share of pairs moves across a break, and the shuffle does not keep the pairs of each run exactly.
+I shuffled the signs, preserving the frequency of each adjacent pair across the combined text, then repeated the search.
+A continuous run ends at a gap, joined ink or clear text.
+Run boundaries account for 0.92% of pairs. Up to that share can move across a break.
 
-- 11 of 100 starts ended on its best hill (real signs, shuffled). The real read has 52 (real).
-- The display rule still showed a letter on 29.9% of its signs (real signs, shuffled). The real read shows 87.1% (real).
-- Its longest stretches in the letter model's text are 10 to 13 letters (real signs, shuffled; section 9).
+Only 11 of 100 starts reached the leading group, compared with 52 on the original sequence.
+Even so, the display rule supplied a letter at 29.9% of positions.
+The longest matches with the training text fell to 10 to 13 letters.
 
-## 8. A page held out
+<a name="8-a-page-held-out"></a>
 
-- We left page R5429-P (1,221 signs) out of the fit. Its table, fitted on the other five pages, then decoded it.
-- **By the display rule of section 5,** that decode shows a letter on 69.5% of the page's signs (real). 96.9% of those shown letters agree with the full read (real).
-- Other counts of the same decode (real): its best letter agrees with the full read on 81.2% of all signs; on 86.4% of the signs where the full read shows a letter; and 73.2% of its signs have a probability of at least 0.7.
-- So the table of five pages reads most of the sixth page as the full read does, where it shows a letter.
+## A held-out page
 
-## 9. The text check
+I fitted the table on five pages and used it to decode `R5429-P` (1,221 signs).
 
-After the read, we looked for the longest stretch of each page's decode (the best letter at each sign) in the letter model's text.
+| Comparison with the full reading | Result |
+| --- | ---: |
+| Coverage with R5429 held out | 69.5% |
+| Coverage on the same page in the full reading | 87.3% |
+| Agreement on the letters displayed in the held-out test | 96.9% |
+| Agreement of the best letter at each position, across all signs | 81.2% |
+| Agreement of the best letter where the full reading displays a letter | 86.4% |
+| Signs with a letter probability of at least 0.7 in the held-out test | 73.2% |
 
-| Decode | Longest stretch in the letter model's text, by page |
+[Back to top](#one-key-for-six-sforza-letters-r5425-to-r5430)
+
+<a name="9-the-text-check"></a>
+
+## Matches with the training text
+
+After decoding, I searched the printed dispatches for the longest exact match on each page.
+I used the best letter at every sign, including those withheld from display.
+
+| Reading | Longest exact match by page, in letters |
 | --- | --- |
-| The six records (real) | 20, 20, 17, 18, 18 and 17 letters |
-| Twin 1 (twin) | 29, 27, 18, 28, 19 and 22 letters |
-| Twin 2 (twin) | 34, 21, 24, 26, 24 and 33 letters |
-| All nine twins (twin) | 14 to 41 letters |
-| The pair-keeping shuffle (real signs, shuffled) | 12, 12, 10, 13, 12 and 10 letters |
+| Six manuscripts | 20, 20, 17, 18, 18 and 17 |
+| Simulation 1 | 29, 27, 18, 28, 19 and 22 |
+| Simulation 2 | 34, 21, 24, 26, 24 and 33 |
+| All nine simulations | 14 to 41 |
+| Shuffled signs | 12, 12, 10, 13, 12 and 10 |
 
-- The real stretches are "stiadibonauogliachen", "qualemandaialauostra", "andolichequandola", "hopotutointenderee", "dibonauogliaquanto" and "alaconfederatione".
-- The real stretches (17 to 20 letters) lie inside the range of the twins (14 to 41 letters). The twins' decodes come from true Italian. So the real decode does not copy longer passages of the letter model's text than a decode of true Italian does.
-- This check does not separate the real decode from the twins. It measures only the longest exact match. It does not exclude many short stretches or wording that the letter model favours.
-- **Names.** The letter model's text names France, Burgundy and Savoy hundreds of times, and the Swiss and Bern often. So a name in the decode proves little by itself. `reading.md` gives the counts.
+The manuscript matches, in order, are `stiadibonauogliachen`, `qualemandaialauostra`, `andolichequandola`,
+`hopotutointenderee`, `dibonauogliaquanto` and `alaconfederatione`.
 
-## 10. The two transcriptions, side by side
+The longest matches (17 to 20 letters) fall within the range for enciphered Italian (14 to 41).
+This check cannot detect frequent shorter matches or a preference for familiar wording.
+The training text mentions France, Burgundy and Savoy hundreds of times. The Swiss and Bern also occur often.
+The [reading](reading.md) gives counts for the names.
 
-The cipher ledger's maintainer made his own transcription of these pages from the DECODE images, with his sign reader (https://github.com/dbourdeau/cyphersolver, `targets/sforza1597/ctts/a_best/tokens.txt`). The numbers of this section use his transcription; the credit for it is his. We read it alone with the same method, as a cross-check. We never merged the two reads.
+<a name="10-the-two-transcriptions-side-by-side"></a>
 
-- 13,356 signs; 63 of 100 starts on the best hill; 62.5% of its signs show a letter (all real).
-- We aligned the two decodes page by page, with the nulls left out.
-- Where both reads show a letter, they agree on 88.3% of 7,507 aligned places (real).
-- So two transcriptions, by two sign readers, give mostly the same letters.
+## A second transcription
 
-## 11. Two blind readers
+Daniel Bourdeau transcribed the same DECODE images with the [CypherSolver](https://github.com/dbourdeau/cyphersolver) sign reader.
+His external file is `targets/sforza1597/ctts/a_best/tokens.txt`.
 
-- **The readers:** two large language models (not named here), Reader 1 and Reader 2. Each read each case once, on 12 November 2026.
-- **What they saw:** for each record, three texts in a random order, with no spaces, and no name, date, archive, key or note.
-  - Our decode of the record, with the signs that the decode takes as sure nulls left out.
-  - Control W: the words of our decode, shuffled over the whole text, then cut into lines of the same lengths.
-  - Control L: our decode with the letters shuffled inside each word. The gaps keep their places.
-- **A calibration case** in the same form: one page of twin 1, at the size of record 5427. After both readers had answered, we counted its shown letters: 95.0% are right (1,805 of 1,900, twin).
-- **The share** is each reader's own estimate of the letters that make sense, mostly of the shown letters. Three values have no clear base (below). It is an estimate, not a count. Where a reader gave its share over the letters and the gaps, we divide by the text's share of shown letters.
-- **We declared the rule before any reader ran.** A reader "reads" a record when it names Italian, says that the decode reads as sentences, ranks the decode first, quotes at least two stretches of 12 or more letters that stand in the decode, and gives at least 0.7 times its own share for the twin.
+I ran the same method on his 13,356 signs separately.
+Of 100 starts, 63 reached the leading group. The reading covers 62.5% of his signs.
+I removed nulls and aligned the two readings page by page.
+They agree at 88.3% of the 7,507 positions where both display a letter. I kept the readings separate.
 
-| Text | Reader 1: share | Reader 2: share | Rank by both | Word |
-| --- | ---: | ---: | --- | --- |
-| Twin page (95.0% right, twin) | 70% | 55% | 1 | the scale |
-| Record 5425 | 50% | 46% | 1 | reads |
-| Record 5426 | 69% | 40% | 1 | reads |
-| Record 5427 | 65% | 52% | 1 | reads |
-| Record 5428 | 65% | 45% | 1 | reads |
-| Record 5429 | 60% | 51% | 1 | reads |
-| Record 5430 | 55% | 65% | 1 | reads |
-| Control W, over all seven cases | 10% to 60% | 9% to 50% | 2 | |
-| Control L, over all seven cases | 1% to 10% | 2% to 9%, and "under 5%" once | 3 | |
+<a name="11-two-blind-readers"></a>
 
-The record rows are real. The twin row is twin. The control rows cover the six records (real) and the twin page (twin).
+## Blind reading test
 
-**How each reader gave its share.** Each value above is the reader's own point estimate.
+On 12 November 2026, two large language models each assessed seven cases once.
+Each reader saw three unspaced texts in random order, without identifying names, dates, archive details, keys or notes.
 
-- Over the shown letters, as given: reader 1 on every text but record 5426; reader 2 on records 5427 (about 1,000 of 1,932 letters, "a little over half") and 5430.
-- Over the letters and the gaps, converted to the shown letters: reader 1 on record 5426 (60%); reader 2 on records 5425 (40%) and 5429 (45%).
-- Base not stated, used as given: reader 2 on the twin page (55%) and on record 5426 (40%). Base unclear, used as given: reader 2 on record 5428 (45%).
-- Some readers gave ranges: reader 1 on record 5425, 40% to 60%; reader 1 on record 5426, about ten points either way around its 60% before the conversion; reader 1 on records 5427 and 5428, about ten points either way; reader 2 on record 5425, 30% to 50% before the conversion.
-- The bar for reader 2 rests on its twin share of 55%, whose base it did not state.
+- The plaintext reading omitted signs classified as certain nulls.
+- Control W shuffled words across the text and restored the original line lengths.
+- Control L shuffled letters within each word, leaving gaps in place.
 
-- **Every record reads as sentences by the declared rule.** Both readers named Italian for every decode, and ranked it above both controls in all 14 sessions.
-- **The bar of 0.7 times the twin share** is 49% for reader 1 and 38.5% for reader 2. Two values are close to it: reader 1 on record 5425 (50%) and reader 2 on record 5426 (40%). Two ranges cross a bar: reader 1 gave 40% to 60% for record 5425 (bar 49%), and reader 2 gave 30% to 50%, about 35% to 58% after the conversion (bar 38.5%). The word uses the middle value, as declared.
-- **Record 5430 has the weakest words.** Reader 1: "It reads locally as clauses and phrases from prose, although I cannot read it continuously." Reader 2: "It reads as sentences in patches, broken by · and by some spans I cannot parse."
-- **As a share of all signs of each page,** the values with a clear base are 40% to 60% (real). For the twin page, reader 1 gives 61% (twin). We do not convert the three values whose base is not clear.
-- **The quotes.** A script checked 96 quoted parts of the decode texts. 88 stand in the decode. The other 8 are the readers' own spellings of stretches that stand close by.
-- Reader 1 on record 5426: "It often reads as damaged, connected political or diplomatic prose." Reader 2 on record 5427: "Yes, over much of the text."
-- Control W keeps real words, so a reader can still find many words in it. In 13 of the 14 sessions, the reader judged the order of control W as disturbed or not natural. In the other, reader 1 on record 5428 called it "mixed or badly damaged".
+The seventh case was a page from simulation 1 the size of R5427.
+After both readers answered, I counted 1,805 correct letters out of 1,900 displayed (95.0%).
 
-## 12. What does not support the read
+### Test criteria and results
 
-- **No key sheet and no clear text checks it.** Nobody has checked a decoded word against the ink.
-- **The transcription is a machine reading,** and nobody has verified it.
-- **The twins' key shape comes from one key sheet of the same box,** and each twin has one writer. If the real key has another shape, the twins can overstate the accuracy. The value .95 describes the twins only.
-- **The real best hill holds fewer starts than any twin's:** 52 (real) against 53 to 67 (twin).
-- **The held-out page shows a letter on 69.5% of its signs only** (real), against 87.3% in the full read of that page (real).
-- **The shuffle control is not exact.** It can move up to 0.92% of the sign pairs across a break (real).
-- **One sign may be wrong in the key.** The decode often shows "li" where the sense wants "ssi". `reading.md` gives the words.
-- **The letter model's text names many of the places and people that the decode shows.** So a single name proves little. Long stretches that make sense are stronger.
-- **The group of six pages** rests on tests that cannot tell one key from a key with a few changed values. For two pairs of pages, the tests could not judge. We declared the floors of those tests after a first look at real values.
-- **The blind readers give estimates, not counts.** They are language models, not historians.
-- **The readings in `reading.md` are ours.** They supply letters and mark doubts.
+I set the criteria in advance. Each reader had to identify Italian, find connected sentences and rank the reading first.
+It also had to quote at least two exact passages of 12 or more letters.
+Its estimate of the share that made sense had to reach 70% of its own estimate for the simulated page.
 
-## 13. Credits
+Both readers met the criteria on every manuscript and ranked the reading above both controls in all 14 sessions.
 
-- **DECODE**, the database of historical ciphers of the DECRYPT project: records R5425 to R5430. The documents are in the Archivio di Stato di Milano, Carteggio Sforzesco, cartella 1597.
-- DECODE's images are for research use only. No DECODE image is in this repository.
-- **The ledger maintainer's transcription** (section 10) is the work of the cipher ledger's maintainer (https://github.com/dbourdeau/cyphersolver, `targets/sforza1597/ctts/a_best/tokens.txt`). Our files do not copy it.
-- These credits cover every file of this folder: `reading.md`, `decryption.txt`, `key.tsv`, `channel.tsv` and this page. Each comes from DECODE records R5425 to R5430 through our own machine transcription of the DECODE images, not verified.
+| Text | Reader 1 | Reader 2 | Rank from both |
+| --- | ---: | ---: | ---: |
+| Simulated page | 70% | 55% | 1 |
+| R5425 | 50% | 46% | 1 |
+| R5426 | 69% | 40% | 1 |
+| R5427 | 65% | 52% | 1 |
+| R5428 | 65% | 45% | 1 |
+| R5429 | 60% | 51% | 1 |
+| R5430 | 55% | 65% | 1 |
+| Control W, seven cases | 10% to 60% | 9% to 50% | 2 |
+| Control L, seven cases | 1% to 10% | 2% to 9%, once "under 5%" | 3 |
+
+### What the percentages measure
+
+These are the readers' estimates of how much text made sense in context.
+
+- **Displayed letters.** Reader 1 used this measure except on R5426. Reader 2 used it on R5427 (about 1,000 of 1,932 letters, "a little over half") and R5430.
+- **Letters and gaps.** I divided these estimates by the share of positions with a displayed letter. The original figures were 60% for Reader 1 on R5426 and 40% and 45% for Reader 2 on R5425 and R5429.
+- **Unclear denominator.** I retained Reader 2's estimates for the simulated page (55%), R5426 (40%) and R5428 (45%). The first two gave no denominator. The third was unclear.
+
+Where the denominator was clear, the estimates correspond to 40% to 60% of all signs on each manuscript page.
+Reader 1's estimate for the simulated page corresponds to 61% of all signs.
+
+The thresholds were 49% for Reader 1 and 38.5% for Reader 2.
+The latter depends on the 55% estimate with no stated denominator.
+Reader 1 on R5425 (50%) and Reader 2 on R5426 (40%) came close to their thresholds.
+
+Two ranges crossed a threshold, both on R5425.
+Reader 1 gave 40% to 60%. Reader 2 gave 30% to 50% before conversion, about 35% to 58% afterwards.
+Reader 1 also allowed about ten percentage points either way on R5426 (around 60% before conversion), R5427 and R5428.
+I used the point estimates as specified before the test.
+
+### What the readers could follow
+
+Of 96 quoted passages, 88 match the text exactly.
+The other eight give the readers' own spellings of nearby passages.
+
+Reader 1 wrote of R5426, "It often reads as damaged, connected political or diplomatic prose."
+Reader 2 said of R5427, "Yes, over much of the text."
+
+Reader 1 could follow parts of R5430.
+
+> It reads locally as clauses and phrases from prose, although I cannot read it continuously.
+
+Reader 2 gave a similar account.
+
+> It reads as sentences in patches, broken by · and by some spans I cannot parse.
+
+Control W preserves words. The readers identified unnatural order in 13 of 14 sessions.
+In the other session, Reader 1 described the control for R5428 as "mixed or badly damaged".
+
+[Back to top](#one-key-for-six-sforza-letters-r5425-to-r5430)
+
+<a name="12-what-does-not-support-the-read"></a>
+
+## Limits of the reading
+
+- **One possible key error.** The reading often gives `li` where the context suggests `ssi`. The [passages](reading.md) show the words, supplied letters and doubts.
+- **Shared key.** The page comparisons allow small differences in key values and gave no decision for two pairs.
+- **Accuracy.** The simulations use one writer and one key structure. A different historical key could lower the rate of correct letters.
+- **Independent evidence.** The held-out test covers less of R5429 than the full reading. Familiar names alone offer little evidence. The blind test measures readability, and no historian has verified these words against the manuscript.
+
+<a name="13-credits"></a>
+
+## Archival credits
+
+The Archivio di Stato di Milano holds the letters in Carteggio Sforzesco, cartella 1597.
+**DECODE**, the historical cipher database of DECRYPT, supplied images for R5425 to R5430 for research use.
+This collection contains no images or crops.
+
+My machine transcription of those images underlies [reading.md](reading.md), [decryption.txt](decryption.txt), [key.tsv](key.tsv), [channel.tsv](channel.tsv) and this page.
+I used Daniel Bourdeau's transcription only for the comparison. His file remains in CypherSolver.
+
+[Sforza letters](../README.md) · [Back to top](#one-key-for-six-sforza-letters-r5425-to-r5430)

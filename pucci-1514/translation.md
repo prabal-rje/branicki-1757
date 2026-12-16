@@ -1,6 +1,14 @@
 # English translation: Antonio Pucci to Lorenzo de' Medici (Valladolid, 31 August 1514)
 
-Clear text is in roman type; decoded cipher passages are in **bold**; unconfirmed ligatures stay `[...]`; two-digit nomenclator codes stay as numbers `[NN]` (contextual hypotheses in `key.tsv`: `43` = Pope Leo X, `32` = France, `94` = England, `99` = Archduke Charles).
+Pucci describes his audience with Ferdinand the Catholic. The cipher passage gives the king's objections to the negotiations.
+
+[Italian](reading.md) · [Opening](#clear-opening) · [Cipher passage](#deciphered-core) · [Closing](#clear-closing)
+
+**Bold** marks deciphered text. Plain type follows the clear passages.
+`[...]` indicates an unconfirmed ligature. Bracketed numbers such as `[43]` retain the diplomatic codes.
+
+The [key](key.tsv) proposes Pope Leo X for 43, France for 32, England for 94 and Archduke Charles for 99.
+These identifications rest on context.
 
 ## Clear opening
 
@@ -13,3 +21,5 @@ Clear text is in roman type; decoded cipher passages are in **bold**; unconfirme
 ## Clear closing
 
 > Leaving on Saturday, which will be 2 September, I hope within a few days to be in Lisbon. I expect to send the Magnificent Lord a horse of beauty and quality... gifted by the Count of Almazan... I have given commission and orders to buy four fine colts from the mountains of Alcaraz, two for Your Lordship and two for the Magnificent Lord... and because I know how much he delights in music, I am having an instrument made for him at Zaragoza like the one Santa Croce gave the Pope, which plays three or four [voices]... Valladolid, the last day of August 1514. Your servant, Antonio Pucci.
+
+[Pucci to Lorenzo](README.md) · [Key](key.tsv) · [Back to top](#english-translation-antonio-pucci-to-lorenzo-de-medici-valladolid-31-august-1514)

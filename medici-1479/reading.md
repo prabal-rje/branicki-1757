@@ -1,11 +1,19 @@
-# Lettera a Lorenzo de' Medici, Toledo, 1479: lettura in parte
+<a name="lettera-a-lorenzo-de-medici-toledo-1479-lettura-in-parte"></a>
 
-Copertura completa delle 36 righe e del verso; la lettura resta incompleta.
-Testo in chiaro in corsivo, ancora provvisorio. I punti interrogativi segnano dubbi;
-`...` e «illeggibile» segnano lacune. ⟨numeri/simboli⟩ restano senza scioglimento.
-Le parentesi tonde espandono lettere non scritte; u/v sono normalizzate nel testo
-leggibile. La trascrizione letterale e i giudizi per ogni segno sono in decryption.txt
-Nessuna parola dubbia è resa certa dalla presente impaginazione.
+# Lettera a Lorenzo de' Medici, Toledo, 1479
+
+La lettura comprende le 36 righe del recto e le note sul verso. Diversi passi restano illeggibili.
+
+[Lettera](#lettera) · [L12](#l12) · [L22](#l22) · [L29](#l29) · [Verso](#verso) · [Note](#note) · [English](translation.md)
+
+Il corsivo indica il testo in chiaro, di lettura ancora incerta.
+I punti interrogativi segnalano i dubbi. `...` e "illeggibile" indicano le lacune.
+Le parentesi angolari racchiudono ⟨numeri e simboli⟩ senza soluzione.
+Le parentesi tonde sciolgono le abbreviazioni. Nel testo leggibile ho distinto `u` e `v`.
+
+La [decifrazione riga per riga](decryption.txt) riporta la lettura letterale e le valutazioni dei singoli segni.
+
+## Lettera
 
 **L01** *Magnifico et generoso domino. Dato ch...? Per l'ultima scrissi a V. M. ...
 a chasa d'uno merchante? ...* [d(i)?] *a Siviglia? quello*
@@ -40,6 +48,8 @@ posto che ...* parme proposito *ma ...*
 **L11** *conosco? e della ... via?* e a deti ⟨Pe⟩ si dà legiera chomesione;
 e sarano
 
+<a name="l12"></a>
+
 **L12** d(i)? [macchia] ⟨44⟩ ⟨48⟩. Farà loro buona cera e gl'enpierà
 d(i) buone parole [et poi? / illeggibile L12.8: dzbr].
 
@@ -69,6 +79,8 @@ più volte ... che per ... di tornar...*
 
 **L21** *... fulline? fatto segnio?* la ⟨29⟩ ⟨8?⟩.
 
+<a name="l22"></a>
+
 **L22** ⟨6⟩ ⟨P1⟩ *andò? ...* [illeggibile L22.3: hatrogigloa]
 la reina *onde? per?* con lei si farà l'aco[r?]-
 
@@ -89,6 +101,8 @@ non [illeggibile: desr]
 
 **L28** *persona che s'abbia? ... l'osteria? ... diga? ... lo ... per? di?
 Gran chaso? ...*
+
+<a name="l29"></a>
 
 **L29** *...* [rato?] ogni legame *che cosa fatica? si scrivelle?*, visto il pocho
 
@@ -111,11 +125,15 @@ d'alcuna cosa alla*
 
 **L36** *quale m'arachomando*. In Toledo a ⟨30⟩ d(i)? ⟨56⟩.
 
+<a name="verso"></a>
+
 **Verso, indirizzo:** *Magnifico et generoso domino Lorenzo de' Medici ... Firenze.*
 
 **Verso, annotazione:** *1479 / Di Spagna / a dì 31 d'agosto.*
 
-Santiglana è la forma letterale accettata; Santillana resta un'identificazione
-possibile. Non si identifica Franc... con una persona. Il 30 al piede del recto
-e il 31 dell'annotazione sul verso sono conservati distintamente. Non si scioglie
-⟨56⟩ in «agosto» senza una chiave.
+## Note
+
+Il testo dà Santiglana, forse Santillana. Il frammento "Franc..." non basta a identificare una persona.
+Il recto dà il 30 e la nota sul verso il 31. Il valore di ⟨56⟩ resta ignoto. Manca una chiave che confermi "agosto".
+
+[Scheda](README.md) · [Codici](codes.md) · [Back to top](#lettera-a-lorenzo-de-medici-toledo-1479)

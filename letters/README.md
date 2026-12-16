@@ -1,34 +1,64 @@
-# More letters, same key
+<a name="more-letters-same-key"></a>
 
-AGAD zesp. 338, catalogue 1579. The archive card calls 1398 to 1400 "List cyfrowany, nierozwiązany" (cipher letter, unsolved).
+# Three French cipher letters from Lithuania, 1756 and 1757
 
-The key from `../key.tsv`, found on the Branicki letter 446, reads these with no change. They read as French.
+Five lords promise 146,000 francs to influence elections. A year later, a correspondent describes the cost of feeding the Russian army.
+The [key from Branicki's letter 446](../key.tsv) reads all three letters unchanged.
 
-| Letter | Scans | Files |
+[Number code](numbers.md) · [Letters](#the-three-letters) · [Evidence from memoirs and histories](#evidence-from-memoirs-and-histories) · [Attributions](#who-wrote-the-letters) · [Corrections](#corrections-7-november-2026) · [Files](#files) · [Status](#status)
+
+Archiwum Główne Akt Dawnych (AGAD), Warsaw, zesp. 338, catalogue 1579.
+The archive card calls the letters "List cyfrowany, nierozwiązany" (cipher letter, unsolved).
+
+| Shelfmark and scans | Place and date | French and English |
 | --- | --- | --- |
-| 1/338/0/1/1398 | https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225111 | `1398/` |
-| 1/338/0/1/1399 | https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225112 | `1399/` |
-| 1/338/0/1/1400 | https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225113 | `1400/` |
+| [1/338/0/1/1399](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225112) | Iwie, before August 1756 | [French](1399/reading.md) · [English](1399/translation.md) |
+| [1/338/0/1/1400](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225113) | Nieśwież, 11 September 1756 | [French](1400/reading.md) · [English](1400/translation.md) |
+| [1/338/0/1/1398](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28225111) | Jaswojnie, 24 July 1757 | [French](1398/reading.md) · [English](1398/translation.md) |
 
-`numbers.md` gives the number code, with the evidence for each value.
+The [number code](numbers.md) explains how to read names, titles and amounts.
+The same table also applies to [AGAD 131](../agad-131/README.md).
 
-## What they say, in short
+<a name="what-they-say-in-short"></a>
 
-**1398, from Jaswojnie, 24 July 1757.** Matusewic writes on the Russian army under Apraxin at the frontier of Prussia. Its magazines are at Kowno, Skorule and Wilkomierz. Town deputies come to submit, carts and men are taken without pay, and a rumour says flour and bread were poisoned. The letter puts the army at sixty thousand men. It also says the Prussians will resist only at Königsberg.
+## The three letters
 
-**1399, 1756, before August.** An insider's report on the party of Hetman Radziwiłł in Lithuania. It plans for the Tribunal of 1757. After a congress at Iwie, the party agrees a fund of 146,000 francs to buy the coming dietines. Five lords take shares. The writer also sets up a new correspondence at Mitau.
+**1399. The election fund.** An insider reports on Hetman Radziwiłł's party in Lithuania.
+At Iwie, five lords agree to buy the coming dietines, the local assemblies that elect deputies to the Diet and the Tribunal of 1757.
+The writer also arranges a new correspondence at Mitau.
 
-**1400, from Nieśwież, 11 September 1756.** The year is in the number code: 824 811 823 818 810 reads "mil sept cent cinquante six". A bloody election assembly at Brest, with massacred gentlemen, brother against brother, and a rival party spreading two hundred thousand francs across Lithuania. Signed Boeven.
+**1400. The Brest assembly.** Boeven describes the killing of gentlemen and the sight of brother fighting brother.
+He says the rival party has distributed two hundred thousand francs across Lithuania.
+The date uses the number code. `824 811 823 818 810` reads "mil sept cent cinquante six".
 
-## Outside checks
+**1398. The Prussian frontier.** Matusewic puts Apraxin's Russian army at sixty thousand men.
+Supply depots at Kowno, Skorule and Wilkomierz send provisions by cart. Men and horses go without pay, and town deputies come to submit.
+The writer reports a rumour that the Prussians poisoned the flour and bread.
+They may have orders to resist the Russians only at Königsberg.
 
-**The sum in 1399.** The letter gives the total in words: "cent quarante et six mille francs". The shares come later: 53,000 + 25,000 + 50,000 + 10,000 + 8,000. They add up to exactly 146,000. The letter also says "[809] seigneurs", which the number block reads as five, and it lists five.
+<a name="outside-checks"></a>
 
-**The matcher.** My count-matching algorithm reads 1399 and 1400 from the ciphertext alone. Its key agrees with the 446 key on 99.4% and 98.9% of tokens. On 1398, alone, it agrees on 93.1%.
+## Evidence from memoirs and histories
+
+**The arithmetic in 1399.** The words "cent quarante et six mille francs" give the total.
+The number 809 in "[809] seigneurs" means five. The letter then names five contributors.
+
+| Contributor | Francs |
+| --- | ---: |
+| Prince Grand Général | 53,000 |
+| Grand Maréchal of Lithuania | 25,000 |
+| Prince grand enseigne | 50,000 |
+| Pociei | 10,000 |
+| Sottohub | 8,000 |
+| **Total** | **146,000** |
+
+**The key.** I matched next-letter counts separately for each ciphertext.
+The values agree with the key of 446 on 99.4% of letter tokens in 1399, 98.9% in 1400 and 93.1% in 1398.
 
 ### Matuszewicz's memoirs
 
-*Pamiętniki Marcina Matuszewicza*, ed. Pawiński (Warsaw, 1876). The strongest check is vol. II p. 256, which describes the Iwie congress of 1399. I read that page only in the OCR of the [Harvard copy](https://babel.hathitrust.org/cgi/pt?id=hvd.32044023622129&seq=790), and I have not checked it on the image. Other pages are in [vol. II](https://archive.org/details/pamitnikimarcin02matugoog) and [vol. III](https://archive.org/details/pamitnikimarcin03matugoog).
+*Pamiętniki Marcina Matuszewicza*, ed. Pawiński (Warsaw, 1876), [vol. II](https://archive.org/details/pamitnikimarcin02matugoog) and [vol. III](https://archive.org/details/pamitnikimarcin03matugoog).
+Volume II, p. 256 describes the meeting at Iwie. I used the OCR of the [Harvard copy](https://babel.hathitrust.org/cgi/pt?id=hvd.32044023622129&seq=790) for that page without checking the image.
 
 | The memoirs | Letter 1399 | Agree? |
 | --- | --- | --- |
@@ -46,11 +76,12 @@ Vol. III p. 39 also recalls a collection "w roku 1756 w Iwiu przez panów litews
 
 **Letter 1398.** Vol. II pp. 300-301: Matuszewicz leaves Wilno for Kowno, while Apraxin marches toward Prussia. Siruć is at Jaswojnie, "six miles from Kowno". Matuszewicz is there on 26 July. Vol. III p. 10 calls Siruć his wife's stepfather. The letter is signed Matusewic, at Jaswoinie, on 24 July. It calls Siruc "mon beau-père".
 
+[Back to top](#three-french-cipher-letters-from-lithuania-1756-and-1757)
+
 ### Konopczyński's history
 
-Władysław Konopczyński, *Polska w dobie wojny siedmioletniej* (1909): https://archive.org/details/polskawdobiewoj7v8kono
-
-I searched its OCR, and I did not read all of it. Pages marked "about" are near an OCR page mark.
+Władysław Konopczyński, [*Polska w dobie wojny siedmioletniej*](https://archive.org/details/polskawdobiewoj7v8kono) (1909).
+I searched the OCR for these passages. "About" indicates a page number inferred from a nearby page marker.
 
 | The letter says | The book says |
 | --- | --- |
@@ -71,51 +102,94 @@ I searched its OCR, and I did not read all of it. Pages marked "about" are near 
 | 446: "Mr le [?Stolnik] [de] Lithuanie", on a mission | "Stolnik lit." is the book's title for Stanisław Poniatowski, who was in St Petersburg |
 | 446: "Mr Delachinal" | P. 352: La Chinal, secretary of Rzewuski. He may be the same man. |
 
-## What I read from this
+<a name="what-i-read-from-this"></a>
 
-**Who wrote 1399 and 1400.** Boeven signs 1400. 1399 is unsigned, but its hand looks the same. Its writer reports on "mon maître", and asks to write directly to "le ministre de [?France]".
+## Who wrote the letters?
 
-The book has the French minister writing to Radziwiłł's secretary in 1756. So I read Boeven as the hetman's secretary, reporting on his own master, for French money.
+**Boeven and the French minister.** Boeven signs 1400. The unsigned letter 1399 looks like the same hand.
+Its writer reports on "mon maître" and asks to write directly to "le ministre de [?France]".
+Konopczyński describes the French minister's correspondence with Radziwiłł's secretary in 1756.
+I suspect Boeven reported on his own master for French money.
 
-**Who wrote 1398.** The signature and the memoirs fit Marcin Matuszewicz, at Jaswojnie in July 1757. The memoirs are consistent with this, and they do not prove it.
+**Matusewic.** The signature in 1398 and the itinerary in the memoirs point to Marcin Matuszewicz at Jaswojnie in July 1757.
 
-**Whom 446 attacks.** 720 fits Stolnik in the alphabetical table. Stanisław Poniatowski held that title, and he became King of Poland in 1764. So Branicki's manifesto of 1757 is probably aimed at his mission to Russia.
+**Branicki's target in 446.** The alphabetical table places 720 where "Stolnik" would fit.
+Stanisław Poniatowski held that title and became King of Poland in 1764.
+Branicki's manifesto of 1757 probably attacks Poniatowski's mission to Russia.
 
-**What this does not show.** These identifications are my reading, and no historian has checked them. The Brest list in Konopczyński is for 1758, and 1400 dates itself 1756, so both men would have stood twice. I found no copy of these letters in either printed source.
+The Brest list in Konopczyński concerns 1758, two years after letter 1400.
+For both accounts to refer to the same men, each would have stood twice. Neither printed source yielded a copy of these letters.
+
+[Back to top](#three-french-cipher-letters-from-lithuania-1756-and-1757)
 
 ## Corrections, 7 November 2026
 
-Checks against the scans and the memoirs found errors in my first transcriptions. The files here now carry these fixes.
+### Numbers and names
 
-- 1399 and 1400: 820, 822 and 823 are 620, 622 and 623. The hand writes 6 with a tall stem, and I read it as 8.
-- 1400: 840 is 640, "la République".
-- 1399: 635 is 655, "Russie".
-- 1398: 815 is 215, "Castellan".
-- 1400: "Subin" is Suzin, and "Sobiemblowski" is Oziemblowski. This hand's g and q look alike.
-- 1399: "Abramski", then "Trabiwski", is Grabowski. "Tiesenhausen" is Tiezenaus, as written. Two unread names are Pociei and Sottohub.
-- 1399: 385 and 386 now read as Grand Maréchal.
-- 1398: "Cirur" is Siruc, and "Witezehk" is Witebsk. "Beau-frère" is "beau-père".
-- 1398: page 2 is reread with the key in view, and its last two lines now read.
-- 1399: I first dated it to 1757. It is 1756.
-- 1398: pages 2 to 4 are transcribed again. Three blind passes were compared with my reread, sign by sign, and the enlarged scan settled each difference: 37 signs changed, and 6 signs of the reread that the scan does not show are left out. `1398/passes/comparison.tsv` lists them.
-- 1398: "[?Skorul]" is Skorule, as the letter spells it. I take it to be Skaruliai, on the Neris near Jonava. "[?farine]" is "fa[r]ine": the scan shows "faine".
-- 1398: the fifth letter of the signature is unsure. The reread gives y, "Matusewic", and the enlarged scan looks like p, "Matusevic". The three blind passes split. The reading keeps "Matusewic".
-- 1398: the reading no longer marks "survient", "réformation" and "trône". The scan shows the signs that give them.
-- `../key.tsv` gains two rows that were missing, x for k and y for w. The decryptions always used them.
-- The number code now follows one stated rule. `numbers.md` gives it, with what I tried on every open group.
+The scans and memoirs helped resolve the following readings.
+
+| Letter | Earlier reading | Reading here |
+| --- | --- | --- |
+| 1399 and 1400 | 820, 822, 823 | 620, 622, 623. A tall stem makes 6 look like 8. |
+| 1400 | 840 | 640, "la République" |
+| 1399 | 635 | 655, "Russie" |
+| 1398 | 815 | 215, "Castellan" |
+| 1400 | Subin, Sobiemblowski | Suzin, Oziemblowski. The hand's g and q look alike. |
+| 1399 | Abramski, then Trabiwski | Grabowski |
+| 1399 | Tiesenhausen | Tiezenaus, as written |
+| 1399 | Two unread names | Pociei and Sottohub |
+| 1399 | 385, 386 | Grand Maréchal |
+| 1399 | 1757 | 1756 |
+| 1398 | Cirur, Witezehk, beau-frère | Siruc, Witebsk, beau-père |
+
+The [alphabet](../key.tsv) includes two entries missing from the earlier table, x for k and y for w.
+Both were present in the decryptions. The [number table](numbers.md) gives the rule for accepting a value and the alternatives for each open group.
+
+### Letter 1398, pages 2 to 4
+
+A second reading of page 2 with the key in view recovered the last two lines.
+I compared that reading of pages 2 to 4 with three blind transcriptions, sign by sign, using the enlarged scan.
+The [comparison](1398/passes/comparison.tsv) records 37 changed signs. I also dropped six signs that I could not find on the image.
+
+- The letter spells "[?Skorul]" as "Skorule", probably Skaruliai on the Neris near Jonava.
+- The scan gives "faine", hence "fa[r]ine" for the earlier "[?farine]". The signs support "survient", "réformation" and "trône".
+- The fifth letter of the signature remains uncertain. The second reading gives `y` ("Matusewic"). The enlarged scan suggests `p` ("Matusevic").
+  The three blind transcriptions differ. The reading retains "Matusewic".
 
 ## Files
 
-Each folder has `reading.md` (French), `translation.md` (English), the transcription and the line-by-line decryption.
+| Directory | Cipher signs | Plaintext by line |
+| --- | --- | --- |
+| [1398](1398/) | [All four pages](1398/transcription_all.txt) | [Decryption](1398/decryption_all.txt) |
+| [1399](1399/) | [Transcription](1399/transcription_all.txt) | [Decryption](1399/decryption_all.txt) |
+| [1400](1400/) | [Transcription](1400/transcription_all.txt) | [Decryption](1400/decryption_all.txt) |
 
-- `1399/` and `1400/`: `transcription_all.txt` and `decryption_all.txt`.
-- `1398/`: `transcription_all.txt` and `decryption_all.txt`, all four pages. `passes/` holds three blind passes of pages 2 to 4 and `comparison.tsv`.
-- `1398/`: `transcription_p1.txt` and `transcription_p2.txt` are earlier files: page 1 from one pass, and pages 2 to 4 as first reread. `transcription_consensus.txt` is an earlier join of two passes. All are kept for comparison.
+### Earlier readings of 1398
+
+For the current text, use the four-page files above.
+The earlier versions show how the reading changed.
+
+| Earlier version | Cipher signs | Plaintext by line |
+| --- | --- | --- |
+| Page 1, four crops | [Transcription](1398/transcription_p1.txt) | [Decryption](1398/decryption_p1.txt) |
+| Two transcriptions combined with the key and a French language model | [Transcription](1398/transcription_consensus.txt) | [Decryption](1398/decryption_consensus.txt) |
+| Pages 2 to 4, reread with the key in view | [Transcription](1398/transcription_p2.txt) | [Decryption](1398/decryption_p2.txt) |
+
+The [three blind transcriptions](1398/passes/) cover pages 2 to 4.
+[A](1398/passes/pass_a.txt) and [B](1398/passes/pass_b.txt) use the same image crops.
+[C](1398/passes/pass_c.txt) uses crops enlarged 1.8 times and split into halves.
+The [comparison table](1398/passes/comparison.tsv) records each disagreement and the sign used in the current text.
 
 ## Status
 
-Published 7 November 2026. 1399 and 1400 come from two transcription passes, reconciled on the scan. Pages 2 to 4 of 1398 come from a reread made with the key in view, checked against three blind passes and settled on the enlarged scan. `[?word]` marks a doubtful reading.
+| Letter | Cipher words read | Basis |
+| --- | ---: | --- |
+| 1398 | 590 of 613 | Three blind transcriptions and a reading with the key for pages 2 to 4, checked against the enlarged scan |
+| 1399 | 744 of 750 | Two transcriptions reconciled on the scan |
+| 1400 | 490 of 493 | Two transcriptions reconciled on the scan |
 
-Cipher words read: 1398 590 of 613, 1399 744 of 750, 1400 490 of 493.
+`[?word]` marks a doubtful reading.
 
-© 2026 Prabal Gupta. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. Published 7 November 2026. Reuse with attribution under CC BY 4.0.
+
+[All collections](../README.md) · [Back to top](#three-french-cipher-letters-from-lithuania-1756-and-1757)

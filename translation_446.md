@@ -1,6 +1,14 @@
-# AGAD 1/338/0/1/446: English translation
+<a name="agad-133801446-english-translation"></a>
 
-From `reading_446.md`, with the same holes. `[480]` is an unread code group, `[?word]` is a doubtful reading, and a word in square brackets is supplied.
+# Branicki to Potocki, 22 March 1757, English translation
+
+Hetman Jan Klemens Branicki writes to Antoni Potocki, palatine of Bełz.
+He wants to meet at the end of April to agree on a response to the envoy's conduct.
+
+[Opening](#in-clear) · [Cipher passage](#in-cipher) · [Closing](#in-clear-1) · [French reading](reading_446.md) · [AGAD 1/338/0/1/446](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28224155)
+
+Brackets follow the French text. `[480]` marks an unresolved code, `[?King]` a proposed reading and `[of]` a supplied word.
+The [number table](letters/numbers.md) explains the proposed identification of the [?Stolnik].
 
 Białystok, 22 March 1757.
 
@@ -47,3 +55,5 @@ Besides, this officer has just left the service of the Republic, which he would 
 The remarks that Madame the Castellane has made about me, and the steps being taken as a result, release me from all further consideration.
 
 I send Your Excellency no news, knowing that your other correspondents keep you informed. Asking for the continuation of your friendship, I offer you the full extent of mine, and the assurances of the respectful attachment with which I have the honour to be, Monseigneur, Your Excellency's very humble and very obedient servant, Count Branicki.
+
+[French reading](reading_446.md) · [Historical notes](letters/README.md#what-i-read-from-this) · [Back to top](#branicki-to-potocki-22-march-1757-english-translation)

@@ -1,12 +1,20 @@
-# AGAD 1/338/0/1/1400: English translation
+# AGAD 1/338/0/1/1400, English translation
 
-From `reading.md`, with the same holes. `[385]` is an unread code group, and `[?word]` is a doubtful reading.
+Nieśwież, 11 September 1756. Boeven reports bloodshed at Brest and a rival party's distribution of two hundred thousand francs.
+
+[French reading](reading.md) · [Letter](#letter) · [Brest](#brest) · [Money](#money) · [Postscript](#postscript)
+
+`[385]` marks an unread code group. `[?word]` indicates a doubtful reading.
+
+## Letter
 
 Nieśwież, 11 September 1756
 
 Sir,
 
 Every day we hear here very tragic news of the dietines of our Lithuania. Whichever way one turns, one meets only the corpses of gentlemen massacred at these riotous assemblies, which are carried to the courts and to the Tribunal to be presented there: the deadly result of this hatred that is tearing apart the Republic.
+
+<a name="brest"></a>
 
 This time at Brest of Lithuania, for electing the deputies to the general Diet, there was a dietine of the most riotous kind. Everything there breathed only rage, fury and carnage. Brother against brother, kin against kin, were let loose with the utmost inhumanity.
 
@@ -20,10 +28,16 @@ At the head of the mutineers was Mr Buchowiecki, territorial notary of that pala
 
 This troublemaker still claims he will bring this palatinate to a review [385] of the nobles, the first step toward a confederation. But Mr Wereszczaka, ensign of this palatinate, backed by Mr the Palatine, strongly opposes it.
 
+<a name="money"></a>
+
 All this uproar comes from the generosity of the opposite party, which has scattered two hundred thousand francs across all the palatinates and districts of Lithuania. So Mr the Palatine, foreseeing that the sum we were about to pay out to this palatinate would achieve nothing with nobles long since won over by our adversaries, judged it best not to risk it for nothing.
 
 I am, Sir, your very humble and very obedient servant Boeven.
 
+<a name="postscript"></a>
+
 P.S. At Nowogród it proved impossible to get the nobles to include the rehabilitation of Sieur Abramowicz in the deputies' instructions. Most of them, who have lawsuits before the Tribunal, fear that [?the Familia] would make them pay dearly for such a step.
 
 Mr Oziemblowski, one of the deputies illegally elected at Brest of Lithuania, a towarzysz of Mr the Palatine, has left military service.
+
+[Transcription](transcription_all.txt) · [Decryption](decryption_all.txt) · [Three French letters](../README.md) · [Back to top](#agad-1338011400-english-translation)

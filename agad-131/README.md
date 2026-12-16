@@ -1,80 +1,88 @@
-# AGAD 131: a letter from Wilno, 11 July 1757, on subsidies and the Strutyński affair
+<a name="agad-131-a-letter-from-wilno-11-july-1757-on-subsidies-and-the-strutyński-affair"></a>
 
-A letter in clear Polish and French cipher, to a patron in the Branicki circle. It asks for protection and subsidies for the Lithuanian Tribunal. It also reports the killing of a Ciechanowiecki at the Brasław dietine, and how Count Apraksin shields the killer.
+# AGAD 131, the Strutyński affair and the Lithuanian Tribunal
 
-- **Where:** AGAD Warsaw, fonds 338, reference code 1/338/0/1/131.
-- **Scans:** https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28223838
-- **Ledger:** catalogue 1580 at https://github.com/dbourdeau/cyphersolver lists this letter among letters partly in cipher. It gives no reading of it.
+A letter from Wilno dated 11 July 1757 asks for a subsidy and reports a killing at the Brasław dietine.
+The writer switches from clear Polish to French in cipher.
+
+[Read the letter](reading.md) · [English](translation.md) · [Summary](#what-it-says) · [The cipher](#the-cipher) · [Checks](#checks) · [Open questions](#status-read-in-part) · [Earlier work](#earlier-work) · [Files](#files)
+
+Archiwum Główne Akt Dawnych (AGAD), Warsaw, fonds 338, **1/338/0/1/131**. [Catalogue and five scans](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28223838).
 
 ## What it says
 
-- The Castellan of Brest [?Abramowicz] and Count Pociej, Strażnik of Lithuania, ask His Excellency [?Branicki], Grand General of the Crown, for protection and a subsidy for the coming Tribunal.
-- Beyond the French subsidy, the Prince Grand General of Lithuania gave a thousand ducats. Their borrowing reached two hundred thousand francs.
-- The Castellan asks support for a memorial of the Castellan's nephew Ciechanowiecki, Starost of Opsa. It is to go to the French ambassador, the Count de L'Hôpital.
-- Strutyński, Starost of Szakinów, had a Ciechanowiecki killed at the Brasław dietine. Strutyński then fled. The text seems to say that he went to the Russian army, but that part is still doubtful. Field Marshal Apraksin stopped the Tribunal's case.
-- Rumours follow: a crime at [?St Petersburg] about 1730, and a betrayal of King Stanisław at [?Danzig].
-- In clear Polish: a secretary, perhaps Bouwen, did not write by this post. His name and title are still doubtful.
+### A request for money
 
-Read it: [Polish and French](reading.md), [English](translation.md).
+The Castellan of Brest, possibly Abramowicz, and Count Pociej, Strażnik of Lithuania, seek protection for the coming Tribunal.
+They ask "His Excellency", the Grand General of the Crown, probably Branicki, for a subsidy.
+
+France has paid a subsidy. The Prince Grand General of Lithuania gave another thousand ducats.
+The borrowers report debts of two hundred thousand francs.
+
+### The memorial
+
+The Castellan asks that his nephew Ciechanowiecki's memorial go to the French ambassador, Count de L'Hôpital.
+The nephew is Starost of Opsa. The phrase "est tenoris sequentis" introduces the memorial.
+
+It accuses Strutyński, Starost of Szakinów, of coming armed to Brasław to kill the Starost of Opsa.
+The victim was another Ciechanowiecki, brother of the Starost of Mścisław.
+
+Strutyński distrusted the courts and fled, possibly to the Russian army.
+Field Marshal Count Apraksin stopped the Tribunal's case. The decrees concern Strutyński's offences.
+The letter also repeats rumours of a crime at St Petersburg around 1730 and a plot to betray King Stanisław, possibly at Danzig.
+
+### The closing
+
+In Polish, a secretary, perhaps Bouwen, pleads lack of time to write by this post.
+The writer does not know whether he sent a letter after all.
+The last French passage asks someone to preserve the tables used by the council of war.
+The Polish closing reads "obligowany sługa".
 
 ## The cipher
 
-The key of letter 446, with no change: a reciprocal alphabet of 12 pairs, plus a number code. Bespoke count matching based on French next-letter counts, run on this letter alone, gives the same key for 97.7% of letter tokens.
+The [key of letter 446](../key.tsv) works unchanged. It arranges the 24 letters in 12 reciprocal pairs and uses numbers for names and other terms.
+Matching French next-letter counts on this letter alone recovers the same values for **97.7% of letter tokens**.
 
-The numbers agree with the published table of the 446 key. The value 580 is Pétersbourg. The proposed values 185=Branicki and 275=Dantzig remain conjectures. The group 190 stays open.
+The numbers agree with the published 446 table. Group 580 means Pétersbourg.
+The proposed values 185 for Branicki and 275 for Dantzig remain conjectures. Group 190 is unread.
 
 ## Checks
 
-- **Score:** the key scores -2.74 nats per letter under a French model. Three shuffled controls score -3.42 to -3.50.
-- **Blind read:** a reader with no context named the cipher text French and three controls noise. It translated about 75% of the clauses.
-- **Print:** Konopczyński (1909, p. 216) and Matuszewicz's memoirs (vol. II, p. 237; vol. III, pp. 84 and 136) tell the Strutyński affair: the killing at the Brasław dietine, Apraksin's protection and the later suit.
-- **The writer:** letter 1398, also of summer 1757, ends with the same memorial, the Castellan of Brest and the Count de L'Hôpital. Its writer signs "Matusewic", and the memoirs put Matuszewicz in Wilno in early July 1757. So I infer the same writer here. This letter ends "manu notus" and gives no name.
+| Evidence | Result |
+| --- | --- |
+| French language model | The key scores -2.74 nats per letter. Three shuffled controls score -3.42 to -3.50. |
+| Blind reading | A reader without context identified French, rejected all three controls as noise and translated about 75% of the clauses. |
+| Independent application of the key | The CypherSolver maintainer reproduced 62 of 64 lines using his own script without scans. See [issue 331](https://github.com/dbourdeau/cyphersolver/issues/331). |
+
+Konopczyński (1909, p. 216) and Matuszewicz's memoirs (vol. II, p. 237, and vol. III, pp. 84 and 136) recount the killing, Apraksin's protection and the later suit.
+The cited pages do not reproduce the letter.
+
+**Who wrote it?** The closing "manu notus" gives no name.
+[Letter 1398](../letters/1398/reading.md), also from summer 1757, ends with the same memorial, the Castellan of Brest and Count de L'Hôpital.
+Its writer signs "Matusewic". The memoirs place Matuszewicz in Wilno in early July 1757. Together these details suggest a common author.
+
+[Back to top](#agad-131-the-strutyński-affair-and-the-lithuanian-tribunal)
 
 ## Status: read in part
 
-The reading remains partial. Ordinary wording and syntax still have gaps.
+[CypherSolver](https://dbourdeau.github.io/cyphersolver/agad131.html) lists a partial reading. Gaps remain in ordinary wording and syntax as well as the number code.
 
-The memorial now reads “est tenoris sequentis”. Strutyński came armed to Brasław with the intent to kill. He fled because he did not trust the courts.
-
-The decrees concern his disorders. The final passage asks for the tables to be kept and refers to the council of war. The clear closing reads “obligowany sługa”.
-
-Open items:
-
-- 190 stays unread. 185=Branicki and 275=Dantzig remain conjectures.
-- Pińsk, Szkultyn, Königsberg and Bruwen/Bouwen need confirmation. Abramowicz and Matuszewicz remain inferred identities.
-- “Autres”, “Ce pourquoi”, “par de”, “massacre”, “cris/crimes”, “d'être entré”, “tous” and “marque” stay doubtful.
-- Three cipher signs remain unread. One precedes “de Russie”. Two occur in the proposed “réponse”.
-- The secretary's title, the closing extra M, “sous/soûl” and the final paragraph's subject stay open. The clear Polish remains a working reading.
-
-The cipher ledger holds a page for this reading, filed as read in part: https://dbourdeau.github.io/cyphersolver/agad131.html
-
-- Its maintainer applied the key to the cipher lines with his own script, without the scans. 62 of 64 lines equal my decryption.
-- The record of this is issue #331: https://github.com/dbourdeau/cyphersolver/issues/331
+- **Names.** Pińsk, Szkultyn, Königsberg and Bruwen/Bouwen need confirmation. The identifications of Abramowicz and Matuszewicz rest on context.
+- **French.** Doubtful passages include "autres", "Ce pourquoi", "par de", "massacre", "cris/crimes", "d'être entré", "tous" and "marque".
+- **Three signs.** One precedes "de Russie". Two occur in the proposed "réponse".
+- **Closing.** The secretary's title, the extra M, "sous/soûl" and the subject of the last paragraph remain open. The clear Polish is a working reading.
 
 ## Earlier work
 
-As far as I checked, nobody has read this letter. That is not proof that nobody has.
+On 7 November 2026, [CypherSolver](https://github.com/dbourdeau/cyphersolver) catalogue 1580 listed the letter as partly in cipher without a reading.
+I checked the catalogue card and all five scans. Letters [446](../reading_446.md), [1398, 1399 and 1400](../letters/README.md) share titles with this one but no passage.
 
-**Checked:**
-
-- the ledger, live on 7 November 2026;
-- the card and the five scans of the unit;
-- a text comparison with letters 446, 1398, 1399 and 1400, which share titles but no passage.
-
-**Not checked:**
-
-- unit 83 (Beck, 1757) and the rest of the fonds, unit by unit;
-- key sheet 1196;
-- the Radziwiłł and Branicki papers in other archives.
-
-Matuszewicz's memoirs tell the same events, but they do not give this letter on the cited pages.
+That search found no earlier decipherment. It did not cover unit 83 (Beck, 1757), each unit of the fonds, key sheet 1196 or the Radziwiłł and Branicki papers elsewhere.
 
 ## Files
 
-- `reading.md`: the letter in Polish and French
-- `translation.md`: the letter in English
-- `transcription.txt`: the signs and the clear parts, line by line
-- `decryption.txt`: the decryption, line by line
-- `key.tsv`: the key
+[Polish and French](reading.md) · [English translation](translation.md) · [Transcription](transcription.txt) · [Line-by-line decryption](decryption.txt) · [Key](key.tsv)
 
-© 2026 Prabal Gupta. First published here, 7 November 2026. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. First published here on 7 November 2026. Reuse with attribution under CC BY 4.0.
+
+[All collections](../README.md) · [Back to top](#agad-131-the-strutyński-affair-and-the-lithuanian-tribunal)

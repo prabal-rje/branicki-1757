@@ -1,134 +1,211 @@
-# The declaration before any result
+<a name="the-declaration-before-any-result"></a>
 
-> Paths and working labels removed on 13 November 2026; no number and no rule changed.
+# Francia 346. Test plan for the later digit records
 
-Written at 16:12 (UTC−3) on 12 November 2026, before any count on a new page.
+I specified these tests at 16:12 (UTC−3) on 12 November 2026, before counting any new page.
+They apply a key inferred from ciphertext to a further set of transcriptions.
 
-**Credit.** The source is DECODE, records R5625 to R5659 (digit pages) and R5667 to R5686 (shape-label pages). The archive is the Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346. Use is for research only. Nobody may publish or redistribute the DECODE images.
+[Key and model](#fixed-key-and-model) · [Application](#applying-the-model) · [Measures](#measures-for-historical-ciphertext) · [Shared key](#do-the-records-share-a-key) · [Transcriptions](#comparing-transcriptions-of-r5626-to-r5651) · [Shape labels](#pages-with-shape-labels) · [Prior knowledge](#prior-knowledge) · [Computing limits](#computing-limits) · [Credit](#credit)
 
-**The transcription.** It is a machine transcription of the DECODE images, made in my pipeline. Nobody verified it. This read opens no image.
+This public edition of 13 November 2026 preserves the original rules and numbers.
+"Real" refers to historical ciphertext. A "twin" is an artificial text with a known key.
+At the time of this declaration I had not compared these new readings with the published key.
+See [prior knowledge](#prior-knowledge) for results I already knew.
 
-**The label of every result.** A read with our frozen key, found from the ciphertext alone; not yet checked against the published key. Each number is labelled "real" or "twin".
+<a name="1-what-is-frozen"></a>
 
-## 1. What is frozen
+## Fixed key and model
 
-| Item | What it is | File |
+| Item | Specification |
+| --- | --- |
+| [Key](../../francia-346-leaves/key.tsv) | Use the displayed value for each of 80 pairs in the 13-record group `one2`. Of these, 69 show a letter and 11 show `?`. |
+| Boundaries (`H6`) | A single `6`, a single `2`, one of 80 pairs or an escape |
+| Model of cipher elements | 30 expectation-maximization (EM) steps on every segment of `one2` |
+| Values | A lone `6` separates words. A lone `2` is a null. An escape leaves a gap. |
+| Agreement | Display a letter for a code with at least three tokens if at least 90% of random starts within 100 nats of the best score agree. |
+| Input | Mask doubtful digits and gaps. End a segment at clear text or a page break. |
+| Page test | The share of `6` is at most 0.10. With 20 or more runs, P5 must also be at most 0.30. |
+| Rule 1 | Mask a run of eight or fewer digits at a break for clear text. |
+| Rule 2 | Mask a row with at least three interior escapes if they account for at least 10% of its tokens. |
+
+I rebuilt the model once before 16:12 from the original `one2` input.
+Viterbi decoding reproduced every saved segment in all 13 records.
+The test keeps the displayed values. It runs no new random starts or EM steps on the key.
+
+<a name="2-how-i-apply-them-to-the-new-pages"></a>
+
+## Applying the model
+
+At 16:12 the input reader accepted all 113 files. Of these, 35 pages contain cipher rows.
+The input consists of unverified machine transcriptions. This test uses no images.
+
+1. Apply Viterbi decoding with the fixed model. Run no EM steps on the new text.
+2. Apply rules 1 and 2 as in the earlier study, mask the affected spans and decode again.
+3. Test each of the 35 pages. Read all of them, flag the failures in [the report](READ-digit.md) and exclude those pages from the shared-key test.
+4. Keep the key, model for code boundaries, roles and rules fixed. In particular, read `07` as *l*.
+
+A lone `6` prints a space. A lone `2` prints nothing.
+`·` marks an escape, mask or hidden code. `|` marks clear text and `/` a page end.
+
+<a name="3-the-measures-of-the-read-real"></a>
+
+## Measures for historical ciphertext
+
+Report each measure by record and for the full set.
+
+- **Pair tokens** count two-digit elements under the fixed model.
+- **Coverage** divides pairs that display a letter by all pair tokens.
+- **Unshown output** has three counts. An escape is an unpaired digit other than `6` or `2`.
+  A hidden token belongs to one of the 11 hidden pair types. Masks cover doubts, unread positions and gap notes.
+- **Pairs outside the key** must total zero because the key covers all 80 possible pairs.
+
+The model has no three-digit codes. **P5** measures how often a run between consecutive sixes has odd length.
+Only runs without a two qualify. An odd run may contain a triple, a lone digit or a misread digit.
+P5 cannot distinguish them.
+
+Report the number of runs, odd runs and P5 alongside the earlier values, 0.258 on 260 runs in the new leaves and 0.130 in the pilot.
+
+**The 0.80 rule.** Compute coverage separately for each record and jointly for records that fit.
+Below 0.80 pooled coverage, estimate the cost of a new fit. A new fit requires a separate decision.
+
+[Back to top](#francia-346-test-plan-for-the-later-digit-records)
+
+<a name="4-the-one-key-check-real-code-counts-key-free"></a>
+
+## Do the records share a key?
+
+The digit group contains 23 records. R5625 has no cipher rows, leaving 22.
+Count pairs, lone sixes and lone twos on qualifying pages after masking. Exclude escapes.
+Apply the same model to the pilot records R74 to R78 in `one2`.
+
+| Test | Reference | Procedure |
 | --- | --- | --- |
-| The key | The "shown" letter of each of the 80 pair codes in pool "one2": 69 codes show a letter, 11 show "?" | a local file |
-| The cut | H6: a lone 6, a lone 2, 80 pair codes (a local file) and escapes | a local file |
-| The unit model of the cut | 30 EM steps on every segment of pool "one2" | a local file of the earlier key-free work |
-| The roles | A lone 6 is a word space. A lone 2 is a null and is dropped. An escape is a gap mark. | a local file of the earlier key-free work, section 5 |
-| The agreement rule | 90% or more of the starts within 100 nats give the letter, and 3 or more tokens | applied already in the "shown" column of a local file |
-| The loader | Doubts and gaps become masks. A cleartext break and a page end each end a segment. | a local file of the earlier key-free work |
-| The page gate | Share of 6 at most 0.10, and P5 at most 0.30 when a page has 20 or more runs | a local file of the earlier key-free work |
-| The suspect rules | Rule 1: a run of 8 or fewer digits at a cleartext break. Rule 2: a row with 3 or more interior escapes that are 10% or more of its tokens. | a local file of the earlier key-free work |
+| A | Pooled pilot | Score bits per token under the pilot unigram model with 0.5 added to each count. Permute the record and pilot tokens 999 times, seed 2026111451. |
+| B | Other 21 new records | Leave out each record in turn and run 999 permutations. |
 
-- I rebuilt the unit model once from the earlier key-free work's pool "one2" input (before 16:12). Its Viterbi parse equals the earlier key-free work's saved parse on all 13 records, with no segment that differs.
-- I use the "shown" column unchanged. I run no start and no EM step on a key.
+### Artificial controls
 
-## 2. How I apply them to the new pages
+Make six single-key twins with the same generator and seeds as the earlier study.
+Use Italian with seeds 2026111181, 2026111182 and 2026111183.
+Use seed 2026111181 for each of Latin, French and Spanish.
 
-- **Input:** the 113 files of a local file. The earlier key-free work's loader reads all 113 files with no error (checked at 16:12). 35 pages hold cipher rows.
-- **The parse:** the frozen unit model, Viterbi only. No EM step runs on new text.
-- **The suspect rules:** I apply rules 1 and 2 to the new pages, as the earlier key-free work did to its new leaves. A suspect stretch becomes masks. Then the frozen model parses the stream again.
-- **The page gate:** I compute it for each of the 35 pages.
-  - A page that fails stays out of the one-key check, as in the earlier key-free work.
-  - A page that fails is still read. `READ-digit.md` marks it.
-- **The text:** the form of a local file of the earlier key-free work. A lone 6 is a space. A lone 2 is dropped. `·` marks an escape, a mask or a hidden code. `|` marks a cleartext break. `/` marks a page end.
-- **No change of key, cut, role or rule.** Code 07 reads "l", as frozen (see section 6).
+Match the lengths, masks and breaks of the 13 records in `one2` followed by the 22 new records.
+Take the frequencies of lone sixes and lone twos from `one2`.
 
-## 3. The measures of the read (real)
+One detail changes from the earlier study, which fitted the model to each entire twin.
+Fit each twin's model only on the part corresponding to `one2` and apply it to all records.
+This matches the treatment of the historical text.
 
-Each measure is given for each record and for all records.
+### Decisions and power
 
-- **Pair tokens:** the tokens of two digits under the frozen cut.
-- **Share shown:** the pair tokens whose code shows a letter, over all pair tokens. This is the earlier key-free work's coverage measure.
-- **Tokens that the key does not show,** as three separate counts:
-  - escapes: a lone digit other than 6 and 2, which no code holds;
-  - hidden tokens: pair tokens of the 11 codes that the rule hides;
-  - masks: doubtful or unread positions and gap notes.
-- **Pair types outside the key:** the key holds all 80 pair codes of the cut. So this count is 0 by construction. I report it as a check.
-- **Three-digit codes:** the frozen cut has none, by construction. The key-free proxy is the earlier key-free work's P5:
-  - P5 is the odd share of the runs between two 6 signs that hold no 2;
-  - an odd run needs a three-digit code, a lone digit or a misread digit;
-  - so P5 cannot tell these three causes apart;
-  - I report the runs, the odd runs and P5, beside the earlier key-free work's values (new leaves 0.258 on 260 runs; pilot 0.130).
-- **The .80 rule:** I compute the share shown on the records that fit (section 4), pooled, and on each record. If the pooled share is under .80, I propose a new fit with its price. I do not launch it without the coordinator's ruling.
+Compare the excess score for each record with the largest excess for the same position across the six twins.
 
-## 4. The one-key check (real code counts; key-free)
+| Result | Rule |
+| --- | --- |
+| Differs | *p* below 0.05 and excess above the largest twin excess |
+| Not decided | *p* below 0.05 only |
+| Fits | All other cases |
 
-This is the earlier key-free work's check (a local file, section 4) on the new records.
+To estimate sensitivity, change a quarter of each record's code types in each of 100 draws.
+Run 199 permutations per draw. Report the fraction with test A *p* below 0.05.
+Flag low power on small records.
 
-- **Records:** the 23 digit records. R5625 has no cipher row, so it has no token. So 22 records enter.
-- **Tokens:** the frozen parse of the clean pages of each record, after the suspect rules. Pairs, lone 6 and lone 2 count. Escapes are dropped.
-- **The pilot:** R74 to R78 from the earlier key-free work's pool "one2" input, with the same frozen parse.
-- **Test A:** each record against the pooled pilot. The measure is bits per token under an add-0.5 unigram of the pilot. The null permutes the tokens of the record and the pilot. 999 permutations, seed 2026111451.
-- **Test B:** each record against the other 21 new records (leave one out). 999 permutations.
-- **The control (twin):** six one-key twins, with the seeds and the twin writer of the earlier key-free work.
-  - Languages and seeds: Italian 2026111181, 2026111182 and 2026111183; Latin, French and Spanish 2026111181.
-  - The template is the earlier key-free work's 13 pool "one2" records, then the 22 new records, with their sizes, masks and breaks.
-  - The lone 6 and lone 2 shares come from pool "one2".
-- **A deviation, declared now.** The real side uses the frozen unit model, fitted on pool "one2". So each twin's unit model is fitted on the twin's pool "one2" part only and applied to all its records. The earlier key-free work fitted each twin's model on the whole twin.
-- **The reading, by record slot (the earlier key-free work's rule):**
-  - "differs": p below 0.05 and an excess above the largest excess of the same slot in all six twins;
-  - "not decided": p below 0.05 only;
-  - "fits": else.
-- **Power:** for each record, the share of 100 draws with a test-A p below 0.05 when a quarter of its code types get new codes (199 permutations each). Small records have low power, and the report says so.
-- **The old split:** I run the same check on the earlier split of R5626 to R5651, as a report. The newer text is the main result.
+Repeat the check on the earlier split of R5626 to R5651 for comparison.
+The new text supplies the main result.
 
-## 5. The comparison with the earlier key-free work's read (records R5626 to R5651)
+<a name="5-the-comparison-with-the-earlier-key-free-works-read-records-r5626-to-r5651"></a>
 
-- **Old:** the earlier split (a local file, its cleared list). **New:** this split.
-- Both go through the same frozen pipeline and the pool "one2" key.
-- For each record, I give: pair tokens, the share shown and the letters equal by alignment of the two decoded texts.
-- For each name, place and date in a local file of the earlier key-free work, I say whether it still reads in the new text.
-- The earlier key-free work's appendix records (R5642, R5645, R5646, R5649, R5650 and R5651) used the pool "all" key. Here they use the pool "one2" key. I say so beside their rows.
+## Comparing transcriptions of R5626 to R5651
 
-## 6. The shape-label pages: structure only (real)
+Use the same model and `one2` key for the earlier selection and the new one.
+For each record, report pair counts, coverage and the share of matching letters after alignment.
+Check whether each previously identified name, place and date remains legible.
 
-There is no fit on these pages. A label is local to its page. So every count of label types or repeats stays inside one page.
+Mark the six appendix records that previously used the `all` key.
+They are R5642, R5645, R5646, R5649, R5650 and R5651. Here they use `one2`.
 
-### 6.1 The measures
+[Back to top](#francia-346-test-plan-for-the-later-digit-records)
 
-- **For each page, record and all:** tokens, doubtful tokens, label types, tokens for each type, the five commonest labels and their shares.
-- **Repeated groups:** for each n from 2 to 6, the label groups that occur 2 or more times on one page. A gap or a clear mark breaks a group. A mark (`·`, `—`, `_`) holds no position and is skipped. As a reference, I give the mean count of 20 shuffles of the same page.
-- **Descriptive only:** the unigram entropy and the index of coincidence of each page. The references are the digits of the digit pages and the letters of the Italian twin text.
-- **Token rules:** a doubtful label `x?` counts as `x`. `[a|b?]` counts as `a`. `[?]` is a token but not a label type. `n{bar}` is its own label.
+<a name="6-the-shape-label-pages-structure-only-real"></a>
 
-### 6.2 The one question: the digit cipher in another notation, or another system?
+## Pages with shape labels
 
-- **The primary measure, K95:** the smallest number of label types that hold 95% of a page's labelled tokens.
-  - The digit cipher has 10 signs. So "ten-sign" means K95 of 10 or less.
-  - "More signs" means K95 of 14 or more.
-  - From 11 to 13, the measure does not decide.
-- **The check of the pair structure, S:**
-  - For each label c with 30 or more tokens on the page, and each "null" choice d (none, or a label with 20 or more tokens), I take the runs between two consecutive c that hold no d.
-  - S is the smallest odd share of those runs over all choices of c and d, with 20 or more runs.
-  - The digit cipher gives P5 of 0.11 to 0.27 on clean pages (the earlier key-free work). A random order gives about 0.5.
-  - "Pair structure" means S of 0.30 or less, and S below the 1st percentile of 199 shuffles of the same page (seed 2026111261).
-- **A positive control:** I run S on the clean digit pages, with the digits as labels. If fewer than 80% of those with 20 or more runs show pair structure, S does not inform. Then the verdict rests on K95 alone.
-- **The verdict for each page:**
-  - "the digit cipher in another notation": ten-sign and pair structure;
-  - "another system": more signs and no pair structure;
-  - "not decided": every other case, and pages with fewer than 200 labelled tokens.
-- **The verdict for all:** "another system" if 75% or more of the decided pages say so. "The digit cipher" if 75% or more say that. Else "mixed or not decided".
-- **A caveat:** a transcriber can split one digit shape into several labels (for example `[g|9?]`). This raises K95. The S check guards this case only in part.
+Test structure only. A label applies to a single page.
+Count types and repetitions within each page, without fitting a key.
 
-### 6.3 What a fit would need
+<a name="61-the-measures"></a>
 
-I state the letter model, the size, the twins and the price. I run no fit.
+### Measures
 
-## 7. Exposure
+Report tokens, doubtful tokens, label types and their counts, and the five most frequent labels with their shares.
+Give figures by page, by record and overall.
 
-- I read the brief, and the plan, the frozen read, the key and the code of the earlier key-free work.
-- The brief sent me to the public `francia-346-leaves/README.md`. It states some results of a check against the published key:
-  - code 07 stands for h in the published key, where our key reads "l";
-  - 22 of our 80 pair codes are syllables (for example che, per and di), 8 are nulls and 10 are false pairs;
-  - the published key has three-digit codes for words and names.
-- **I use none of this.** Code 07 reads "l". The cut stays H6. No choice here depends on these facts. The three-digit measure comes from the brief and from the earlier key-free work's P5.
-- I opened no key file, no grade file, no clear text, no image and nothing in the sealed decode folder.
+- **Repeated groups.** For each length from 2 to 6, count groups occurring at least twice on one page.
+  Break groups at gaps or clear text. Skip `·`, the sign U+2014 and `_` without consuming a position.
+  Compare with the mean over 20 shuffles of that page.
+- **Descriptive measures.** Compare each page's unigram entropy and index of coincidence with the digit pages and Italian twin letters.
+- **Labels.** Count `x?` as `x` and `[a|b?]` as `a`. Count `[?]` as a token without a label type.
+  Treat `n{bar}` as a distinct label.
 
-## 8. Compute
+<a name="62-the-one-question-the-digit-cipher-in-another-notation-or-another-system"></a>
 
-- Local only, at most 2 workers. Before each job: fewer than 11 heavy jobs, more than 8 GB free and a 1-minute load under 28.
-- No paid compute.
+### Does the notation represent the digit cipher?
+
+**K95** is the smallest number of label types covering 95% of a page's labelled tokens.
+The digit cipher uses ten signs. K95 at most 10 indicates "ten-sign", 14 or more indicates "more signs", and 11 to 13 is inconclusive.
+
+**S** tests whether the labels form pairs.
+
+1. Try each label *c* with at least 30 tokens as a separator. For each, try no null or any label *d* with at least 20 tokens.
+2. Take runs between consecutive occurrences of *c* that contain no *d*. Require at least 20 runs.
+3. Calculate the fraction of odd-length runs for each choice. S is the smallest fraction.
+4. Require S at most 0.30 and below the first percentile of 199 shuffles of the page (seed 2026111261).
+
+For comparison, the earlier study found P5 between 0.11 and 0.27 on clean digit pages. A random order gives about 0.5.
+Run S on those pages with digits as labels.
+If fewer than 80% of pages with at least 20 runs show pair structure, base the decision on K95 alone.
+
+| Page result | Rule when S is informative |
+| --- | --- |
+| Digit cipher in another notation | Ten-sign and pair structure |
+| Another system | More signs and no pair structure |
+| Not decided | All other cases, including fewer than 200 labelled tokens |
+
+For the full set, use a verdict if at least 75% of decided pages support it.
+Otherwise report "mixed or not decided".
+Splitting one digit shape across labels, as in `[g|9?]`, can raise K95. S only partly addresses that problem.
+
+<a name="63-what-a-fit-would-need"></a>
+
+### Requirements for a fit
+
+Specify the letter model, input size, twins and cost. This test includes no fit.
+
+<a name="7-exposure"></a>
+
+## Prior knowledge
+
+I knew the earlier method, result, inferred key and implementation.
+The [first study](../../francia-346-leaves/README.md) reported three findings from its comparison with the published key.
+
+- The published value of `07` is *h*. The inferred key gives *l*.
+- Of 80 pairs, 22 represent syllables such as *che*, *per* and *di*, eight are nulls and ten are false pairs.
+- Three-digit codes stand for words and names.
+
+These findings do not change the model, key or thresholds. I retain `H6` and the earlier P5 measure.
+I did not consult the published key file, scoring files, plaintext, images or separate decryption for this test.
+
+<a name="8-compute"></a>
+
+## Computing limits
+
+The declaration allowed up to two local workers and no paid computing.
+The starting conditions were fewer than 11 heavy jobs, more than 8 GB free and a one-minute load below 28.
+
+## Credit
+
+Archivio Apostolico Vaticano, Segreteria di Stato, Francia 346.
+[DECODE](https://de-crypt.org/decrypt-web/RecordsList) (DECRYPT) supplied the source images for R5625 to R5659 (digits) and R5667 to R5686 (shape labels).
+The images are for research only. Publication or redistribution requires the archive's permission.
+
+[Key and first reading](README.md) · [Back to top](#francia-346-test-plan-for-the-later-digit-records)

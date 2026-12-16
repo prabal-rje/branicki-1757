@@ -1,86 +1,98 @@
-# Guastalla, 24 September 1717: the duke refuses a "lettera reversale"
+# Guastalla, 24 September 1717. The duke refuses a "lettera reversale"
 
-A letter partly in cipher from Antonio Ferdinando Gonzaga, Duke of Guastalla, to a correspondent who is not named. The Emperor's court offers the duke a grant of land, on condition that the duke gives up older claims. The duke refuses that condition.
+Antonio Ferdinando Gonzaga, Duke of Guastalla, will accept a grant of land from the imperial court only on his family's old terms.
+The land brings in too little to justify surrendering his rights.
 
-- **Where:** Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera A, "Antonio Ferdinando, duca di Guastalla", cc. 15-16.
-- **Scans:** https://lodovico.medialibrary.it/media/schedadl.aspx?id=848189d6-1008-497b-bcde-0e3a3ad9757f
-- **Ledger:** catalogue 1569 at https://github.com/dbourdeau/cyphersolver lists this letter as open, together with two other Campori letters (1612 and 1725). This folder covers only the Guastalla letter.
+[Italian](reading.md) · [English](translation.md) · [Summary](#what-it-says) · [The cipher](#the-cipher) · [Checks](#decipherment) · [Date](#the-date) · [Names](#the-names) · [Earlier work](#earlier-work) · [Status](#status) · [Files](#files)
+
+Biblioteca Estense Universitaria, Modena, Autografoteca Campori, **Lettera A, "Antonio Ferdinando, duca di Guastalla", cc. 15-16**.
+[Manuscript images](https://lodovico.medialibrary.it/media/schedadl.aspx?id=848189d6-1008-497b-bcde-0e3a3ad9757f).
 
 ## What it says
 
-- The correspondent's letter of the 15th brings news from the imperial court. Trautson has come back from the country, and Starhemberg and Trautson are expected the next week.
-- The duke cannot answer until the correspondent says plainly whether the court has dropped its demand for a "lettera reversale".
-- That letter would have the same effect as the eleventh article of the declaration, or a worse one. It would be a silent abdication of the duke's rights, and the duke will never agree to it.
-- The duke will accept the land only in the form of the old investitures granted to the family's forebears, with no harm to the duke or the duke's heirs.
-- The income of the land is too small to justify any loss of those rights.
-- The clear closing wishes the correspondent's son, "il Signor Contino", a return to health.
+An unnamed correspondent writes on the 15th with news from the imperial court.
+Trautson has returned from his estates. The writer expects Starhemberg and Trautson the following week.
 
-Read it: [Italian](reading.md), [English](translation.md).
+The duke wants a clear answer. Has the court dropped its demand for a *lettera reversale*?
+He says signing it would have the same effect as the eleventh article of the declaration, or worse.
+It would amount to a tacit surrender of his rights.
+
+He will accept the grant on the terms of the old investitures to his forebears, without prejudice to himself or his heirs.
+In the clear closing he wishes the correspondent's son, "il Signor Contino", a return to health.
 
 ## The cipher
 
-- Most letters are two-digit numbers in alphabet order, from a = 30 to z = 67. The letter b = 25 is an exception.
-- A word may end in one single digit for its last vowel: 5 a, 6 e, 7 i, 8 o, 9 u.
-- A few short numbers stand for whole words. From context, 2 is "che", 18 is "non" and 1 is "e". About ten other code numbers stay unread. They probably stand for names and titles.
+Most letters have two-digit numbers in alphabetical order from `a = 30` to `z = 67`.
+The exception is `b = 25`. A single final digit can encode a word's last vowel.
 
-`key.tsv` gives every number.
+| Final digit | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- |
+| Vowel | a | e | i | o | u |
 
-## How it was read
+Context gives three probable whole words, `2 = che`, `18 = non` and `1 = e`.
+About ten other numbers probably stand for names or titles. The [key](key.tsv) lists every number.
 
-From the ciphertext alone, with no other letter, key or crib.
+<a name="how-it-was-read"></a>
 
-Bespoke count matching and a bespoke fit, both based on Italian letter counts, found the key.
+## Decipherment
 
-- **Transcription:** two passes agree on 92.0% of 3,064 digits. One pass had read the writer's 3 and 7 the other way round on two pages, and that was corrected first. Every difference was settled on the scan. In 22 places, the sense of the text chose between two shapes.
-- **Score:** the key scores -2.04 nats per letter under an Italian model. Three shuffled copies of the text, each put through the same fit, score -3.69 to -3.75.
-- **Held-out half:** a key found from the first half alone agrees with the full key on 98.3% of the second half.
-- **Blind read:** a reader with no context called the text "Italian, virtually certain", and it called two shuffled controls noise. It translated about 85% of the sense, with the same gist.
+I matched Italian letter counts and fitted the key from this ciphertext alone, without another letter, a known phrase or a key sheet.
 
-One limit: in the first digit of a pair, the writer's 3 and 7 are hard to tell apart. Where the two passes disagreed there, the transcription writes 3. The key gives each 3x pair and its 7x twin the same letter, so this loses no reading. But it is a convention, not a fact of the scan.
+One transcription reversed the writer's 3 and 7 on two pages. After correcting that reversal, two transcriptions agreed on 92.0% of 3,064 digits.
+I checked each difference on the scan. In 22 places context decided between the two shapes.
+
+Where the first digit of a pair could be either 3 or 7, I wrote 3 when the two transcriptions differed.
+The key gives each `3x` pair and its `7x` counterpart the same letter. This convention leaves the plaintext unchanged.
+
+| Check | Result |
+| --- | --- |
+| Italian model | -2.04 nats per letter. The same fit on three shuffled copies gave -3.69 to -3.75. |
+| Held-out half | A key fitted to the first half agreed with the full key on 98.3% of the second half. |
+| Blind reading | A reader without context reported "Italian, virtually certain", rejected two shuffled controls as noise and translated about 85% with the same sense. |
+
+[Back to top](#guastalla-24-september-1717-the-duke-refuses-a-lettera-reversale)
 
 ## The date
 
-The dateline reads "Guastalla 24 7bre 1717". In letters of this time, "7bre" means September. The catalogue gives 24 July 1717.
+The dateline reads "Guastalla 24 7bre 1717". The abbreviation "7bre" means **September**.
+The catalogue gives 24 July 1717.
 
-Ireneo Affò's history of Guastalla (vol. IV, 1785) tells of talks that led to an imperial draft of January 1718. That fits the September date.
+Ireneo Affò's history of Guastalla (vol. IV, 1785) describes negotiations that led to an imperial draft in January 1718.
+That sequence fits the September date.
 
 ## The names
 
-- "Trauston" and "Starhemberg" read as names in the cipher. They match ministers at the imperial court in 1717: Prince Trautson and a Count Starhemberg. I have not checked this in print.
-- The code pair 92 93, before "per cui", may stand for the Emperor. That is a guess.
+The cipher gives "Trauston" and "Starhemberg". They fit Prince Trautson and a Count Starhemberg, ministers at the imperial court in 1717.
+I have not checked this in print.
+
+The paired codes 92 93 before "per cui" may refer to the Emperor.
 
 ## Earlier work
 
-As far as I checked, nobody has read this letter. That is not proof that nobody has.
+[CypherSolver](https://github.com/dbourdeau/cyphersolver) catalogue 1569 originally listed this letter as open alongside Campori letters of 1612 and 1725.
+This reading covers only Guastalla. I checked the catalogue, target folders and issues on 7 November 2026.
 
-**Checked:**
+I found no earlier reading, draft, clear copy or key in the following sources.
 
-- The ledger's catalogue, target folders and issues, live on 7 November 2026.
-- All four pages of the letter, and the 13 other items in the same folder. None holds a clear copy, a key or a draft of this letter.
-- Two catalogue searches: Campori records from Guastalla in 1716 to 1718, and Campori records marked "cifrata" from 1710 to 1725.
-- Searches by name, and Affò's history, vol. IV. Affò tells the events, but does not quote or decipher this letter.
+- The letter's four pages and the 13 other items in the folder.
+- Campori records from Guastalla for 1716 to 1718, and records marked "cifrata" for 1710 to 1725.
+- Searches by name and Affò, vol. IV. Affò recounts the events without quoting or deciphering this letter.
 
-**Not checked:**
-
-- The papers of the recipient, who is not named.
-- The papers of the Gonzaga of Guastalla in Parma and Mantua, and the imperial archives in Vienna. A draft or a clear copy may survive there.
+The recipient's papers remain unexamined. A draft or clear copy may survive among the Gonzaga papers in Parma or Mantua, or in the imperial archives in Vienna.
 
 ## Status
 
-The cipher part reads as sense, apart from about ten code groups and a few doubtful passages. The reading marks each one.
+[CypherSolver](https://dbourdeau.github.io/cyphersolver/guastalla1717.html) lists a partial reading with the "key recovered from ciphertext-only".
+Its maintainer reapplied the key without the scans and reproduced 95.2% of 1,668 letters.
 
-The cipher ledger holds a page for this reading, filed as "key recovered from ciphertext-only" and read in part: https://dbourdeau.github.io/cyphersolver/guastalla1717.html
-
-- Its maintainer ran a decryption with my key again, without the scans. It matches my decryption on 95.2% of 1,668 letters.
-- He calls his word-list control weak. My key puts 35.2% of the letters in listed words, and the best of 300 shuffled keys puts 34.5%.
-- The record of this is issue #329: https://github.com/dbourdeau/cyphersolver/issues/329
+His [word-list test in issue 329](https://github.com/dbourdeau/cyphersolver/issues/329) gives weak support.
+The recovered key places 35.2% of letters in listed words. The best of 300 shuffled keys places 34.5%.
+The reading marks the unresolved groups and doubtful passages.
 
 ## Files
 
-- `reading.md`: the letter in Italian
-- `translation.md`: the letter in English
-- `transcription.txt`: the numbers and the clear parts, line by line
-- `decryption.txt`: the decryption, line by line
-- `key.tsv`: the key
+[Italian](reading.md) · [English](translation.md) · [Transcription](transcription.txt) · [Line-by-line decryption](decryption.txt) · [Key](key.tsv)
 
-© 2026 Prabal Gupta. First published here, 7 November 2026. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. First published here on 7 November 2026. Reuse with attribution under CC BY 4.0.
+
+[All collections](../README.md) · [Back to top](#guastalla-24-september-1717-the-duke-refuses-a-lettera-reversale)

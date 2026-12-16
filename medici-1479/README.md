@@ -1,82 +1,91 @@
-# Toledo, 1479: a cipher letter to Lorenzo de' Medici
+<a name="toledo-1479-a-cipher-letter-to-lorenzo-de-medici"></a>
 
-An unsigned letter to Lorenzo de' Medici from the court of Castile, partly in cipher. It is read in part.
+# A cipher letter to Lorenzo de' Medici from Toledo, 1479
 
-- **Where:** Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 171 (old c. 203).
-- **Scans:** the archive's viewer, https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79510
-- **Address and date:** the verso reads "Magnifico et generoso domino Lorenzo de' Medici ... Firenze", with the note "1479 / Di Spagna / a dì 31 d'agosto". The letter ends "In Toledo a ⟨30⟩ di ⟨56⟩", where ⟨56⟩ is an unread code group.
-- **Ledger:** catalogue 2322 at https://github.com/dbourdeau/cyphersolver lists it as a bare cipher letter, not yet attempted.
+An unnamed correspondent at the court of Castile writes about a defensive league, a possible betrothal and a tithe on the clergy.
+Numbers and symbols conceal most of the people involved.
+
+[Italian](reading.md) · [English](translation.md) · [Summary](#what-it-says) · [The key](#the-key) · [Checks](#checks) · [Gaps](#open-questions) · [Earlier work](#earlier-work) · [Status](#status) · [Files](#files)
+
+Archivio di Stato di Firenze, Mediceo avanti il Principato, **filza LXXII, doc. 171 (old c. 203)**.
+[Manuscript images](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79510).
+
+The verso addresses "Magnifico et generoso domino Lorenzo de' Medici ... Firenze" and bears the note "1479 / Di Spagna / a dì 31 d'agosto".
+The letter itself ends "In Toledo a ⟨30⟩ di ⟨56⟩". The group ⟨56⟩ remains unread.
 
 ## What it says
 
-Code numbers and symbols hide most persons. They are shown here as ⟨code⟩. No sentence of the cipher is whole yet.
+The following passages survive in an otherwise incomplete reading. Angle brackets enclose unresolved codes.
 
-- The writer sent his last letter through a merchant's house at Seville.
-- ⟨code⟩ has concluded, or will conclude, a league ("lega") "a difensione degli stati": for the defence of the states.
-- Some parties show "sì poca fermeza": so little firmness.
-- "farà loro buona cera e gl'enpierà di buone parole": someone will greet them warmly and fill them with fine words. The subject is not written.
-- In a passage that names Santiglana and Osma, someone "mostra esere afezionato a V. M.": he shows himself devoted to Your Magnificence. The writer adds: "ve ne potete fidare", you can trust him.
-- A brother of his, ⟨code⟩, is the "chomandatore magore d'Alchantara", the comendador mayor of Alcántara. He is "molto mio amico", a very close friend of the writer.
-- With the queen, "con lei si farà l'acordo": an agreement will be made. Someone "è d(i)sposata", is married or betrothed, to ⟨code⟩ of ⟨code⟩. The word is not secure.
-- A legate had come on behalf of ⟨code⟩. ⟨code⟩ has accepted "una decima a preti", a tithe on the clergy, and ⟨code⟩ "tocha la metà", receives half.
-- "visto il pocho amore che è tra loro": seeing the little affection between them.
+| Lines | Passage |
+| --- | --- |
+| [1 to 5](reading.md#lettera) | The writer sent his last letter through a merchant's house in Seville. ⟨code⟩ has concluded, or will conclude, a league ("lega") "a difensione degli stati", for the defence of the states. Some parties show "sì poca fermeza", so little firmness. |
+| [12](reading.md#l12) | "Farà loro buona cera e gl'enpierà di buone parole". Someone will greet them warmly and fill them with fine words. The subject is absent. |
+| 14 to 17 | The writer mentions Santiglana and Osma. A man "mostra esere afezionato a V. M.", devoted to Your Magnificence. "Ve ne potete fidare" means "you can trust him". His brother, ⟨3⟩, is "chomandatore magore d'Alchantara", the *comendador mayor* of Alcántara, and "molto mio amico", a close friend of the writer. |
+| [22 to 23](reading.md#l22) | "Con lei si farà l'acordo" promises an agreement with the queen. "È d(i)sposata" suggests marriage or betrothal to ⟨28⟩ of ⟨P1⟩. The verb is uncertain. |
+| 24 to 26 | A legate had come on behalf of ⟨D⟩. The passage mentions acceptance of "una decima a preti", a tithe on the clergy. ⟨P1⟩ "tocha la metà", receives half. |
+| [29 to 30](reading.md#l29) | "Visto il pocho amore che è tra loro", seeing how little affection there is between them. |
 
-Read it: [Italian](reading.md), [English](translation.md).
-
-**Context.** In 1479 Florence was at war with the Pope and the King of Naples, after the Pazzi conspiracy of 1478. Castile and Portugal made peace at Alcáçovas on 4 September 1479. Queen Isabella had negotiated it with Beatriz of Portugal, and the treaty arranged royal betrothals. The letter names neither event in clear. The link is my inference.
+After the Pazzi conspiracy of 1478, Florence was at war with the Pope and the King of Naples.
+Castile and Portugal made peace at Alcáçovas on 4 September 1479.
+Queen Isabella negotiated with Beatriz of Portugal, and the treaty arranged royal betrothals.
+Neither event appears by name in the clear text. Their connection to the letter is an inference.
 
 ## The key
 
-- One sign stands for each letter, mostly in letter-like shapes. Two signs both write h.
-- Word division is kept. Clear words stand between the cipher runs.
-- Code numbers and nomenclator symbols, such as a Φ with two dots, stand for persons and other words. They stay unread: 60 occurrences, listed in `codes.md`.
-- `key.tsv` gives the values and the words that fix them.
+Most signs resemble letters. One sign usually represents one letter, but two signs represent `h`.
+The cipher preserves word divisions and alternates with clear words.
+Numbers and special symbols such as Φ with two dots form a separate nomenclator for names and other terms.
 
-I worked with AI models. They transcribed the signs from the archive's images and found the key from the cipher alone, with the clear words as cribs. Then they re-read every doubtful sign against the images, and kept one value for each sign. No key sheet of this cipher is known.
+AI models transcribed the signs from the scans and recovered the [key](key.tsv) from the ciphertext, using the clear words as clues.
+They rechecked every doubtful sign against the images and kept one value per sign. No key sheet is known.
 
 ## Checks
 
-- **Independent review:** a second AI model checked every changed reading against the key and the images. It found no reading that the signs contradict. Its points of doubt are applied below and in the files.
+| Test | Result |
+| --- | --- |
+| Italian word list | 65.3% of letter positions fall in words from a 15th-century list. Across 200 shuffled keys the mean is 1.9% and the maximum 11.4%. |
+| Blind reading | A reader who saw only the early decryption agreed on 30 of 31 words and contradicted none. |
+| Image comparison | A second AI model checked every revised reading against the images and key. It found no contradiction. The reading marks the remaining doubts. |
+| Simulations | On Italian texts of the same structure with 5% of signs misread, accuracy ranged from 98.5% to 99.8%. |
 
-- **Extent, by words:** of 113 cipher words, 88 are read in full (77.9%), 21 hold a doubtful letter, and 4 are open. The 60 code items for persons and other words are not read.
-- **Extent, by letters:** of 730 letter positions in the cipher, 663 are read (90.8%), 47 are doubtful (6.4%) and 20 are open (2.7%).
-- **Word-list control:** under the key, 65.3% of the cipher's letter positions fall in words of a 15th-century Italian word list. 200 shuffled keys give 1.9% on average, and 11.4% at most.
-- **Blind check, first stage:** a reader that saw only the early decode agreed with 30 of its 31 read words, and contradicted none.
-- **Method check:** Italian test texts of the same shape, with 5% of the signs misread, read at 98.5% to 99.8%.
+[Back to top](#a-cipher-letter-to-lorenzo-de-medici-from-toledo-1479)
 
-## What stays open
+<a name="what-stays-open"></a>
 
-- Seven spans hold 43 unsettled positions, in lines 4, 8, 12, 13, 22 and 29.
-- The clear hand in lines 19–20, 28 and 33–35 is only partly read.
-- No coded person is identified, and the writer is not named.
-- The archive serves the images at 1,272 by 1,848 pixels, so the cipher signs are only 8 to 14 pixels high. Sharper photographs should settle most doubtful signs.
+## Open questions
+
+Seven passages contain 43 unsettled positions in lines 4, 8, 12, 13, 22 and 29.
+The clear handwriting in lines 19 to 20, 28 and 33 to 35 is only partly legible.
+No complete cipher sentence survives in the reading. The writer and all coded persons remain unidentified.
+
+At the viewer's resolution of 1,272 by 1,848 pixels, each sign stands only 8 to 14 pixels high.
+Sharper photographs could resolve many of the doubtful shapes.
 
 ## Earlier work
 
-As far as I checked, nobody has published a reading of this letter. That is not proof that nobody has.
+The *Archivio mediceo avanti il Principato. Inventario*, vol. III (1957), p. 183 lists "Anonimo. (De Spagna, 1479 ago. 31), n. 171".
+It gives no contents and omits the cipher.
+On 8 November 2026 [CypherSolver](https://github.com/dbourdeau/cyphersolver) catalogue 2322 listed the letter without a decipherment attempt.
+Searches for the shelfmark and the contents yielded no earlier published reading.
 
-**Checked:**
-
-- the printed inventory, *Archivio mediceo avanti il Principato. Inventario*, vol. III (1957), p. 183. It lists "Anonimo. (De Spagna, 1479 ago. 31), n. 171", with no content, and it does not mark the cipher;
-- the ledger, live on 8 November 2026;
-- web searches for the shelfmark and for the content.
-
-**Not checked:**
-
-- *Lettere di Lorenzo de' Medici*, vols. III and IV, ed. Nicolai Rubinstein. Their notes cite letters that Lorenzo received. Someone with these volumes should check them for this letter.
-- Studies of Florentines in Castile in 1478 to 1480.
+Two sources remain unchecked. The notes to *Lettere di Lorenzo de' Medici*, vols. III and IV, ed. Nicolai Rubinstein, cite incoming letters.
+Studies of Florentines in Castile from 1478 to 1480 may also mention this one.
 
 ## Status
 
-Read in part: 88 of 113 cipher words (77.9%), and 90.8% of the cipher's letter positions. About 60 code items stay unread. That is below the ledger's bar for a complete reading.
+| Unit | Total | Read in full | Doubtful | Open |
+| --- | ---: | ---: | ---: | ---: |
+| Cipher words | 113 | 88 (77.9%) | 21 | 4 |
+| Letter positions | 730 | 663 (90.8%) | 47 (6.4%) | 20 (2.7%) |
+
+The [60 code occurrences](codes.md) comprise 35 numbers and 25 symbols. These and two separate ink blots fall outside the letter counts.
+The reading falls short of CypherSolver's threshold for a complete solution.
 
 ## Files
 
-- `reading.md`: the letter in Italian, with doubts and gaps marked
-- `translation.md`: the letter in English
-- `transcription.txt`: the signs and the clear parts, line by line
-- `decryption.txt`: each cipher word, its literal decode and its reading
-- `key.tsv`: the key
-- `codes.md`: the code groups and symbols that stay unread
+[Italian](reading.md) · [English](translation.md) · [Signs and clear passages](transcription.txt) · [Literal and edited readings by word](decryption.txt) · [Key](key.tsv) · [Unresolved groups](codes.md)
 
-© 2026 Prabal Gupta. First published here, 8 November 2026. Released under CC BY 4.0: reuse it, and credit me.
+© 2026 Prabal Gupta. First published here on 8 November 2026. Reuse with attribution under CC BY 4.0.
+
+[All collections](../README.md) · [Back to top](#a-cipher-letter-to-lorenzo-de-medici-from-toledo-1479)

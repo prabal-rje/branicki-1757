@@ -1,21 +1,22 @@
-# The number codes
+<a name="the-number-codes"></a>
 
-Two codes are in these letters.
+# Number codes in the Branicki correspondence
 
-- Letters 446, 1398, 1399 and 1400 share one table. Its numbers run in alphabetical order, with a block of number words near the end.
-- Letter 1401 has its own cipher and its own small code. Its numbers are not in alphabetical order.
+The French letters share an alphabetical code for names, titles and places. The Polish letter 1401 uses a separate code without alphabetical order.
+
+[Evidence](#the-rule-for-a-value) · [French code](#the-french-table-fixed-values) · [Number words](#number-words) · [Punctuation and nulls](#not-words) · [Polish code](#letter-1401-fixed-values) · [Open groups](#unresolved-codes-and-proposed-readings)
 
 ## The rule for a value
 
-A value is fixed when one of these holds:
+I accept a value when at least one of the following applies.
 
-- the clear text of the same letter names the same thing in the same place;
-- the value fits every use, and it is used two or more times;
-- a contemporary text confirms it, such as Matuszewicz's memoirs.
+- A clear passage in the same letter names the same thing in the same place.
+- The number occurs at least twice and the value fits every use.
+- A contemporary source, such as Matuszewicz's memoirs, confirms the value.
 
-In the French table the value must also fit its place in the alphabetical order. A value that meets none of these stays a guess, and the reading shows it as `[?word]`. A history written later, such as Konopczyński (1909), can support a guess, but it does not fix it.
-
-Letter 131 of the same fonds uses the same key and table. Its uses count as evidence here.
+In the French code the value must also fit its position in the alphabet.
+The evidence comes from letters [446](../reading_446.md), [1398](1398/reading.md), [1399](1399/reading.md), [1400](1400/reading.md) and [131](../agad-131/reading.md).
+A later history such as Konopczyński (1909) can support a proposal. On its own it leaves the reading marked `[?word]`.
 
 ## The French table: fixed values
 
@@ -43,9 +44,12 @@ Letter 131 of the same fonds uses the same key and table. Its uses count as evid
 | 660 | russienne(s) | "une autre armée [660]", "les troupes [660]" |
 | 740, 741 | Tribunal | "au [740] de mille sept cent cinquante sept", "des procès au [741]" |
 
+[Back to top](#number-codes-in-the-branicki-correspondence)
+
 ## Number words
 
-Numbers 805 to 824 are 20 number words, in order.
+The 20 numbers from 805 to 824 encode number words in order.
+For example, in letter 1400 the sequence `[806] [823] [824] francs` gives "two hundred thousand francs".
 
 | Numbers | Value |
 | --- | --- |
@@ -54,22 +58,17 @@ Numbers 805 to 824 are 20 number words, in order.
 | 823 | cent |
 | 824 | mille |
 
-The letters use these:
-
 - 805 in 1399: "au [805] d'août prochain", the first of August.
 - 806 and 807 in 1399: "tous les [807], les [806] Bohuszowie", three and two.
 - 809 in 1399: "[809] seigneurs", followed by exactly five listed shares.
-- 806, 823, 824 in 1400: "[806] [823] [824] francs", two hundred thousand francs.
 - 810, 811, 818, 823, 824 in 1400: the date line, "mil sept cent cinquante six".
 - 816 in 1399: "en datte du [816] du passé", the thirtieth.
 - 819, 824 in 1398: "[819] [824] hommes", sixty thousand men.
 
 ## Not words
 
-- The series 830 to 850 falls at clause ends, and it acts as punctuation.
-- Numbers from 851 up look like nulls.
-
-The readings leave these out. The decryption files keep them.
+Numbers 830 to 850 occur at clause endings and function as punctuation. Numbers from 851 upwards appear to be nulls.
+The line-by-line decryptions retain both series. The reading texts omit them.
 
 ## Letter 1401: fixed values
 
@@ -79,45 +78,58 @@ The readings leave these out. The decryption files keep them.
 | 455 | August | 2 uses: the reign of 455 begins only after the abdication, and 455 will not reign before it. |
 | 136, 142 | Warszawa | "do [136] dla porozumienia się tamże", "w [142] ... negocyacya". The clear text beside them names Warszawa twice. |
 
-Two groups are not code. They are written without dots, and they spell words in the letter key:
+Two undotted groups spell words directly with the [letter key](../agad-1401/key.tsv).
 
 - 435 is 4.3.5, "ham", twice: "z zaczepki Moskwy przez [435]", "przeciwko Tatarom y [435]".
 - 4345 is 4.3.45, "han": "ieżeli [4345] in hunc finem nie są iuż w marsie".
 
-Both are the Khan (Polish Cham, Chan), in a passage on the Turks and the Tatars. Each splits into key numbers in one way only. The reading writes them as written, "Ham" and "Han".
+Both spell the title Khan (Polish Cham, Chan) in a passage on the Turks and Tatars. Each has only one possible division. The reading retains "Ham" and "Han".
 
-## Open groups and guesses, and what was tried on each
+[Back to top](#number-codes-in-the-branicki-correspondence)
 
-For every group I searched these sources:
+<a name="open-groups-and-guesses-and-what-was-tried-on-each"></a>
 
-- the other letters of both codes, and letter 131 of the same fonds;
-- the OCR of Konopczyński (1909);
-- the OCR of Matuszewicz's memoirs, vols. II and III.
+## Unresolved codes and proposed readings
 
-Web searches used names and dates only.
+For each group I checked the other letters in both systems, including 131.
+I also searched the OCR of Konopczyński (1909) and Matuszewicz's memoirs, vols. II and III.
+Web searches covered names and dates only.
 
-| Letter | Group | Uses | Context | Place in the order | Tried | Result |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1399 | 195 | 1 | "copie de la lettre de Mr [195] en datte du trente du passé" | under Br, after 185, probably Branicki in letter 131 | Brühl, Broglie. Both fit the order and the time. Konopczyński has Brühl writing to the hetman, and the French ambassador Broglie in Poland. | Open: two names fit, and nothing chooses. |
-| 1399 | 245 | 1 | "les frontières de la [495] et de la [245]", beside a new correspondence at Mitau | between Castellan and Czesnik | Courlande. Mitau is its capital. | Guess, `[?Courlande]`: one use, no confirming text. |
-| 1398 | 296 | 1 | "le mémoire ... que son Excellence [296] renvoit à Pétersbourg, recommande à son Excellence le comte de Lopital" | between Diète and événement: D or E | Durand, the French minister in Warsaw (Konopczyński); an envoy. Konopczyński has complaints sent on to L'Hôpital in 1757. | Open: one use, no confirming text. |
-| 1400 | 345 | 1 | "appréhendant que [345] ne lui fasse payer bien cher une telle démarche", on the Abramowicz party | between Excellence and France | Famille, the Czartoryski party. Konopczyński sets the Czartoryskis against Abramowicz. | Guess, `[?la Famille]`: one use; the support is a later history. |
-| 446 | 367 | 1 | "suivant les conjonctures [367]", followed by punctuation and two nulls | just after général (365, 366) | générales; a null | Open. |
-| 1400 | 385 | 1 | "une revue [385] de la noblesse, premier pas d'une confédération" | Grand Maréchal in 1399 | Grand Maréchal does not fit; générale fits the sense but has 365 and 366; a slip for 365 | Open. The scan has 385. |
-| 446, 1399 | 480, and 841 in 1399 | 2, and 1 | 446: "avec Mr le Palatin [de] Kiovie [480] et avec [le] Czesnik". 1399: "conduits par Mr le Prince [480]", "Mr le Prince [841] de Lithuanie son fils", beside his mother the Palatine dowager of Nowogród. | under K, after Kiovie; 841 is in the punctuation series, so it may be a slip for 481 | Koniuszy: Konopczyński names Udalryk Radziwiłł, koniuszy litewski. Krajczy: Konopczyński names Franciszek Salezy Potocki, krajczy koronny, who became palatine of Kiev. Neither fits all three uses. | Open. |
-| 1399 | 495 | 1 | "les frontières de la [495] et de la [245]" | after Lithuanie (490 to 493) | Livonie, Lithuanie | Guess, `[?Livonie]`: the writer is in Lithuania and wants news of Russia from Mitau. |
-| 1398 | 496 | 1 | "le Stolnik de [496] épouserat la fille unique ... du feld-maréchal d'Apraxin" | after 495 | Lithuanie (Stanisław Poniatowski was Stolnik of Lithuania); Livonie (Polish Livonia had its own stolnik) | Open. |
-| 446 | 550 | 1 | "dans une [550] de cette importance" | between 496 and Palatin: L to P | occasion | Guess, `[?occasion]`: one use. |
-| 446 | 596 | 1 | "exiger de la [596] un dédommagement d'une partie des fraix de la guerre" | between Pétersbourg and Prince | Pologne | Guess, `[?Pologne]`: one use. |
-| 446 | 643 | 1 | "à laquelle ce prétendu ministre l'a invitée de la part de [643]" | between République and Roi | Roi, République | Guess, `[?Roi]`: one use. |
-| 446 | 720 | 1 | "l'abus que fait Mr le [720] [de] Lithuanie de sa mission" | between russienne and Tribunal: S or T | Stolnik: Konopczyński calls Stanisław Poniatowski "stolnik lit." in 1757, on his mission to St Petersburg. 1398 spells the title Stolnik. | Guess, `[?Stolnik]`: the support is a later history. |
-| 1398 | 775 | 1 | "sont devenues à vos mains [830] [775] [999] je suis à présent" | V to Z | Vilna, Varsovie, Votre; a null. It stands between punctuation and a null. | Open; probably a null. |
-| 1398 | 795 | 1 | "mon profond respect [845] [860] [795] et je crois" | V to Z | the same words; a null. It stands after punctuation and a null. | Open; probably a null. |
-| 1401 | 145 | 1 | "że na ten cza[s] [145] nie powinien bydź obwiniony, kiedy rzeczy nie poydą ad mentem et placitum Rzpltey" | no order | the French King, the French court | Open. |
-| 1401 | 156 | 1 | "że [156] absolute non praetendit abdykacyi Stanisława", and does not want a general treaty | no order | the Saxon court, Russia, the Emperor | Open. |
-| 1401 | 175, 195 | 1 each | "ultra scitum kolligackich potencyi tak [175] iako też [195]" | no order | Spain and Sardinia, the allies of France, in one order or the other | Open: the pair fits, but nothing says which is which. |
-| 1401 | 289, 5455 | 1 each | "y [5455] nigdy z [289] nie wyprowadzaiąc" | no order | Russian troops, Poland. 5455 read as letters gives "mnm", which is not a word. | Open. |
-| 1401 | 505 | 1 | "ieżeli woyna przeciwko Tatarom y Ham od [505] nie deklarowana" | no order | Russia, the Tsarina, the Porte | Open. |
-| 1401 | 613 | 1 | "Orlik cale ingratissime był przyięty od [613]" | no order | the confederated estates, the Confederation | Open. |
-| 1401 | 675 | 2 | "z Stanisławem et avec [675] iako destynowanym ad status confoederatos Ministrem", "iniunctum a [675]" | no order | Monti, the French envoy who led Stanisław's election in 1733. No text found that names him minister to the confederated estates in 1736. | Guess, `[?Monti]`. |
-| 1401 | 715 | 1 | "[715] z podskarbiem W. Litt. ... iechać do Warszawy" | no order | a lord of the Dzików confederation | Open. |
+### French letters
+
+| Group | Letter and uses | Passage | Evidence and alternatives |
+| --- | --- | --- | --- |
+| **195** | [1399](1399/reading.md) (1 use) | "copie de la lettre de Mr [195] en datte du trente du passé" | Under Br, after 185, probably Branicki in letter 131. Brühl and Broglie both fit the order and the date. Konopczyński has Brühl writing to the hetman, and the French ambassador Broglie in Poland. Neither identification is certain. |
+| **245** | [1399](1399/reading.md) (1 use) | "les frontières de la [495] et de la [245]", beside a new correspondence at Mitau | Between Castellan and Czesnik. Mitau is the capital of Courlande. No other text confirms `[?Courlande]`. |
+| **296** | [1398](1398/reading.md) (1 use) | "le mémoire ... que son Excellence [296] renvoit à Pétersbourg, recommande à son Excellence le comte de Lopital" | D or E, between Diète and événement. Durand, the French minister in Warsaw, or an envoy would fit. Konopczyński mentions Durand and complaints forwarded to L'Hôpital in 1757. Neither proposal has confirmation. |
+| **345** | [1400](1400/reading.md) (1 use) | "appréhendant que [345] ne lui fasse payer bien cher une telle démarche", on the Abramowicz party | Between Excellence and France. Konopczyński sets the Czartoryski party (la Famille) against Abramowicz. Only the later history supports `[?la Famille]`. |
+| **367** | [446](../reading_446.md) (1 use) | "suivant les conjonctures [367]", followed by punctuation and two nulls | Just after général (365, 366). Possibly "générales" or a null. |
+| **385** | [1400](1400/reading.md) (1 use) | "une revue [385] de la noblesse, premier pas d'une confédération" | The title Grand Maréchal from 1399 makes little sense here. "Générale" fits, but its numbers are 365 and 366. The scan shows 385, perhaps a slip for 365. |
+| **480, 841** | [446](../reading_446.md) and [1399](1399/reading.md) (480 occurs twice in all, 841 once in 1399) | 446: "avec Mr le Palatin [de] Kiovie [480] et avec [le] Czesnik". 1399: "conduits par Mr le Prince [480]", "Mr le Prince [841] de Lithuanie son fils", beside his mother the Palatine dowager of Nowogród. | 480 falls under K, after Kiovie. The punctuation number 841 could be a slip for 481. Konopczyński names Udalryk Radziwiłł, koniuszy litewski, and Franciszek Salezy Potocki, krajczy koronny and later palatine of Kiev. Neither Koniuszy nor Krajczy fits all three uses. |
+| **495** | [1399](1399/reading.md) (1 use) | "les frontières de la [495] et de la [245]" | After Lithuanie (490 to 493). Livonie, Lithuanie. Proposed `[?Livonie]` (the writer is in Lithuania and wants news of Russia from Mitau). |
+| **496** | [1398](1398/reading.md) (1 use) | "le Stolnik de [496] épouserat la fille unique ... du feld-maréchal d'Apraxin" | After 495. Stanisław Poniatowski was Stolnik of Lithuania (Lithuanie). Polish Livonia (Livonie) also had a stolnik. Both fit. |
+| **550** | [446](../reading_446.md) (1 use) | "dans une [550] de cette importance" | Between 496 and Palatin: L to P. Occasion. Proposed `[?occasion]` (one use). |
+| **596** | [446](../reading_446.md) (1 use) | "exiger de la [596] un dédommagement d'une partie des fraix de la guerre" | Between Pétersbourg and Prince. Pologne. Proposed `[?Pologne]` (one use). |
+| **643** | [446](../reading_446.md) (1 use) | "à laquelle ce prétendu ministre l'a invitée de la part de [643]" | Between République and Roi. Roi, République. Proposed `[?Roi]` (one use). |
+| **720** | [446](../reading_446.md) (1 use) | "l'abus que fait Mr le [720] [de] Lithuanie de sa mission" | Between russienne and Tribunal: S or T. Stolnik: Konopczyński calls Stanisław Poniatowski "stolnik lit." in 1757, on his mission to St Petersburg. 1398 spells the title Stolnik. Proposed `[?Stolnik]` (the support is a later history). |
+| **775** | [1398](1398/reading.md) (1 use) | "sont devenues à vos mains [830] [775] [999] je suis à présent" | V to Z. Vilna, Varsovie and Votre fit the order. Its position between punctuation and a null suggests another null. |
+| **795** | [1398](1398/reading.md) (1 use) | "mon profond respect [845] [860] [795] et je crois" | V to Z. Vilna, Varsovie and Votre fit. It follows punctuation and a null, so it too may be a null. |
+
+[Back to top](#number-codes-in-the-branicki-correspondence)
+
+### Polish letter 1401
+
+The position of a number gives no clue to its meaning in this code.
+
+| Group | Letter and uses | Passage | Evidence and alternatives |
+| --- | --- | --- | --- |
+| **145** | [1401](../agad-1401/reading.md) (1 use) | "że na ten cza[s] [145] nie powinien bydź obwiniony, kiedy rzeczy nie poydą ad mentem et placitum Rzpltey" | The French King, the French court. Open. |
+| **156** | [1401](../agad-1401/reading.md) (1 use) | "że [156] absolute non praetendit abdykacyi Stanisława", and does not want a general treaty | The Saxon court, Russia, the Emperor. Open. |
+| **175, 195** | [1401](../agad-1401/reading.md) (1 each) | "ultra scitum kolligackich potencyi tak [175] iako też [195]" | Spain and Sardinia, the allies of France, fit in either order. |
+| **289, 5455** | [1401](../agad-1401/reading.md) (1 each) | "y [5455] nigdy z [289] nie wyprowadzaiąc" | Russian troops, Poland. 5455 read as letters gives "mnm", which is not a word. Open. |
+| **505** | [1401](../agad-1401/reading.md) (1 use) | "ieżeli woyna przeciwko Tatarom y Ham od [505] nie deklarowana" | Russia, the Tsarina, the Porte. Open. |
+| **613** | [1401](../agad-1401/reading.md) (1 use) | "Orlik cale ingratissime był przyięty od [613]" | The confederated estates, the Confederation. Open. |
+| **675** | [1401](../agad-1401/reading.md) (2 uses) | "z Stanisławem et avec [675] iako destynowanym ad status confoederatos Ministrem", "iniunctum a [675]" | Monti, the French envoy who led Stanisław's election in 1733. No text found that names him minister to the confederated estates in 1736. Proposed `[?Monti]`. |
+| **715** | [1401](../agad-1401/reading.md) (1 use) | "[715] z podskarbiem W. Litt. ... iechać do Warszawy" | A lord of the Dzików confederation. Open. |
+
+[Three French letters](README.md) · [Letter 1401](../agad-1401/README.md) · [Back to top](#number-codes-in-the-branicki-correspondence)

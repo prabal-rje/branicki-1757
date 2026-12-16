@@ -1,99 +1,139 @@
-# Jean Bazin to Henri de Valois, king elect of Poland: Cracow, September 1573
+<a name="jean-bazin-to-henri-de-valois-king-elect-of-poland-cracow-september-1573"></a>
 
-**Read from the ciphertext alone, with my own algorithm. I had no key, no crib and no other cipher letter.**
+# Jean Bazin to Henri de Valois, king-elect of Poland, September 1573
 
-**Checked afterwards against a clear text printed in 1867.** Of my decoded letters that line up with a printed letter, 84.1% are equal (12,254 of 14,570). A wrong passage of the same print gives 47%.
+From Cracow, Jean Bazin reports on the disputed coronation date, the Danzig settlement and a truce with Muscovy.
+The letter also reveals a problem with the manuscript. The two middle leaves read in reverse order.
 
-Jean Bazin was sent to Poland by the French court. This long letter, mostly in cipher, reports to the newly elected king on the state of Poland in September 1573.
+[French](reading.md) · [English](translation.md) · [Page order](#what-the-decipherment-adds) · [Summary](#what-the-letter-says) · [1867 edition](#comparison-with-the-1867-edition) · [Key](#the-cipher-and-the-key) · [Method](#decipherment) · [Limits](#limits) · [Glossary](#glossary) · [Files](#files)
 
-- **Where:** Bibliothèque nationale de France, Cinq cents de Colbert 338, pp. 191 to 198.
-- **Scans:** Gallica, ark btv1b10033937d (https://gallica.bnf.fr/ark:/12148/btv1b10033937d).
-- **Ledger:** catalogue 1571 at https://github.com/dbourdeau/cyphersolver. On 11 November 2026 it listed the letter as open.
-- **The print:** the marquis de Noailles, *Henri de Valois et la Pologne en 1572*, vol. 3 (Paris, 1867), pp. 475 to 484 (https://archive.org/details/henridevaloisetl03noaiuoft). It gives the letter in clear, with gaps, and with no key. Bazin's instruction is on its p. 474.
+Bibliothèque nationale de France, **Cinq cents de Colbert 338, pp. 191 to 198**.
+[Gallica manuscript, ark btv1b10033937d](https://gallica.bnf.fr/ark:/12148/btv1b10033937d).
+[CypherSolver](https://github.com/dbourdeau/cyphersolver) listed catalogue entry 1571 as open on 11 November 2026.
 
-I found the print after the key and the decoded letters were fixed. `check.md` gives the times.
+The French court sent Bazin to Poland to report to the newly elected king.
+The [1867 edition](https://archive.org/details/henridevaloisetl03noaiuoft) dates the letter **15 September 1573**.
+My initial reading of the subscription gave "XX[e?]". The heading and the letter identify Henri, correcting my earlier attribution to Charles IX as recipient.
 
-## What this read adds to the print of 1867
+<a name="what-this-read-adds-to-the-print-of-1867"></a>
 
-- **A key.** The print does not say how the cipher works. `key.tsv` gives a value for each sign label, as the algorithm found it. `key_check.tsv` sets each value beside the print.
-- **Text that the print leaves out.** My decode has three passages of 75 to 300 letters that the edition does not print, and four shorter ones.
-- **The order of the pages.** The letter reads in the page order 191, 192, 195, 196, 193, 194, 197, 198. So the two middle leaves are out of order in the volume as it is numbered.
-- **A measured blind read.** The print measures what the algorithm does on a real cipher of 15,409 signs.
+## What the decipherment adds
 
-`check.md` gives the evidence and the limits of each point.
+I recovered a key from 15,409 signs without a known phrase, key sheet or related cipher letter.
+Only then did I find the clear text printed by the marquis de Noailles in *Henri de Valois et la Pologne en 1572*,
+vol. 3 (Paris, 1867), pp. 475 to 484. Page 474 gives Bazin's instructions.
+
+The edition contains gaps and no key. This reading adds a [sign table](key.tsv), [a comparison by label](key_check.tsv) and [seven omitted passages](check.md#5-passages-missing-from-the-edition).
+The three longest omissions, on pp. 193, 195 and 196, have the strongest readings.
+Three are about 75 to 300 letters long. Four are shorter.
+
+**Reading order.** The text follows pages **191, 192, 195, 196, 193, 194, 197, 198**.
+The [joins between leaves](check.md#8-the-order-of-the-pages) support this order.
+Use the following links to follow the argument without changing the passage numbers.
+
+| Manuscript pages | Passages | French | English |
+| --- | --- | --- | --- |
+| 191 to 192 | 1 to 5 | [French](reading.md#p191) | [English](translation.md#p191) |
+| 195 | 9 to 11 | [French](reading.md#p195) | [English](translation.md#p195) |
+| 196 (clear) | 15 | [French](reading.md#p196) | [English](translation.md#p196) |
+| 193 | 6 to 8 | [French](reading.md#p193) | [English](translation.md#p193) |
+| 197 to 198 | 12 to 14 | [French](reading.md#p197) | [English](translation.md#p197) |
+| 198 (clear) | 16 | [French](reading.md#p198-clear) | [English](translation.md#p198-clear) |
+
+Page 194 has no passage secure enough for the edited reading. The [decryption](decryption.txt) includes its rows.
 
 ## What the letter says
 
-Each point gives its pages. `reading.md` and `translation.md` give the text.
+**Great Poland, p. 192.** The diet took up just three articles.
+One asked a lord to choose between two offices. The print identifies the palatine of Cracow, also marshal of the realm.
+The others concerned a financial accounting and religious liberty.
 
-- **A diet of Great Poland (p. 192).** Only three articles were treated. One asks a lord to choose between two offices. By the print, he is the palatine of Cracow, who is also marshal of the realm. One is a rendering of accounts for some monies. One concerns the liberty of religions.
-- **Money and Danzig (p. 195).** Sums are owed: "three or four hundred thousand florins" and "fifty thousand florins each year". Danzig settles for "two hundred thousand florins", half now and half within a certain time. The trade of Muscovy, Denmark and a port are named.
-- **The coronation and the burial (p. 196, in clear).** The coronation was fixed for 3 October at the election, and the day is now disputed. The burial of the late king must come first.
-- **Little Poland and Lithuania (p. 193).** The assemblies are never certain. The chancellor and the archbishop are named. Rich garments are made "to show the contentment and the hope". By the print, the Infanta has them made.
-- **The Muscovite and the Tartars (p. 197).** The Muscovite grants a truce of one year. It was asked only until the coronation. If the king does not come by Saint Martin's day (11 November), another election reads as threatened. A battle with the Tartars two years earlier has weakened the Muscovite, so Lithuania is at peace.
-- **The Ottomans (pp. 197 and 198).** Letters of "Mahomet Bascha" congratulate the Poles on the election and warn them to pay the Tartars their pension. Polish frontier soldiers, called Cossacks, raided the Tartars and took eight pieces of artillery. That angered "the Grand Seigneur". A despatch goes to calm him and to do justice.
-- **Requests (p. 198).** The writer asks whether it is good to write to "Monsieur d'Acqs". He asks for orders about the cost of a castellan's horses and soldiers.
+**Money and Danzig, p. 195.** Bazin names sums of three or four hundred thousand florins and fifty thousand florins a year.
+Danzig settles for two hundred thousand florins, half now and half later.
+The report mentions Denmark, the port and trade with Muscovy.
 
-Read it: [French](reading.md), [English](translation.md). Both are as I made them before the check. `check.md` lists what the print contradicts.
+**The burial and coronation, p. 196, in clear.** The election set the coronation for 3 October.
+That date is now in dispute. The late king must first be buried.
 
-## The check, in short
+**Little Poland and Lithuania, p. 193.** Meetings remain uncertain.
+Bazin refers to the chancellor and the archbishop. The print says the Infanta ordered rich garments "to show the contentment and the hope".
 
-| Measure | Value |
-| --- | --- |
-| Decoded letters equal to the print, of those that line up with a printed letter | 84.1% (12,254 of 14,570) |
-| The same, page by page | 78.3% (p. 191) to 89.4% (p. 198) |
-| The same measure for a wrong passage of the print | 47.0% |
-| Every decoded letter counted, with extra letters as errors | 80.1% |
-| Names and facts that I marked firm | 18 of 18 confirmed |
-| Names that I marked as guesses: Danzig, Muscovy, liberty of religion | 3 of 3 confirmed |
-| Places where my reading contradicts the print | 4 found so far |
+**The Muscovite and the Tartars, p. 197.** Asked for a truce until the coronation, the Muscovite grants a year.
+Bazin suggests another election may follow if Henri fails to arrive by Saint Martin's day (11 November).
+He attributes Lithuania's peace to the Muscovite's losses in a battle with the Tartars two years earlier.
 
-- A search of the letter model's training texts found no sign of this letter. The longest shared run is 27 letters, a courtesy formula.
-- The print leaves out some passages, and it modernizes some spelling. Both count against my read in these numbers.
+**The Ottomans, pp. 197 and 198.** Letters from "Mahomet Bascha" congratulate the Poles on the election and urge payment of the Tartars' pension.
+Polish frontier soldiers, called Cossacks, raided the Tartars and took eight pieces of artillery.
+The raid angered "the Grand Seigneur". A dispatch promises redress and seeks to calm him.
+
+**Requests, p. 198.** Bazin asks whether to write to "Monsieur d'Acqs" and seeks instructions about the cost of a castellan's horses and soldiers.
+
+[Back to top](#jean-bazin-to-henri-de-valois-king-elect-of-poland-september-1573)
+
+<a name="the-check-in-short"></a>
+
+## Comparison with the 1867 edition
+
+| Measure | Result |
+| --- | ---: |
+| Same letter where the two texts align | **84.1% (12,254 of 14,570)** |
+| Range by page | 78.3% (p. 191) to 89.4% (p. 198) |
+| Alignment with a different passage | 47.0% |
+| Counting every extra decoded letter as an error | 80.1% |
+| Firm names and facts confirmed | 18 of 18 |
+| Proposed readings confirmed (Danzig, Muscovy and liberty of religion) | 3 of 3 |
+
+The [French](reading.md) and [English](translation.md) texts retain the readings made before the comparison.
+The print contradicts [four points](check.md#4-where-the-texts-disagree), including the number of horses and the destination of the late king's body.
+Spelling changes and omissions in the edition also affect the scores.
 
 ## The cipher and the key
 
-- The transcription uses 53 sign labels. My key gives each label one letter. Frequent letters have several labels.
-- No frequent label shows evidence of being a null.
-- On the alignment with the print, the key is right for 83.8% of the sign tokens.
-- Twelve labels each cover two printed letters, for example e and i. They are the largest cause of error that I can name.
-- The counts suggest that seven labels stand for two letters, such as ss and ll. A key with one letter for each label cannot read them.
-- My key gives no label the value `g`. So the decryption never writes g: "arande" stands for grande.
+The [transcription](transcription.txt) uses 53 labels for sign shapes.
+The key assigns one letter per label, with several labels for common letters.
+No frequent label shows evidence of being a null.
 
-`check.md` gives the details.
+The key matches the printed letter at 83.8% of aligned sign positions.
+Twelve labels correspond to two common printed values each, for example e and i.
+These account for the largest identifiable share of errors.
 
-## How it was read
+Seven labels may each represent two letters together, such as ss or ll.
+The model allows only one. No label maps to `g`, which explains "arande" for *grande*.
 
-From the ciphertext alone, with no other cipher letter, key or crib.
+<a name="how-it-was-read"></a>
 
-- **Transcription.** Two independent passes labelled the sign shapes. They agree on 94% of 15,409 cipher signs. Where they disagree, the fit picks one side for each kind of disagreement. Where one pass has a sign that the other lacks, the place is left out (`transcription.txt`).
-- **Letter model.** French letter counts from texts of 1441 to 1666 that I hold: chronicles, letters, memoirs and pamphlets.
-- **Fit.** The search tries a key and scores how likely the decoded stream is as French. It ran 120 times from different starting keys. 89 runs end close to the best score. A letter shows when 90% of those runs agree. 99.3% of signs show a letter.
+## Decipherment
 
-## Caveats
+1. Two independent transcriptions agreed on 94% of 15,409 signs. For each recurring disagreement the model selected one of the two labels.
+   It omitted signs present in only one transcription.
+2. A language model scored the resulting plaintext using French chronicles, letters, memoirs and pamphlets from 1441 to 1666.
+   A search of the training text found no trace of this letter. The longest shared passage was a 27-letter courtesy formula.
+3. Of 120 random starts, 89 finished near the best score.
+   I displayed a letter when at least 90% of those runs agreed. This supplied a letter at 99.3% of signs.
 
-- `reading.md` follows the page numbers of the volume. Read its passages in this order: 1 to 5, 9 to 11, 15, 6 to 8, 12 to 14, 16. No firm passage comes from p. 194.
-- Single words are weak evidence. The long stretches are strong.
-- The clear passages are not part of the decipherment. A pass read them from the scan.
-- **The addressee.** My first files named Charles IX, by mistake. The print's heading and the letter itself give Henri.
-- **The date.** The print gives 15 September 1573. My reading of the clear subscription gave "XX[e?]", marked as uncertain.
-- The comparison rests on one alignment of my letters with the print. `check.md` gives its limits.
+<a name="caveats"></a>
 
-## Words used here
+## Limits
 
-- **Crib:** a piece of the plain text that the solver knows in advance.
-- **Null:** a sign that stands for nothing.
-- **Sign label:** the name that the transcription gives to one sign shape.
-- **Sign token:** one sign at one place in the text.
-- **Diet:** an assembly of the nobles of a region or of the realm.
-- **Castellan:** the governor of a castle and its district.
+A single word can mislead. Longer passages give more evidence.
+The clear passages come from the scan and contribute no evidence about the cipher key.
+The [comparison](check.md) uses one alignment based on my output, which favours the recovered key.
+
+<a name="words-used-here"></a>
+
+## Glossary
+
+| Term | Meaning |
+| --- | --- |
+| Crib | A piece of plaintext known in advance |
+| Null | A sign that gives no letter |
+| Sign label | The name assigned to a shape in the transcription |
+| Sign token | One occurrence of a sign |
+| Diet | An assembly of the nobles of a region or of the realm |
+| Castellan | The governor of a castle and its district |
 
 ## Files
 
-- `reading.md`: the French, in normal spelling where the read is firm
-- `translation.md`: the English
-- `check.md`: the check against the print, the passages that the print leaves out, the cover names and the order of the pages
-- `transcription.txt`: the merged sign labels and the clear words, line by line
-- `decryption.txt`: the decryption, line by line, with gap marks
-- `key.tsv`: the key
-- `key_check.tsv`: each label's value beside the letters that the print has at its places
+[French reading](reading.md) · [English translation](translation.md) · [Edition, cover names and tests](check.md) · [Transcription](transcription.txt) · [Decryption](decryption.txt) · [Key](key.tsv) · [Values against the print](key_check.tsv)
+
+[All collections](../README.md) · [Back to top](#jean-bazin-to-henri-de-valois-king-elect-of-poland-september-1573)

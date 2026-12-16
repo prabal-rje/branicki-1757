@@ -1,10 +1,17 @@
-# A letter to Lorenzo de' Medici, Toledo, 1479: English translation, in part
+<a name="a-letter-to-lorenzo-de-medici-toledo-1479-english-translation-in-part"></a>
 
-Complete line coverage of the surviving reading, not a complete decipherment.
-Italics translate provisional clear handwriting. Question marks remain substantive;
-unread words and code groups are preserved. Subject, tense, and antecedent are left
-open where the Italian does not settle them. Editorial expansions are not extra
-decoded signs. Consult reading.md and the literal decryption alongside this version.
+# A letter to Lorenzo de' Medici from Toledo, English translation
+
+This partial translation follows all 36 lines of the letter to Lorenzo and the notes on the verso.
+The writer remains unknown.
+
+[Letter](#letter) · [L12](#l12) · [L22](#l22) · [L29](#l29) · [Verso](#verso) · [Notes](#notes) · [Italian](reading.md)
+
+Italics translate the clear handwriting, which is difficult to read. Question marks and gaps follow the [Italian reading](reading.md).
+Brackets give editorial expansions and alternatives where the subject, tense or reference remains uncertain.
+The [literal decryption](decryption.txt) records the signs behind each word.
+
+## Letter
 
 **L01** *Magnificent and generous lord. ... In my last letter I wrote to Your
 Magnificence ... at the house of a merchant? ...* [of/from?] *Seville? what*
@@ -38,6 +45,8 @@ given that ...*. It seems to me appropriate *...*
 **L11** *know? ... the ... way?* and to the said ⟨Pe⟩ a light commission
 is given; and they will be
 
+<a name="l12"></a>
+
 **L12** of [blot] ⟨44⟩ ⟨48⟩. [The subject is not written:] will greet them warmly and fill them with
 fine words [and then? / unread L12.8].
 
@@ -67,6 +76,8 @@ I ... what ...*
 
 **L21** *... made a sign?* the ⟨29⟩ ⟨8?⟩.
 
+<a name="l22"></a>
+
 **L22** ⟨6⟩ ⟨P1⟩ *went? ...* [unread L22.3] the queen *...?*
 with her [an agreement will be made?]-
 
@@ -86,6 +97,8 @@ and [unsettled: deta] ⟨39⟩ a tithe upon the clergy.
 not [unread: desr]
 
 **L28** *a person who has? ... an inn? ... says? ... great chance? ...*
+
+<a name="l29"></a>
 
 **L29** *...* [unsettled: rato] every bond; *... difficulty? ... write?*, seeing
 the little
@@ -109,11 +122,16 @@ some matter, to*
 
 **L36** *which I commend myself*. In Toledo, on ⟨30⟩ of ⟨56⟩.
 
+<a name="verso"></a>
+
 **Verso address:** *Magnificent and generous lord Lorenzo de' Medici ... Florence.*
 
 **Verso endorsement:** *1479 / From Spain / on 31 August.*
 
-This edition does not identify the sender or any coded person. Santiglana is kept
-as written; Santillana is a possible identification. The recto's 30 is not changed
-to the verso's 31, and ⟨56⟩ is not silently expanded to August. The uncertain clear
-handwriting in lines 19–20, 28, and 33–35 prevents a continuous translation there.
+## Notes
+
+The codes do not identify any person. Santiglana may refer to Santillana.
+The recto gives 30 and the verso 31. No key confirms "August" for ⟨56⟩.
+The clear writing in lines 19 to 20, 28 and 33 to 35 is too uncertain for continuous translation.
+
+[Collection guide](README.md) · [Codes](codes.md) · [Back to top](#a-letter-to-lorenzo-de-medici-from-toledo-english-translation)
