@@ -38,7 +38,7 @@ The man had acted against both Duke Alessandro and Cosimo.
 | Date | Letter | Other passages |
 | --- | --- | --- |
 | 10 October 1538 | [R4041](records/r4041.md) | "This negotiation", "the matter of Giulio" and "ridiculous and frivolous causes" |
-| 28 October 1538 | [R4042](records/r4042.md) | Don Giovanni, an examination, men "sent to Spain", news and "a most noble person" |
+| 28 October 1538 | [R4042](records/r4042.md) | Don Giovanni, an examination, men "sent to Spain", news and "a very weak person" |
 | 17 November 1538 | [R4046](records/r4046.md) | Orders to watch "the movements, orders and plans" of certain people |
 | 18 January 1539 | [R4047](records/r4047.md) | A papal *motu proprio* "would turn to our great advantage, more than theirs". Cosimo wants to act "at the right time and place" and arouse "a great suspicion" on the other side. |
 | 9 February 1539 | [R4048](records/r4048.md) | "Those ministers" and "Francesco Valori" |
